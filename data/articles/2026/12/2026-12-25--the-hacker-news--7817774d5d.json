@@ -1,0 +1,44 @@
+{
+  "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+  "category": "breach",
+  "summary": "CI secrets and marketplace signing keys belonging to Eclipse Adoptium were leaked in GitHub logs, allowing an automated actor to briefly modify a Eclipse Temurin 17 marketplace download link to an external server.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Eclipse Foundation",
+    "Eclipse Adoptium"
+  ],
+  "affectedIndustries": [
+    "Software Development",
+    "Open Source"
+  ],
+  "keyTakeaways": [
+    "Leaked CI secrets and signing keys permitted unauthorized modifications to marketplace listing data.",
+    "The modified listing pointed to an external DNS log server for a brief window.",
+    "Adoptium rotated affected credentials and temporarily took its download API offline for auditing."
+  ],
+  "tags": [
+    "supply chain",
+    "eclipse adoptium",
+    "temurin",
+    "github logs",
+    "credential leak"
+  ],
+  "recordType": "article",
+  "id": "ART-7817774D5D",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "publishedAt": "2026-12-25T06:09:38Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-25T06:09:38Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.289403Z",
+  "path": "data/articles/2026/12/2026-12-25--the-hacker-news--7817774d5d.json"
+}

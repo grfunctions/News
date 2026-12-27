@@ -1,0 +1,41 @@
+{
+  "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+  "category": "breach",
+  "summary": "Italian payments group Nexi disclosed unauthorized access to its systems, affecting approximately 42,000 transactions. The breach compromised payment card details, and in a limited number of cases, CVV numbers and contact details.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Nexi"
+  ],
+  "affectedIndustries": [
+    "Financial Services",
+    "Payments"
+  ],
+  "keyTakeaways": [
+    "42,000 transactions were affected by unauthorized access.",
+    "CVVs were exposed in a small number of instances.",
+    "Strong payment authentication protocols mitigate complete transaction takeover using the leaked data alone."
+  ],
+  "tags": [
+    "data breach",
+    "payment card data",
+    "nexi"
+  ],
+  "recordType": "article",
+  "id": "ART-E2F7FC1710",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "publishedAt": "2026-12-26T08:47:44Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-26T08:47:44Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.287837Z",
+  "path": "data/articles/2026/12/2026-12-26--the-hacker-news--e2f7fc1710.json"
+}

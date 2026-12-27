@@ -1,0 +1,42 @@
+{
+  "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+  "category": "advisory",
+  "summary": "Apple released security updates to fix a certificate parsing flaw in BoringSSL (CVE-2026-114015) that could be abused via AirDrop to bypass user consent prompts and automatically open files from nearby devices.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Apple"
+  ],
+  "affectedIndustries": [
+    "Consumer Electronics",
+    "Mobile Computing"
+  ],
+  "keyTakeaways": [
+    "CVE-2026-114015 allows nearby attackers to bypass AirDrop consent checks using crafted certificates.",
+    "Apple addressed the vulnerability in iOS 27.3.1 and related OS updates.",
+    "Exploitation requires specific Apple Account validation material or proximity."
+  ],
+  "tags": [
+    "apple",
+    "ios",
+    "airdrop",
+    "cve-2026-114015"
+  ],
+  "recordType": "article",
+  "id": "ART-959925EDD5",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "publishedAt": "2026-12-25T06:53:34Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-25T06:53:34Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.289196Z",
+  "path": "data/articles/2026/12/2026-12-25--the-hacker-news--959925edd5.json"
+}

@@ -1,0 +1,60 @@
+{
+  "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+  "category": "general",
+  "summary": "SecurityWeek's weekly cybersecurity news roundup covers recent developments including quantum encryption research, State Department system shutdowns, LastPass phishing campaigns, a USPS cyber incident, and cyberattacks on Polish energy firms Orlen and Tauron. Additional items discuss suspected Chinese espionage targeting Signal tip lines, Yodeck cloud abuse for cryptocurrency mining malware, Erie Indemnity data breaches, an unpatched Windows SMB vulnerability, and the MOTT.ADB Android botnet.",
+  "threatActors": [
+    "The Cabal"
+  ],
+  "malwareFamilies": [
+    "SUOMIRAT",
+    "MOTT.ADB"
+  ],
+  "affectedOrganizations": [
+    "US State Department",
+    "LastPass",
+    "US Postal Service",
+    "Orlen",
+    "Tauron",
+    "The Intercept",
+    "Yodeck",
+    "Erie Indemnity",
+    "Microsoft"
+  ],
+  "affectedIndustries": [
+    "Energy",
+    "Government",
+    "Insurance",
+    "Telecommunications",
+    "Information Technology"
+  ],
+  "keyTakeaways": [
+    "Alice & Bob research reduces the logical qubits required to theoretically break RSA-2048 using Shor's algorithm.",
+    "Polish energy giants Orlen and Tauron experienced cyberattacks resulting in ransomware disruptions and potential customer data breaches.",
+    "A Rust-based backdoor named SUOMIRAT was analyzed by Elastic Security Labs, featuring remote command execution and propagation capabilities.",
+    "Microsoft warned of an unpatched SMB vulnerability (CVE-2026-126983) affecting Windows sessions using AES-GMAC signing."
+  ],
+  "tags": [
+    "Quantum Computing",
+    "Ransomware",
+    "Phishing",
+    "Botnet",
+    "Data Breach"
+  ],
+  "recordType": "article",
+  "id": "ART-E7D252BD93",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "publishedAt": "2026-12-25T12:33:46Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-25T12:33:46Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.290538Z",
+  "path": "data/articles/2026/12/2026-12-25--securityweek--e7d252bd93.json"
+}

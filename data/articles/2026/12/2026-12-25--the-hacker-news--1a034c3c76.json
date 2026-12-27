@@ -1,0 +1,49 @@
+{
+  "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+  "category": "apt",
+  "summary": "The North Korean-linked Lazarus Group deployed a completely rewritten version of the BLINDINGCAN backdoor against targets in Japan, incorporating advanced encryption, native system calls, and specialized credential-stealing tools.",
+  "threatActors": [
+    "Lazarus Group",
+    "Hidden Cobra"
+  ],
+  "malwareFamilies": [
+    "BLINDINGCAN",
+    "AIRDRY",
+    "ZetaNile",
+    "ChromElevator"
+  ],
+  "affectedOrganizations": [],
+  "affectedIndustries": [
+    "Defense",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "BLINDINGCAN features a rewritten codebase utilizing X25519, ChaCha20, and indirect system calls.",
+    "The malware drops DLL sideloading loaders and utilities designed to bypass Chromium App-Bound Encryption.",
+    "Attribution points to the North Korean state-sponsored Lazarus Group."
+  ],
+  "tags": [
+    "lazarus",
+    "blindingcan",
+    "apt",
+    "north korea",
+    "backdoor"
+  ],
+  "recordType": "article",
+  "id": "ART-1A034C3C76",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "publishedAt": "2026-12-25T10:01:01Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-25T10:01:01Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.288811Z",
+  "path": "data/articles/2026/12/2026-12-25--the-hacker-news--1a034c3c76.json"
+}

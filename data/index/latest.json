@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T17:13:27.130Z",
+  "generatedAt": "2026-12-27T18:00:09.290897Z",
   "retentionDays": 30,
   "counts": {
-    "total": 22,
-    "cves": 7,
+    "total": 17,
+    "cves": 2,
     "articles": 15
   },
   "days": [
@@ -11,158 +11,274 @@
   ],
   "entries": [
     {
-      "id": "ART-58F4D34932",
-      "recordType": "article",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "category": "breach",
-      "sourceNames": [
-        "BleepingComputer"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-24T20:35:45Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.976Z",
-      "path": "data/articles/2026/12/2026-12-24--bleepingcomputer--58f4d34932.json"
-    },
-    {
       "id": "ART-2BF3199592",
       "recordType": "article",
       "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "severity": null,
+      "cvssScore": null,
       "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
       "sourceNames": [
         "Schneier on Security"
       ],
       "sourceCount": 1,
       "revision": 1,
       "publishedAt": "2026-12-25T22:01:45Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.976Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.290742Z",
       "path": "data/articles/2026/12/2026-12-25--schneier-on-security--2bf3199592.json"
     },
     {
       "id": "ART-E7D252BD93",
       "recordType": "article",
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "category": "breach",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
       "sourceNames": [
         "SecurityWeek"
       ],
       "sourceCount": 1,
       "revision": 1,
       "publishedAt": "2026-12-25T12:33:46Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.976Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.290538Z",
       "path": "data/articles/2026/12/2026-12-25--securityweek--e7d252bd93.json"
+    },
+    {
+      "id": "ART-58F4D34932",
+      "recordType": "article",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-24T20:35:45Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.290353Z",
+      "path": "data/articles/2026/12/2026-12-24--bleepingcomputer--58f4d34932.json"
     },
     {
       "id": "ART-D2C15A6E4D",
       "recordType": "article",
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "severity": null,
+      "cvssScore": null,
       "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
       "sourceNames": [
         "BleepingComputer"
       ],
       "sourceCount": 1,
       "revision": 1,
       "publishedAt": "2026-12-26T14:31:40Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.976Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.290150Z",
       "path": "data/articles/2026/12/2026-12-26--bleepingcomputer--d2c15a6e4d.json"
+    },
+    {
+      "id": "ART-A5074D175F",
+      "recordType": "article",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-26T15:32:34Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.289969Z",
+      "path": "data/articles/2026/12/2026-12-26--bleepingcomputer--a5074d175f.json"
     },
     {
       "id": "ART-D83BCEC087",
       "recordType": "article",
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "category": "apt",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
       "sourceNames": [
         "BleepingComputer"
       ],
       "sourceCount": 1,
       "revision": 1,
       "publishedAt": "2026-12-26T16:49:38Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.976Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.289786Z",
       "path": "data/articles/2026/12/2026-12-26--bleepingcomputer--d83bcec087.json"
+    },
+    {
+      "id": "ART-38569D1F2D",
+      "recordType": "article",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-27T16:40:59Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.289587Z",
+      "path": "data/articles/2026/12/2026-12-27--bleepingcomputer--38569d1f2d.json"
     },
     {
       "id": "ART-7817774D5D",
       "recordType": "article",
       "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "severity": null,
+      "cvssScore": null,
       "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
       "sourceNames": [
         "The Hacker News"
       ],
       "sourceCount": 1,
       "revision": 1,
       "publishedAt": "2026-12-25T06:09:38Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.975Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.289403Z",
       "path": "data/articles/2026/12/2026-12-25--the-hacker-news--7817774d5d.json"
+    },
+    {
+      "id": "ART-959925EDD5",
+      "recordType": "article",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "severity": null,
+      "cvssScore": null,
+      "category": "advisory",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T06:53:34Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.289196Z",
+      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--959925edd5.json"
     },
     {
       "id": "ART-B53C2986A4",
       "recordType": "article",
       "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "severity": null,
+      "cvssScore": null,
       "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
       "sourceNames": [
         "The Hacker News"
       ],
       "sourceCount": 1,
       "revision": 1,
       "publishedAt": "2026-12-25T09:15:38Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.975Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.289006Z",
       "path": "data/articles/2026/12/2026-12-25--the-hacker-news--b53c2986a4.json"
     },
     {
-      "id": "ART-29356C40F4",
+      "id": "ART-1A034C3C76",
       "recordType": "article",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "category": "breach",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "severity": null,
+      "cvssScore": null,
+      "category": "apt",
+      "activelyExploited": null,
+      "cisaKev": null,
       "sourceNames": [
         "The Hacker News"
       ],
       "sourceCount": 1,
       "revision": 1,
-      "publishedAt": "2026-12-25T17:19:21Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.974Z",
-      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--29356c40f4.json"
+      "publishedAt": "2026-12-25T10:01:01Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.288811Z",
+      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--1a034c3c76.json"
     },
     {
       "id": "ART-6DB379BBC8",
       "recordType": "article",
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "severity": null,
+      "cvssScore": null,
       "category": "advisory",
+      "activelyExploited": null,
+      "cisaKev": null,
       "sourceNames": [
         "The Hacker News"
       ],
       "sourceCount": 1,
       "revision": 1,
       "publishedAt": "2026-12-25T15:53:47Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.974Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.288617Z",
       "path": "data/articles/2026/12/2026-12-25--the-hacker-news--6db379bbc8.json"
     },
     {
-      "id": "ART-B06E0D0936",
+      "id": "ART-29356C40F4",
       "recordType": "article",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "category": "apt",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
       "sourceNames": [
         "The Hacker News"
       ],
       "sourceCount": 1,
       "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.974Z",
-      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--b06e0d0936.json"
+      "publishedAt": "2026-12-25T17:19:21Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.288422Z",
+      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--29356c40f4.json"
     },
     {
       "id": "ART-B1B86A7FBE",
       "recordType": "article",
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "category": "policy",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
       "sourceNames": [
         "The Hacker News"
       ],
       "sourceCount": 1,
       "revision": 1,
       "publishedAt": "2026-12-25T22:10:54Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.974Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.288174Z",
       "path": "data/articles/2026/12/2026-12-25--the-hacker-news--b1b86a7fbe.json"
+    },
+    {
+      "id": "ART-E2F7FC1710",
+      "recordType": "article",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-26T08:47:44Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.287837Z",
+      "path": "data/articles/2026/12/2026-12-26--the-hacker-news--e2f7fc1710.json"
     },
     {
       "id": "CVE-2026-126983",
@@ -170,6 +286,7 @@
       "title": "Windows SMB 3.1.1 Protocol Vulnerability",
       "severity": "HIGH",
       "cvssScore": 7.4,
+      "category": null,
       "activelyExploited": false,
       "cisaKev": false,
       "sourceNames": [
@@ -178,7 +295,7 @@
       "sourceCount": 1,
       "revision": 1,
       "publishedAt": "2026-12-25T12:33:46Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.973Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.287562Z",
       "path": "data/cves/2026/CVE-2026-126983.json"
     },
     {
@@ -186,159 +303,20 @@
       "recordType": "cve",
       "title": "Debian Anacron Local Code-Execution Backdoor Vulnerability",
       "severity": "HIGH",
-      "cvssScore": 7,
+      "cvssScore": 7.0,
+      "category": null,
       "activelyExploited": false,
       "cisaKev": false,
       "sourceNames": [
         "The Hacker News",
+        "BleepingComputer",
         "BleepingComputer"
       ],
-      "sourceCount": 2,
-      "revision": 1,
+      "sourceCount": 3,
+      "revision": 2,
       "publishedAt": "2026-12-25T05:46:28Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.973Z",
+      "lastUpdatedAt": "2026-12-27T18:00:09.287028Z",
       "path": "data/cves/2026/CVE-2026-159651.json"
-    },
-    {
-      "id": "ART-AE7E46DBEA",
-      "recordType": "article",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "category": "malware",
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-26T06:46:11Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.973Z",
-      "path": "data/articles/2026/12/2026-12-26--the-hacker-news--ae7e46dbea.json"
-    },
-    {
-      "id": "ART-E2F7FC1710",
-      "recordType": "article",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "category": "breach",
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-26T08:47:44Z",
-      "lastUpdatedAt": "2026-12-27T17:02:13.973Z",
-      "path": "data/articles/2026/12/2026-12-26--the-hacker-news--e2f7fc1710.json"
-    },
-    {
-      "id": "CVE-2026-114015",
-      "recordType": "cve",
-      "title": "iOS Certificate Parsing Vulnerability in BoringSSL Build",
-      "severity": "HIGH",
-      "cvssScore": 8.1,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-25T06:53:34Z",
-      "lastUpdatedAt": "2026-12-27T17:02:11.608Z",
-      "path": "data/cves/2026/CVE-2026-114015.json"
-    },
-    {
-      "id": "CVE-2026-154342",
-      "recordType": "cve",
-      "title": "wolfSSL Client Authentication Resumed Session Vulnerability",
-      "severity": "LOW",
-      "cvssScore": 0,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-25T09:15:38Z",
-      "lastUpdatedAt": "2026-12-27T17:02:11.608Z",
-      "path": "data/cves/2026/CVE-2026-154342.json"
-    },
-    {
-      "id": "CVE-2026-154343",
-      "recordType": "cve",
-      "title": "wolfSSL Client Authentication Resumed Session Vulnerability",
-      "severity": "LOW",
-      "cvssScore": 0,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-25T09:15:38Z",
-      "lastUpdatedAt": "2026-12-27T17:02:11.608Z",
-      "path": "data/cves/2026/CVE-2026-154343.json"
-    },
-    {
-      "id": "CVE-2026-93304",
-      "recordType": "cve",
-      "title": "wolfSSL TLS 1.2 Client Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-25T09:15:38Z",
-      "lastUpdatedAt": "2026-12-27T17:02:11.608Z",
-      "path": "data/cves/2026/CVE-2026-93304.json"
-    },
-    {
-      "id": "CVE-2021-21311",
-      "recordType": "cve",
-      "title": "Adminer Server-Side Request Forgery Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-25T15:53:47Z",
-      "lastUpdatedAt": "2026-12-27T17:02:11.607Z",
-      "path": "data/cves/2021/CVE-2021-21311.json"
-    },
-    {
-      "id": "ART-F3A6A4F5A1",
-      "recordType": "article",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "category": "breach",
-      "sourceNames": [
-        "BleepingComputer"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-27T15:37:46Z",
-      "lastUpdatedAt": "2026-12-27T17:01:13.342Z",
-      "path": "data/articles/2026/12/2026-12-27--bleepingcomputer--f3a6a4f5a1.json"
-    },
-    {
-      "id": "ART-38569D1F2D",
-      "recordType": "article",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "category": "breach",
-      "sourceNames": [
-        "BleepingComputer"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-27T16:40:59Z",
-      "lastUpdatedAt": "2026-12-27T17:01:13.341Z",
-      "path": "data/articles/2026/12/2026-12-27--bleepingcomputer--38569d1f2d.json"
     }
   ]
 }

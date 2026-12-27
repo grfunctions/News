@@ -1,0 +1,42 @@
+{
+  "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+  "category": "advisory",
+  "summary": "Adminer released version 6.3.4 to patch a critical pre-authentication remote code execution vulnerability involving PostgreSQL connections. Researchers noted that official Docker images continued to ship vulnerable builds temporarily.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Adminer"
+  ],
+  "affectedIndustries": [
+    "Software Development",
+    "Web Administration"
+  ],
+  "keyTakeaways": [
+    "A pre-auth RCE vulnerability exists in Adminer's PostgreSQL and PDO driver handling.",
+    "Official Docker images shipped with the vulnerable version prior to container updates.",
+    "Administrators should update deployment files manually and verify container versions."
+  ],
+  "tags": [
+    "adminer",
+    "rce",
+    "docker",
+    "vulnerability"
+  ],
+  "recordType": "article",
+  "id": "ART-6DB379BBC8",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "publishedAt": "2026-12-25T15:53:47Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-25T15:53:47Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.288617Z",
+  "path": "data/articles/2026/12/2026-12-25--the-hacker-news--6db379bbc8.json"
+}

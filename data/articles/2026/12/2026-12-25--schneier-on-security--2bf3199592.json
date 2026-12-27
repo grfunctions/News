@@ -1,0 +1,45 @@
+{
+  "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+  "category": "general",
+  "summary": "This post discusses the migration of jumbo squid to the California coast due to El Nino, alongside various user commentary touching upon surveillance, smart glasses sales in the Netherlands, and privacy safeguards for AI agents.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Meta",
+    "EssilorLuxottica",
+    "Flock Safety"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Law Enforcement"
+  ],
+  "keyTakeaways": [
+    "An Amsterdam court ordered Meta to halt smart glasses sales in the Netherlands due to privacy concerns.",
+    "Investigations highlight privacy and audit log concerns regarding Flock Safety's automated license-plate surveillance network.",
+    "Researchers proposed evaluation frameworks for privacy washing and examined control weaknesses in Anthropic's agent systems."
+  ],
+  "tags": [
+    "squid",
+    "privacy",
+    "surveillance",
+    "smart glasses",
+    "AI safety"
+  ],
+  "recordType": "article",
+  "id": "ART-2BF3199592",
+  "sources": [
+    {
+      "sourceId": "schneier-on-security",
+      "sourceName": "Schneier on Security",
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "publishedAt": "2026-12-25T22:01:45Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-25T22:01:45Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.290742Z",
+  "path": "data/articles/2026/12/2026-12-25--schneier-on-security--2bf3199592.json"
+}

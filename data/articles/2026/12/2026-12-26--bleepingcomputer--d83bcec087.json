@@ -1,0 +1,44 @@
+{
+  "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+  "category": "malware",
+  "summary": "Florida healthcare system Orlando Health confirmed recent disruptions were caused by an AI-powered ARTEX cyberattack that forced the organization to take select IT systems offline. Recovery efforts are ongoing, with healthcare workers utilizing paper processes while systems are gradually restored.",
+  "threatActors": [],
+  "malwareFamilies": [
+    "ARTEX"
+  ],
+  "affectedOrganizations": [
+    "Orlando Health",
+    "ThreatLocker"
+  ],
+  "affectedIndustries": [
+    "Healthcare"
+  ],
+  "keyTakeaways": [
+    "ARTEX is an AI-powered penetration testing framework used in autonomous attacks.",
+    "Emergency rooms remain open, but administrative systems have experienced significant disruption.",
+    "Organizations are urged to harden systems and implement zero-trust security."
+  ],
+  "tags": [
+    "AI",
+    "ARTEX",
+    "healthcare",
+    "cyberattack"
+  ],
+  "recordType": "article",
+  "id": "ART-D83BCEC087",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "publishedAt": "2026-12-26T16:49:38Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-26T16:49:38Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.289786Z",
+  "path": "data/articles/2026/12/2026-12-26--bleepingcomputer--d83bcec087.json"
+}

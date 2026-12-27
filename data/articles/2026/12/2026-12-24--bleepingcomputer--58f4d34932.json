@@ -1,0 +1,42 @@
+{
+  "title": "Singapore healthcare data breach impacts 1.1 million people",
+  "category": "breach",
+  "summary": "Singapore's NHG Health disclosed a data breach impacting approximately 1.1 million individuals after threat actors breached its customer relationship management system via a feedback survey application. Authorities indicate the attack may have involved AI tools to exploit vulnerabilities.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "NHG Health",
+    "Synapxe"
+  ],
+  "affectedIndustries": [
+    "Healthcare"
+  ],
+  "keyTakeaways": [
+    "1.1 million people affected with names, contact info, and NRIC numbers exposed.",
+    "The CRM system was isolated from patient medical records and financial systems.",
+    "Singaporean officials warn of the rising threat of autonomous AI-driven cyberattacks."
+  ],
+  "tags": [
+    "data breach",
+    "Singapore",
+    "healthcare",
+    "AI"
+  ],
+  "recordType": "article",
+  "id": "ART-58F4D34932",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "publishedAt": "2026-12-24T20:35:45Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-24T20:35:45Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.290353Z",
+  "path": "data/articles/2026/12/2026-12-24--bleepingcomputer--58f4d34932.json"
+}

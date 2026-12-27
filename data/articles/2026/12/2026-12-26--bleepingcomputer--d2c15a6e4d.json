@@ -1,0 +1,40 @@
+{
+  "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+  "category": "general",
+  "summary": "Kali Linux released version 2026.4 featuring five new hacking tools, the GNOME 51 desktop environment, updated Linux kernels, and improved NetHunter support. The update also includes security package upgrades and fixes for underlying distribution issues.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [
+    "Cybersecurity",
+    "Software Development"
+  ],
+  "keyTakeaways": [
+    "Introduces 5 new tools including cryptolyzer, koi, rekono, scrappy, and zeditor.",
+    "Upgrades the Linux kernel to version 7.2.15 and GNOME to version 51.",
+    "Includes rolling security updates for core software packages and NetHunter mobile improvements."
+  ],
+  "tags": [
+    "Kali Linux",
+    "pentesting",
+    "release",
+    "GNOME"
+  ],
+  "recordType": "article",
+  "id": "ART-D2C15A6E4D",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "publishedAt": "2026-12-26T14:31:40Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-26T14:31:40Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.290150Z",
+  "path": "data/articles/2026/12/2026-12-26--bleepingcomputer--d2c15a6e4d.json"
+}

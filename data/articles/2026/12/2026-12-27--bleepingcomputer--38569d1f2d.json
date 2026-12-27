@@ -1,0 +1,40 @@
+{
+  "title": "Vodafone data breach exposes banking details of some UK customers",
+  "category": "breach",
+  "summary": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. Unauthorized access to systems was detected on December 22, 2026, prompting Vodafone to take affected systems offline and notify affected individuals.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Vodafone"
+  ],
+  "affectedIndustries": [
+    "Telecommunications"
+  ],
+  "keyTakeaways": [
+    "Fewer than 25,000 UK customers impacted.",
+    "Exposed data includes partial payment cards, bank account numbers, sort codes, and email addresses.",
+    "Communication services were unaffected by the incident."
+  ],
+  "tags": [
+    "data breach",
+    "Vodafone",
+    "telecommunications"
+  ],
+  "recordType": "article",
+  "id": "ART-38569D1F2D",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "publishedAt": "2026-12-27T16:40:59Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-27T16:40:59Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.289587Z",
+  "path": "data/articles/2026/12/2026-12-27--bleepingcomputer--38569d1f2d.json"
+}

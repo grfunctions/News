@@ -1,0 +1,42 @@
+{
+  "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+  "category": "general",
+  "summary": "A global law enforcement initiative dubbed Operation HAECHI-VII, coordinated by INTERPOL across 48 jurisdictions, led to the identification of 5,760 suspects and the seizure of approximately $142 million in assets tied to various cyber-enabled financial frauds.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "INTERPOL"
+  ],
+  "affectedIndustries": [
+    "Law Enforcement",
+    "Financial Sector"
+  ],
+  "keyTakeaways": [
+    "Operation HAECHI-VII targeted voice phishing, romance scams, BEC, and online fraud.",
+    "Authorities blocked 163,000 bank accounts and froze 50 virtual asset wallets.",
+    "The five-month effort involved 48 jurisdictions and private sector partners like Meta and Uppsala Security."
+  ],
+  "tags": [
+    "interpol",
+    "financial fraud",
+    "operation haechii",
+    "asset seizure"
+  ],
+  "recordType": "article",
+  "id": "ART-B1B86A7FBE",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "publishedAt": "2026-12-25T22:10:54Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-25T22:10:54Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.288174Z",
+  "path": "data/articles/2026/12/2026-12-25--the-hacker-news--b1b86a7fbe.json"
+}

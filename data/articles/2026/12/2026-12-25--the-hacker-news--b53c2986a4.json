@@ -1,0 +1,42 @@
+{
+  "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+  "category": "research",
+  "summary": "Security researcher Abhinav Agarwal discovered three client certificate verification bypass vulnerabilities in the wolfSSL TLS library. The flaws were patched across versions 5.9.4 and 5.9.6 without dedicated CVE identifiers.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "wolfSSL"
+  ],
+  "affectedIndustries": [
+    "Information Technology",
+    "Embedded Systems"
+  ],
+  "keyTakeaways": [
+    "Three bypasses allowed clients to bypass mTLS verification checks in specific server configurations.",
+    "Fixes were integrated into wolfSSL 5.9.4 and 5.9.6.",
+    "The vendor did not assign dedicated CVEs to these specific bypasses, complicating vulnerability tracking."
+  ],
+  "tags": [
+    "wolfssl",
+    "mtls",
+    "certificate bypass",
+    "tls"
+  ],
+  "recordType": "article",
+  "id": "ART-B53C2986A4",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "publishedAt": "2026-12-25T09:15:38Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-25T09:15:38Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.289006Z",
+  "path": "data/articles/2026/12/2026-12-25--the-hacker-news--b53c2986a4.json"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+  "category": "breach",
+  "summary": "Cryptocurrency exchange Coinbase confirmed that threat actors exploited a deposit processing vulnerability on Christmas Day to steal corporate funds, leading to over $80 million in cryptocurrency withdrawals. Coinbase stated that the bug has been patched and customer funds or operations were not impacted.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Coinbase",
+    "Bybit"
+  ],
+  "affectedIndustries": [
+    "Cryptocurrency",
+    "Financial Services"
+  ],
+  "keyTakeaways": [
+    "A deposit processing bug was exploited to steal corporate cash.",
+    "Over $80 million in crypto withdrawals were traced, primarily in USDC and cbBTC.",
+    "Coinbase patched the bug and is coordinating with exchanges like Bybit to freeze funds."
+  ],
+  "tags": [
+    "Coinbase",
+    "cryptocurrency",
+    "exploit",
+    "theft"
+  ],
+  "recordType": "article",
+  "id": "ART-A5074D175F",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "publishedAt": "2026-12-26T15:32:34Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-26T15:32:34Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.289969Z",
+  "path": "data/articles/2026/12/2026-12-26--bleepingcomputer--a5074d175f.json"
+}

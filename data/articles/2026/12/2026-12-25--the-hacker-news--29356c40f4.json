@@ -1,0 +1,42 @@
+{
+  "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+  "category": "breach",
+  "summary": "Cryptocurrency exchange Coinbase experienced a deposit processing bug that was exploited by attackers to steal corporate cash. The exchange stated that customer funds and internal accounts remained safe, and recovery efforts are underway.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Coinbase"
+  ],
+  "affectedIndustries": [
+    "Cryptocurrency",
+    "Financial Services"
+  ],
+  "keyTakeaways": [
+    "A deposit processing bug allowed attackers to siphon corporate cash from Coinbase.",
+    "On-chain trackers noted tens of millions in unusual stablecoin and cryptocurrency withdrawals.",
+    "Coinbase confirmed customer funds were unaffected and that the bug has been patched."
+  ],
+  "tags": [
+    "coinbase",
+    "crypto",
+    "theft",
+    "bug exploitation"
+  ],
+  "recordType": "article",
+  "id": "ART-29356C40F4",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "publishedAt": "2026-12-25T17:19:21Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-25T17:19:21Z",
+  "lastUpdatedAt": "2026-12-27T18:00:09.288422Z",
+  "path": "data/articles/2026/12/2026-12-25--the-hacker-news--29356c40f4.json"
+}
