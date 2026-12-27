@@ -1,15 +1,775 @@
 {
   "windowHours": 168,
   "timeField": "updated",
-  "generatedAt": "2026-12-27T18:03:29.890653Z",
-  "windowStart": "2026-12-20T18:03:29.890653Z",
-  "windowEnd": "2026-12-27T18:03:29.890653Z",
+  "generatedAt": "2026-12-27T18:08:01.366174Z",
+  "windowStart": "2026-12-20T18:08:01.366174Z",
+  "windowEnd": "2026-12-27T18:08:01.366174Z",
   "counts": {
-    "total": 20,
-    "cves": 2,
+    "total": 35,
+    "cves": 17,
     "articles": 18
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-93304",
+      "title": "wolfSSL TLS 1.2 Client Flaw",
+      "summary": "TLS 1.2 client flaw in wolfSSL fixed in handshake changes.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "wolfSSL"
+      ],
+      "affectedProducts": [
+        "wolfSSL"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "5.9.4"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "TLS",
+      "remediation": "Update wolfSSL.",
+      "tags": [
+        "wolfSSL",
+        "TLS"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+          "publishedAt": "2026-12-25T09:15:38Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T09:15:38Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.365694Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.365694Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-93304.json"
+    },
+    {
+      "cveId": "CVE-2026-154343",
+      "title": "wolfSSL Client Authentication Flaw",
+      "summary": "Flaw involving client authentication in wolfSSL.",
+      "severity": "LOW",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "wolfSSL"
+      ],
+      "affectedProducts": [
+        "wolfSSL"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "5.9.6"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "TLS / Handshake",
+      "remediation": "Update wolfSSL to version 5.9.6 or later.",
+      "tags": [
+        "wolfSSL",
+        "TLS"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+          "publishedAt": "2026-12-25T09:15:38Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T09:15:38Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.365525Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.365525Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-154343.json"
+    },
+    {
+      "cveId": "CVE-2026-154342",
+      "title": "wolfSSL Client Authentication Resumed Session Flaw",
+      "summary": "Flaw involving client authentication on resumed sessions in wolfSSL.",
+      "severity": "LOW",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "wolfSSL"
+      ],
+      "affectedProducts": [
+        "wolfSSL"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "5.9.6"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "TLS / Handshake",
+      "remediation": "Update wolfSSL to version 5.9.6 or later.",
+      "tags": [
+        "wolfSSL",
+        "TLS"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+          "publishedAt": "2026-12-25T09:15:38Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T09:15:38Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.365353Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.365353Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-154342.json"
+    },
+    {
+      "cveId": "CVE-2026-75604",
+      "title": "Next.js Critical Vulnerability",
+      "summary": "Critical vulnerability in Next.js targeted in Cinnabar Starling campaigns.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Vercel"
+      ],
+      "affectedProducts": [
+        "Next.js"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Web Application",
+      "remediation": "Apply latest vendor patches for Next.js.",
+      "tags": [
+        "Next.js",
+        "Web Application"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "publishedAt": "2026-12-25T18:28:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.365163Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.365163Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-75604.json"
+    },
+    {
+      "cveId": "CVE-2026-106125",
+      "title": "Sneeit Framework Vulnerability",
+      "summary": "Vulnerability in Sneeit Framework for WordPress.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "WordPress"
+      ],
+      "affectedProducts": [
+        "Sneeit Framework"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Web Application",
+      "remediation": "Update framework.",
+      "tags": [
+        "WordPress"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "publishedAt": "2026-12-25T18:28:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364994Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.364994Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-106125.json"
+    },
+    {
+      "cveId": "CVE-2026-87902",
+      "title": "WordPress Core Vulnerability",
+      "summary": "Vulnerability in WordPress Core targeted by scanning campaign.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "WordPress"
+      ],
+      "affectedProducts": [
+        "WordPress Core"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Web Application",
+      "remediation": "Update WordPress Core.",
+      "tags": [
+        "WordPress"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "publishedAt": "2026-12-25T18:28:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364816Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.364816Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-87902.json"
+    },
+    {
+      "cveId": "CVE-2026-81780",
+      "title": "Hash Form Vulnerability",
+      "summary": "Vulnerability in Hash Form plugin for WordPress.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "WordPress"
+      ],
+      "affectedProducts": [
+        "Hash Form"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Web Application",
+      "remediation": "Update plugin.",
+      "tags": [
+        "WordPress"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "publishedAt": "2026-12-25T18:28:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364617Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.364617Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-81780.json"
+    },
+    {
+      "cveId": "CVE-2026-32475",
+      "title": "Elementor Pro Vulnerability",
+      "summary": "Vulnerability in Elementor Pro plugin for WordPress.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "WordPress"
+      ],
+      "affectedProducts": [
+        "Elementor Pro"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Web Application",
+      "remediation": "Update plugin.",
+      "tags": [
+        "WordPress"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "publishedAt": "2026-12-25T18:28:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364446Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.364446Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-32475.json"
+    },
+    {
+      "cveId": "CVE-2026-15748",
+      "title": "Forminator WordPress Plugin Vulnerability",
+      "summary": "Vulnerability in Forminator plugin for WordPress.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "WordPress"
+      ],
+      "affectedProducts": [
+        "Forminator"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Web Application",
+      "remediation": "Update plugin.",
+      "tags": [
+        "WordPress"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "publishedAt": "2026-12-25T18:28:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364246Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.364246Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-15748.json"
+    },
+    {
+      "cveId": "CVE-2026-18351",
+      "title": "Drag and Drop File Upload for Elementor Forms Vulnerability",
+      "summary": "Vulnerability in Drag and Drop File Upload for Elementor Forms plugin.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "WordPress"
+      ],
+      "affectedProducts": [
+        "Drag and Drop File Upload for Elementor Forms"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "File Upload",
+      "remediation": "Update plugin.",
+      "tags": [
+        "WordPress"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "publishedAt": "2026-12-25T18:28:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364069Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.364069Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-18351.json"
+    },
+    {
+      "cveId": "CVE-2026-13001",
+      "title": "Poodle Podcast Publisher Vulnerability",
+      "summary": "Vulnerability in Poodle Podcast Publisher plugin for WordPress.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "WordPress"
+      ],
+      "affectedProducts": [
+        "Poodle Podcast Publisher"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Web Application",
+      "remediation": "Update plugin.",
+      "tags": [
+        "WordPress"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "publishedAt": "2026-12-25T18:28:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.363891Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.363891Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-13001.json"
+    },
+    {
+      "cveId": "CVE-2026-5718",
+      "title": "Drag and Drop Multiple File Upload for Contact Form 7 Vulnerability",
+      "summary": "Vulnerability in Drag and Drop Multiple File Upload for Contact Form 7 plugin.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "WordPress"
+      ],
+      "affectedProducts": [
+        "Drag and Drop Multiple File Upload for Contact Form 7"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "File Upload",
+      "remediation": "Update plugin to the latest patched version.",
+      "tags": [
+        "WordPress"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "publishedAt": "2026-12-25T18:28:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.363707Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.363707Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-5718.json"
+    },
+    {
+      "cveId": "CVE-2026-0740",
+      "title": "Ninja Forms File Uploads Vulnerability",
+      "summary": "Vulnerability in Ninja Forms - File Uploads plugin for WordPress exploited in file upload campaigns.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "WordPress"
+      ],
+      "affectedProducts": [
+        "Ninja Forms - File Uploads"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "File Upload / Remote Code Execution",
+      "remediation": "Update the plugin to the latest version.",
+      "tags": [
+        "WordPress",
+        "Web Shell"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "publishedAt": "2026-12-25T18:28:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.363512Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.363512Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-0740.json"
+    },
+    {
+      "cveId": "CVE-2021-21311",
+      "title": "Adminer Server-Side Request Forgery",
+      "summary": "An earlier server-side request forgery vulnerability in Adminer.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Adminer"
+      ],
+      "affectedProducts": [
+        "Adminer"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Server-Side Request Forgery",
+      "remediation": "Update Adminer to a secure patched version.",
+      "tags": [
+        "SSRF",
+        "CISA KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+          "publishedAt": "2026-12-25T15:53:47Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T15:53:47Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.363004Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.363004Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2021/CVE-2021-21311.json"
+    },
+    {
+      "cveId": "CVE-2026-114015",
+      "title": "iOS AirDrop Certificate Validation Bypass",
+      "summary": "A certificate validation flaw in Apple's build of BoringSSL in iOS allowed a nearby attacker to bypass the AirDrop identity check and force iPhones to open AirDrop PDFs without a tap.",
+      "severity": "HIGH",
+      "cvssScore": 8.1,
+      "affectedVendors": [
+        "Apple"
+      ],
+      "affectedProducts": [
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "Safari",
+        "tvOS",
+        "watchOS",
+        "visionOS"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "27.3.1",
+        "18.7.13",
+        "26.7.5",
+        "17.7.12"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Adjacent Network / AirDrop",
+      "remediation": "Update iOS and affected Apple operating systems to the latest security patch versions.",
+      "tags": [
+        "AirDrop",
+        "Certificate Validation",
+        "BoringSSL"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+          "publishedAt": "2026-12-25T06:53:34Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T06:53:34Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.362709Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.362709Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-114015.json"
+    },
     {
       "cveId": "CVE-2026-126983",
       "title": "Windows SMB 3.1.1 Protocol Vulnerability",

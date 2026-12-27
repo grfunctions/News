@@ -1,15 +1,285 @@
 {
-  "generatedAt": "2026-12-27T18:03:29.890653Z",
+  "generatedAt": "2026-12-27T18:08:01.366174Z",
   "retentionDays": 30,
   "counts": {
-    "total": 20,
-    "cves": 2,
+    "total": 35,
+    "cves": 17,
     "articles": 18
   },
   "days": [
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "CVE-2026-93304",
+      "recordType": "cve",
+      "title": "wolfSSL TLS 1.2 Client Flaw",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T09:15:38Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.365694Z",
+      "path": "data/cves/2026/CVE-2026-93304.json"
+    },
+    {
+      "id": "CVE-2026-154343",
+      "recordType": "cve",
+      "title": "wolfSSL Client Authentication Flaw",
+      "severity": "LOW",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T09:15:38Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.365525Z",
+      "path": "data/cves/2026/CVE-2026-154343.json"
+    },
+    {
+      "id": "CVE-2026-154342",
+      "recordType": "cve",
+      "title": "wolfSSL Client Authentication Resumed Session Flaw",
+      "severity": "LOW",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T09:15:38Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.365353Z",
+      "path": "data/cves/2026/CVE-2026-154342.json"
+    },
+    {
+      "id": "CVE-2026-75604",
+      "recordType": "cve",
+      "title": "Next.js Critical Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.365163Z",
+      "path": "data/cves/2026/CVE-2026-75604.json"
+    },
+    {
+      "id": "CVE-2026-106125",
+      "recordType": "cve",
+      "title": "Sneeit Framework Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364994Z",
+      "path": "data/cves/2026/CVE-2026-106125.json"
+    },
+    {
+      "id": "CVE-2026-87902",
+      "recordType": "cve",
+      "title": "WordPress Core Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364816Z",
+      "path": "data/cves/2026/CVE-2026-87902.json"
+    },
+    {
+      "id": "CVE-2026-81780",
+      "recordType": "cve",
+      "title": "Hash Form Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364617Z",
+      "path": "data/cves/2026/CVE-2026-81780.json"
+    },
+    {
+      "id": "CVE-2026-32475",
+      "recordType": "cve",
+      "title": "Elementor Pro Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364446Z",
+      "path": "data/cves/2026/CVE-2026-32475.json"
+    },
+    {
+      "id": "CVE-2026-15748",
+      "recordType": "cve",
+      "title": "Forminator WordPress Plugin Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364246Z",
+      "path": "data/cves/2026/CVE-2026-15748.json"
+    },
+    {
+      "id": "CVE-2026-18351",
+      "recordType": "cve",
+      "title": "Drag and Drop File Upload for Elementor Forms Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.364069Z",
+      "path": "data/cves/2026/CVE-2026-18351.json"
+    },
+    {
+      "id": "CVE-2026-13001",
+      "recordType": "cve",
+      "title": "Poodle Podcast Publisher Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.363891Z",
+      "path": "data/cves/2026/CVE-2026-13001.json"
+    },
+    {
+      "id": "CVE-2026-5718",
+      "recordType": "cve",
+      "title": "Drag and Drop Multiple File Upload for Contact Form 7 Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.363707Z",
+      "path": "data/cves/2026/CVE-2026-5718.json"
+    },
+    {
+      "id": "CVE-2026-0740",
+      "recordType": "cve",
+      "title": "Ninja Forms File Uploads Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.363512Z",
+      "path": "data/cves/2026/CVE-2026-0740.json"
+    },
+    {
+      "id": "CVE-2021-21311",
+      "recordType": "cve",
+      "title": "Adminer Server-Side Request Forgery",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T15:53:47Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.363004Z",
+      "path": "data/cves/2021/CVE-2021-21311.json"
+    },
+    {
+      "id": "CVE-2026-114015",
+      "recordType": "cve",
+      "title": "iOS AirDrop Certificate Validation Bypass",
+      "severity": "HIGH",
+      "cvssScore": 8.1,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T06:53:34Z",
+      "lastUpdatedAt": "2026-12-27T18:08:01.362709Z",
+      "path": "data/cves/2026/CVE-2026-114015.json"
+    },
     {
       "id": "ART-F3A6A4F5A1",
       "recordType": "article",
