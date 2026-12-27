@@ -1,9 +1,9 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2026-12-27T20:19:57.444273Z",
-  "windowStart": "2026-12-26T20:19:57.444273Z",
-  "windowEnd": "2026-12-27T20:19:57.444273Z",
+  "generatedAt": "2026-12-27T21:22:08.309478Z",
+  "windowStart": "2026-12-26T21:22:08.309478Z",
+  "windowEnd": "2026-12-27T21:22:08.309478Z",
   "counts": {
     "total": 35,
     "cves": 17,
