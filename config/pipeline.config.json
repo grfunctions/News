@@ -1,0 +1,225 @@
+{
+  "defaultHours": 24,
+  "maxHours": 720,
+  "retentionDays": 30,
+  "prebuiltWindows": [1, 3, 6, 12, 24, 72, 168],
+  "fallbackModels": [
+    "gemini-3.5-flash-lite",
+    "gemini-helium",
+    "gemini-4-hydrogen"
+  ],
+  "apiKeyEnvVars": [
+    "GEMINI_API_KEY",
+    "GEMINI_API_KEY_2",
+    "GEMINI_API_KEY_3"
+  ],
+  "fallbackOrder": "key-first",
+  "rerunOnExhaustion": true,
+  "rerunDelayMs": 1500,
+  "aiTimeoutMs": 20000,
+  "requestTimeoutSeconds": 20,
+  "maxArticlesPerFeed": 12,
+  "userAgent": "ThreatPulse-RSS-Aggregator/1.0 (+https://github.com/your-org/threatpulse-rss)",
+  "feeds": [
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "category": "news",
+      "enabled": true,
+      "policyNote": "Official public RSS feed"
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "category": "news",
+      "enabled": true,
+      "policyNote": "Official public RSS feed"
+    },
+    {
+      "id": "securityweek",
+      "name": "SecurityWeek",
+      "url": "https://www.securityweek.com/feed/",
+      "category": "news",
+      "enabled": true,
+      "policyNote": "Official public RSS feed"
+    },
+    {
+      "id": "cisa-advisories",
+      "name": "CISA Advisories",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "category": "advisory",
+      "enabled": true,
+      "policyNote": "US Govt public advisory feed"
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "url": "https://www.darkreading.com/rss.xml",
+      "category": "news",
+      "enabled": true,
+      "policyNote": "Official public RSS feed"
+    },
+    {
+      "id": "krebs-on-security",
+      "name": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/feed/",
+      "category": "research",
+      "enabled": true,
+      "policyNote": "Official public RSS feed"
+    },
+    {
+      "id": "help-net-security",
+      "name": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/feed/",
+      "category": "news",
+      "enabled": true,
+      "policyNote": "Official public RSS feed"
+    },
+    {
+      "id": "schneier-on-security",
+      "name": "Schneier on Security",
+      "url": "https://www.schneier.com/feed/atom/",
+      "category": "research",
+      "enabled": true,
+      "policyNote": "Official public Atom feed"
+    }
+  ],
+  "cveSchema": {
+    "type": "object",
+    "description": "Replace the properties below with your exact custom CVE structure at any time.",
+    "properties": {
+      "cveId": {
+        "type": "string",
+        "description": "Canonical CVE identifier in format CVE-YYYY-NNNN."
+      },
+      "title": {
+        "type": "string",
+        "description": "Concise vulnerability headline."
+      },
+      "summary": {
+        "type": "string",
+        "description": "Clear factual technical summary of the vulnerability, impact, and context."
+      },
+      "severity": {
+        "type": "string",
+        "description": "CVSS v3/v4 qualitative rating: 9.0-10.0 CRITICAL, 7.0-8.9 HIGH, 4.0-6.9 MEDIUM, 0.1-3.9 LOW, else UNKNOWN.",
+        "enum": ["CRITICAL", "HIGH", "MEDIUM", "LOW", "UNKNOWN"]
+      },
+      "cvssScore": {
+        "type": "number",
+        "description": "CVSS v3/v4 base score if explicitly mentioned, otherwise 0."
+      },
+      "affectedVendors": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "affectedProducts": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "affectedVersions": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "patchedVersions": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "activelyExploited": {
+        "type": "boolean"
+      },
+      "pocAvailable": {
+        "type": "boolean"
+      },
+      "cisaKev": {
+        "type": "boolean"
+      },
+      "attackVector": {
+        "type": "string",
+        "description": "Attack vector or weakness type (e.g., Remote Code Execution, Auth Bypass, SQLi)."
+      },
+      "remediation": {
+        "type": "string",
+        "description": "Actionable patching, workaround, or mitigation guidance."
+      },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string" }
+      }
+    },
+    "required": [
+      "cveId",
+      "title",
+      "summary",
+      "severity",
+      "affectedVendors",
+      "affectedProducts",
+      "activelyExploited",
+      "pocAvailable",
+      "cisaKev",
+      "remediation"
+    ]
+  },
+  "articleSchema": {
+    "type": "object",
+    "description": "Separate schema for informational security news articles that do not center on a CVE ID.",
+    "properties": {
+      "title": {
+        "type": "string",
+        "description": "Concise headline for the news article."
+      },
+      "category": {
+        "type": "string",
+        "enum": [
+          "breach",
+          "malware",
+          "ransomware",
+          "apt",
+          "policy",
+          "research",
+          "advisory",
+          "general"
+        ]
+      },
+      "summary": {
+        "type": "string",
+        "description": "Factual 2-4 sentence summary of the article."
+      },
+      "threatActors": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "malwareFamilies": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "affectedOrganizations": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "affectedIndustries": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "keyTakeaways": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string" }
+      }
+    },
+    "required": [
+      "title",
+      "category",
+      "summary",
+      "threatActors",
+      "malwareFamilies",
+      "affectedOrganizations",
+      "keyTakeaways"
+    ]
+  }
+}

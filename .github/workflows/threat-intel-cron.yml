@@ -1,0 +1,87 @@
+name: ThreatPulse RSS Cron & Pages Deploy
+
+on:
+  schedule:
+    # Runs every 1 hour (UTC) to keep 1h, 3h, 6h, 12h, 24h, 72h, and 168h snapshots fresh
+    - cron: '0 * * * *'
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: 'Lookback window X in hours'
+        required: false
+        default: '24'
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: threatpulse-cron-and-pages
+  cancel-in-progress: false
+
+jobs:
+  scrape-extract-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Python RSS pipeline (3x3 fallback + rerun + 30d prune)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+        run: |
+          HOURS="${{ inputs.hours || '24' }}"
+          python3 pipeline/run_pipeline.py --hours "$HOURS" --trigger cron
+
+      - name: Commit updated sharded data/ files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(intel): update threat feed data & prune >30d records"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install dependencies and build static GitHub Pages bundle
+        env:
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/
+        run: |
+          npm ci
+          npm run build
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

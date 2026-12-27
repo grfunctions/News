@@ -1,0 +1,6 @@
+{
+  "name": "ThreatPulse RSS",
+  "description": "Multi-agent cybersecurity RSS intelligence pipeline with Python scraping, per-source CVE extraction, AI deduplication and in-place updates, informational news formatting, 3x3 model/key fallback matrix, and GitHub Actions cron + Pages export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
