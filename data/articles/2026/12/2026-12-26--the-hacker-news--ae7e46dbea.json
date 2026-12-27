@@ -1,0 +1,51 @@
+{
+  "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+  "category": "malware",
+  "summary": "Australian fashion retailer Supré suffered a card-skimming attack affecting over 32,000 customers. The campaign, attributed to threat actors using WebRTC to exfiltrate data, targeted third-party open-source components, widgets, and open-source CDNs to inject the malware without directly breaching core retail websites.",
+  "threatActors": [
+    "KghRtc",
+    "QuickFetch",
+    "RTCGnaw"
+  ],
+  "malwareFamilies": [
+    "Magecart",
+    "KghRtc",
+    "RTCGnaw"
+  ],
+  "affectedOrganizations": [
+    "Supré",
+    "Electrolux"
+  ],
+  "affectedIndustries": [
+    "Retail",
+    "E-commerce"
+  ],
+  "keyTakeaways": [
+    "Over 32,000 Supré customers potentially impacted by WebRTC-based skimming.",
+    "Skimmers infiltrate sites via third-party CDN scripts, accessibility widgets, and ad tags.",
+    "Exfiltration via WebRTC allows data to bypass ordinary web logs."
+  ],
+  "tags": [
+    "Magecart",
+    "WebRTC",
+    "Credit Card Skimmer",
+    "E-commerce"
+  ],
+  "recordType": "article",
+  "id": "ART-AE7E46DBEA",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "publishedAt": "2026-12-26T06:46:11Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-26T06:46:11Z",
+  "lastUpdatedAt": "2026-12-27T18:03:29.889933Z",
+  "path": "data/articles/2026/12/2026-12-26--the-hacker-news--ae7e46dbea.json"
+}

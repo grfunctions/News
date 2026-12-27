@@ -1,15 +1,69 @@
 {
-  "generatedAt": "2026-12-27T18:00:09.290897Z",
+  "generatedAt": "2026-12-27T18:03:29.890653Z",
   "retentionDays": 30,
   "counts": {
-    "total": 17,
+    "total": 20,
     "cves": 2,
-    "articles": 15
+    "articles": 18
   },
   "days": [
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-F3A6A4F5A1",
+      "recordType": "article",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-27T15:37:46Z",
+      "lastUpdatedAt": "2026-12-27T18:03:29.890445Z",
+      "path": "data/articles/2026/12/2026-12-27--bleepingcomputer--f3a6a4f5a1.json"
+    },
+    {
+      "id": "ART-B06E0D0936",
+      "recordType": "article",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:03:29.890218Z",
+      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--b06e0d0936.json"
+    },
+    {
+      "id": "ART-AE7E46DBEA",
+      "recordType": "article",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-26T06:46:11Z",
+      "lastUpdatedAt": "2026-12-27T18:03:29.889933Z",
+      "path": "data/articles/2026/12/2026-12-26--the-hacker-news--ae7e46dbea.json"
+    },
     {
       "id": "ART-2BF3199592",
       "recordType": "article",

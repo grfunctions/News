@@ -1,0 +1,44 @@
+{
+  "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+  "category": "malware",
+  "summary": "A large-scale campaign leveraged an Indonesian university's firewall as infrastructure to scan over 351,000 WordPress sites for vulnerable plugins. The attacker utilized file upload flaws to deploy web shells for persistence and exfiltrate data, with artifacts pointing to potential AI-assisted workflow generation.",
+  "threatActors": [
+    "Cinnabar Starling"
+  ],
+  "malwareFamilies": [
+    "Alfa Team"
+  ],
+  "affectedOrganizations": [],
+  "affectedIndustries": [
+    "Education",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "Over 351,000 WordPress websites scanned using a compromised university firewall.",
+    "Exploited numerous WordPress plugin vulnerabilities to install web shells.",
+    "Indicators suggest potential AI-assisted tooling usage by the operators."
+  ],
+  "tags": [
+    "WordPress",
+    "Web Shell",
+    "Scanner",
+    "AI-Assisted"
+  ],
+  "recordType": "article",
+  "id": "ART-B06E0D0936",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "publishedAt": "2026-12-25T18:28:52Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-25T18:28:52Z",
+  "lastUpdatedAt": "2026-12-27T18:03:29.890218Z",
+  "path": "data/articles/2026/12/2026-12-25--the-hacker-news--b06e0d0936.json"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Rogers warns of data breach impacting internet and TV customers",
+  "category": "breach",
+  "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal customer support system. The compromised system exposed names, addresses, emails, phone numbers, and account numbers for customers in Ontario, New Brunswick, and Newfoundland.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Rogers Communications"
+  ],
+  "affectedIndustries": [
+    "Telecommunications"
+  ],
+  "keyTakeaways": [
+    "Rogers discovered unauthorized third-party access on December 20.",
+    "Financial data, passwords, and dates of birth were not exposed in the incident.",
+    "Customers are advised to remain vigilant for phishing attempts."
+  ],
+  "tags": [
+    "Data Breach",
+    "Rogers",
+    "Telecommunications"
+  ],
+  "recordType": "article",
+  "id": "ART-F3A6A4F5A1",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "publishedAt": "2026-12-27T15:37:46Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-27T15:37:46Z",
+  "lastUpdatedAt": "2026-12-27T18:03:29.890445Z",
+  "path": "data/articles/2026/12/2026-12-27--bleepingcomputer--f3a6a4f5a1.json"
+}

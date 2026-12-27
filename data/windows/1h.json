@@ -1,13 +1,13 @@
 {
   "windowHours": 1,
   "timeField": "updated",
-  "generatedAt": "2026-12-27T18:00:09.290897Z",
-  "windowStart": "2026-12-27T17:00:09.290897Z",
-  "windowEnd": "2026-12-27T18:00:09.290897Z",
+  "generatedAt": "2026-12-27T18:03:29.890653Z",
+  "windowStart": "2026-12-27T17:03:29.890653Z",
+  "windowEnd": "2026-12-27T18:03:29.890653Z",
   "counts": {
-    "total": 17,
+    "total": 20,
     "cves": 2,
-    "articles": 15
+    "articles": 18
   },
   "cves": [
     {
@@ -141,6 +141,141 @@
     }
   ],
   "articles": [
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "category": "breach",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal customer support system. The compromised system exposed names, addresses, emails, phone numbers, and account numbers for customers in Ontario, New Brunswick, and Newfoundland.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Rogers Communications"
+      ],
+      "affectedIndustries": [
+        "Telecommunications"
+      ],
+      "keyTakeaways": [
+        "Rogers discovered unauthorized third-party access on December 20.",
+        "Financial data, passwords, and dates of birth were not exposed in the incident.",
+        "Customers are advised to remain vigilant for phishing attempts."
+      ],
+      "tags": [
+        "Data Breach",
+        "Rogers",
+        "Telecommunications"
+      ],
+      "recordType": "article",
+      "id": "ART-F3A6A4F5A1",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Rogers warns of data breach impacting internet and TV customers",
+          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+          "publishedAt": "2026-12-27T15:37:46Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-27T15:37:46Z",
+      "lastUpdatedAt": "2026-12-27T18:03:29.890445Z",
+      "path": "data/articles/2026/12/2026-12-27--bleepingcomputer--f3a6a4f5a1.json"
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "category": "malware",
+      "summary": "A large-scale campaign leveraged an Indonesian university's firewall as infrastructure to scan over 351,000 WordPress sites for vulnerable plugins. The attacker utilized file upload flaws to deploy web shells for persistence and exfiltrate data, with artifacts pointing to potential AI-assisted workflow generation.",
+      "threatActors": [
+        "Cinnabar Starling"
+      ],
+      "malwareFamilies": [
+        "Alfa Team"
+      ],
+      "affectedOrganizations": [],
+      "affectedIndustries": [
+        "Education",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Over 351,000 WordPress websites scanned using a compromised university firewall.",
+        "Exploited numerous WordPress plugin vulnerabilities to install web shells.",
+        "Indicators suggest potential AI-assisted tooling usage by the operators."
+      ],
+      "tags": [
+        "WordPress",
+        "Web Shell",
+        "Scanner",
+        "AI-Assisted"
+      ],
+      "recordType": "article",
+      "id": "ART-B06E0D0936",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+          "publishedAt": "2026-12-25T18:28:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "lastUpdatedAt": "2026-12-27T18:03:29.890218Z",
+      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--b06e0d0936.json"
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "category": "malware",
+      "summary": "Australian fashion retailer Supré suffered a card-skimming attack affecting over 32,000 customers. The campaign, attributed to threat actors using WebRTC to exfiltrate data, targeted third-party open-source components, widgets, and open-source CDNs to inject the malware without directly breaching core retail websites.",
+      "threatActors": [
+        "KghRtc",
+        "QuickFetch",
+        "RTCGnaw"
+      ],
+      "malwareFamilies": [
+        "Magecart",
+        "KghRtc",
+        "RTCGnaw"
+      ],
+      "affectedOrganizations": [
+        "Supré",
+        "Electrolux"
+      ],
+      "affectedIndustries": [
+        "Retail",
+        "E-commerce"
+      ],
+      "keyTakeaways": [
+        "Over 32,000 Supré customers potentially impacted by WebRTC-based skimming.",
+        "Skimmers infiltrate sites via third-party CDN scripts, accessibility widgets, and ad tags.",
+        "Exfiltration via WebRTC allows data to bypass ordinary web logs."
+      ],
+      "tags": [
+        "Magecart",
+        "WebRTC",
+        "Credit Card Skimmer",
+        "E-commerce"
+      ],
+      "recordType": "article",
+      "id": "ART-AE7E46DBEA",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+          "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+          "publishedAt": "2026-12-26T06:46:11Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-26T06:46:11Z",
+      "lastUpdatedAt": "2026-12-27T18:03:29.889933Z",
+      "path": "data/articles/2026/12/2026-12-26--the-hacker-news--ae7e46dbea.json"
+    },
     {
       "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
       "category": "general",
