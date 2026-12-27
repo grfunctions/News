@@ -33,11 +33,6 @@ jobs:
         run: |
           git clone --depth=1 --branch "${{ github.ref_name }}" "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" .
 
-      - name: Setup Python 3.11
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
       - name: Run Python RSS pipeline (3x3 fallback + rerun + 30d prune)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -60,17 +55,11 @@ jobs:
             git push
           fi
 
-      - name: Setup Node.js 22
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-          cache: npm
-
       - name: Install dependencies and build static GitHub Pages bundle
         env:
           VITE_BASE_PATH: /${{ github.event.repository.name }}/
         run: |
-          npm ci
+          npm install --no-audit --no-fund
           npm run build
 
       - name: Configure GitHub Pages
