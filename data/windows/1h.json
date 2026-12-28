@@ -1,14 +1,332 @@
 {
   "windowHours": 1,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T02:41:51.580189Z",
-  "windowStart": "2026-12-28T01:41:51.580189Z",
-  "windowEnd": "2026-12-28T02:41:51.580189Z",
+  "generatedAt": "2026-12-28T03:45:20.442057Z",
+  "windowStart": "2026-12-28T02:45:20.442057Z",
+  "windowEnd": "2026-12-28T03:45:20.442057Z",
   "counts": {
-    "total": 0,
-    "cves": 0,
+    "total": 6,
+    "cves": 6,
     "articles": 0
   },
-  "cves": [],
+  "cves": [
+    {
+      "cveId": "CVE-2026-160641",
+      "title": "Vim Import Line Code Execution",
+      "summary": "Code execution vulnerability through the gf command on a crafted Vim import line.",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Vim"
+      ],
+      "affectedProducts": [
+        "Vim"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "9.2.1611"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Code Execution",
+      "remediation": "Update Vim to patch 9.2.1611 or later.",
+      "tags": [
+        "Vim",
+        "Code Execution"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "publishedAt": "2026-12-28T03:04:29Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.441831Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T03:45:20.441831Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160641.json"
+    },
+    {
+      "cveId": "CVE-2026-160593",
+      "title": "Vim Netrw Command Injection",
+      "summary": "Command injection vulnerability through remote and marked file names in netrw for Vim.",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Vim"
+      ],
+      "affectedProducts": [
+        "Vim"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "9.2.1610"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Command Injection",
+      "remediation": "Update Vim to patch 9.2.1610 or later.",
+      "tags": [
+        "Vim",
+        "Netrw",
+        "Command Injection"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "publishedAt": "2026-12-28T03:04:29Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.441652Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T03:45:20.441652Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160593.json"
+    },
+    {
+      "cveId": "CVE-2026-160592",
+      "title": "Vim Directory Name Command Execution",
+      "summary": "Command execution vulnerability through backticks in a directory name in Vim.",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Vim"
+      ],
+      "affectedProducts": [
+        "Vim"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "9.2.1609"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Command Execution",
+      "remediation": "Update Vim to patch 9.2.1609 or later.",
+      "tags": [
+        "Vim",
+        "Command Execution"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "publishedAt": "2026-12-28T03:04:29Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.441457Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T03:45:20.441457Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160592.json"
+    },
+    {
+      "cveId": "CVE-2026-160589",
+      "title": "Vim Cucumber Feature File Code Injection",
+      "summary": "Code injection vulnerability in Vim when opening a cucumber feature file.",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Vim"
+      ],
+      "affectedProducts": [
+        "Vim"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "9.2.1607"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Code Injection",
+      "remediation": "Update Vim to patch 9.2.1607 or later.",
+      "tags": [
+        "Vim",
+        "Code Injection"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "publishedAt": "2026-12-28T03:04:29Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.441223Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T03:45:20.441223Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160589.json"
+    },
+    {
+      "cveId": "CVE-2026-160590",
+      "title": "Vim Ruby File Code Injection",
+      "summary": "Code injection vulnerability in Vim when opening a Ruby file.",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Vim"
+      ],
+      "affectedProducts": [
+        "Vim"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "9.2.1606"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Code Injection",
+      "remediation": "Update Vim to patch 9.2.1606 or later.",
+      "tags": [
+        "Vim",
+        "Code Injection"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "publishedAt": "2026-12-28T03:04:29Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.441013Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T03:45:20.441013Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160590.json"
+    },
+    {
+      "cveId": "CVE-2026-160591",
+      "title": "Vim Key Codes Set from Modeline Command Execution",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the user due to key codes being improperly set from a modeline.",
+      "severity": "HIGH",
+      "cvssScore": 8.5,
+      "affectedVendors": [
+        "Vim"
+      ],
+      "affectedProducts": [
+        "Vim"
+      ],
+      "affectedVersions": [
+        "before 9.2.1608"
+      ],
+      "patchedVersions": [
+        "9.2.1608",
+        "9.2.1611"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Update to Vim patch 9.2.1608 or later (9.2.1611 recommended to receive all batch patches).",
+      "tags": [
+        "Vim",
+        "Modeline",
+        "RCE"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "publishedAt": "2026-12-28T03:04:29Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.440682Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T03:45:20.440682Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160591.json"
+    }
+  ],
   "articles": []
 }

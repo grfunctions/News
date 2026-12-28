@@ -1,15 +1,124 @@
 {
-  "generatedAt": "2026-12-28T02:41:51.580189Z",
+  "generatedAt": "2026-12-28T03:45:20.442057Z",
   "retentionDays": 30,
   "counts": {
-    "total": 35,
-    "cves": 17,
+    "total": 41,
+    "cves": 23,
     "articles": 18
   },
   "days": [
+    "2026-12-28",
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "CVE-2026-160641",
+      "recordType": "cve",
+      "title": "Vim Import Line Code Execution",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.441831Z",
+      "path": "data/cves/2026/CVE-2026-160641.json"
+    },
+    {
+      "id": "CVE-2026-160593",
+      "recordType": "cve",
+      "title": "Vim Netrw Command Injection",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.441652Z",
+      "path": "data/cves/2026/CVE-2026-160593.json"
+    },
+    {
+      "id": "CVE-2026-160592",
+      "recordType": "cve",
+      "title": "Vim Directory Name Command Execution",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.441457Z",
+      "path": "data/cves/2026/CVE-2026-160592.json"
+    },
+    {
+      "id": "CVE-2026-160589",
+      "recordType": "cve",
+      "title": "Vim Cucumber Feature File Code Injection",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.441223Z",
+      "path": "data/cves/2026/CVE-2026-160589.json"
+    },
+    {
+      "id": "CVE-2026-160590",
+      "recordType": "cve",
+      "title": "Vim Ruby File Code Injection",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.441013Z",
+      "path": "data/cves/2026/CVE-2026-160590.json"
+    },
+    {
+      "id": "CVE-2026-160591",
+      "recordType": "cve",
+      "title": "Vim Key Codes Set from Modeline Command Execution",
+      "severity": "HIGH",
+      "cvssScore": 8.5,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-28T03:45:20.440682Z",
+      "path": "data/cves/2026/CVE-2026-160591.json"
+    },
     {
       "id": "CVE-2026-93304",
       "recordType": "cve",
