@@ -1,7 +1,25 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T08:21:18.458234Z",
+  "generatedAt": "2026-12-28T09:51:28.170642Z",
   "entries": [
+    {
+      "id": "ART-0DC8260047",
+      "recordType": "article",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T09:04:53Z",
+      "lastUpdatedAt": "2026-12-28T09:51:28.170361Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--0dc8260047.json"
+    },
     {
       "id": "ART-86CB7F16F7",
       "recordType": "article",

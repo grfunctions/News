@@ -1,101 +1,61 @@
 {
   "windowHours": 1,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T08:21:18.458234Z",
-  "windowStart": "2026-12-28T07:21:18.458234Z",
-  "windowEnd": "2026-12-28T08:21:18.458234Z",
+  "generatedAt": "2026-12-28T09:51:28.170642Z",
+  "windowStart": "2026-12-28T08:51:28.170642Z",
+  "windowEnd": "2026-12-28T09:51:28.170642Z",
   "counts": {
-    "total": 2,
+    "total": 1,
     "cves": 0,
-    "articles": 2
+    "articles": 1
   },
   "cves": [],
   "articles": [
     {
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "category": "advisory",
-      "summary": "PaperCut warned customers of targeted AI-assisted attacks exploiting zero-day vulnerabilities in its NG/MF printing software as part of complex multi-step exploits identified by Anthropic. Administrators were advised to disconnect internet-facing servers until emergency patches could be applied. The attacks mark the second AI-assisted campaign targeting PaperCut within four months.",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "category": "breach",
+      "summary": "Education technology company Blackboard took its learning management system offline worldwide after a cyberattack impacted nearly 1,000 institutions across more than 70 countries. Hackers accessed a limited number of customer LMS environments via a single sign-on configuration issue. Restoration efforts began on December 27, with the company expecting most customers to be back online within 24 to 36 hours.",
       "threatActors": [],
       "malwareFamilies": [],
       "affectedOrganizations": [
-        "PaperCut",
-        "Anthropic"
+        "Blackboard",
+        "Boston University",
+        "Syracuse University",
+        "KU Leuven",
+        "University of Antwerp"
       ],
       "affectedIndustries": [
-        "Software",
-        "Information Technology"
+        "Education",
+        "Technology"
       ],
       "keyTakeaways": [
-        "PaperCut NG/MF zero-day vulnerabilities were actively exploited in AI-assisted multi-step attacks.",
-        "Anthropic security researchers used Claude to identify and reproduce the complex exploit chains.",
-        "PaperCut released emergency patches for version 26 and 25 instances while advising users to temporarily block inbound connections."
+        "Blackboard suffered a global outage after a cyberattack exposed LMS environments of a limited number of customers via an SSO configuration issue.",
+        "The attack impacted higher education institutions globally across the Americas, Europe, Middle East, Africa, and Asia Pacific.",
+        "Restoration efforts are underway, with impacted institutions advised to verify configurations before regaining access."
       ],
       "tags": [
-        "PaperCut",
-        "Zero-Day",
-        "AI-Assisted",
-        "Vulnerability"
+        "Blackboard",
+        "Data Breach",
+        "Edtech",
+        "SSO"
       ],
       "recordType": "article",
-      "id": "ART-86CB7F16F7",
+      "id": "ART-0DC8260047",
       "sources": [
         {
           "sourceId": "securityweek",
           "sourceName": "SecurityWeek",
-          "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-          "publishedAt": "2026-12-28T07:27:09Z"
+          "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+          "publishedAt": "2026-12-28T09:04:53Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-28T07:27:09Z",
-      "lastUpdatedAt": "2026-12-28T08:21:18.458096Z",
-      "path": "data/articles/2026/12/2026-12-28--securityweek--86cb7f16f7.json"
-    },
-    {
-      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-      "category": "policy",
-      "summary": "A Dutch court ordered an immediate ban on the sale of Meta smart glasses in the Netherlands due to large-scale and structural privacy risks from built-in cameras. Meta disagreed with the ruling and announced plans to appeal. Similar concerns and proposed restrictions have emerged in other regions like Norway and California.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Meta",
-        "Hans Anders"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Retail"
-      ],
-      "keyTakeaways": [
-        "A Dutch court banned the sale of Meta smart glasses in the Netherlands over privacy concerns.",
-        "Meta faces daily fines up to 10.7 million euros if it fails to comply with the sales ban and AI training restrictions.",
-        "Meta has vowed to appeal the decision, arguing its products comply with EU regulations like the GDPR."
-      ],
-      "tags": [
-        "Privacy",
-        "Smart Glasses",
-        "Meta",
-        "Netherlands"
-      ],
-      "recordType": "article",
-      "id": "ART-0D1CA240E1",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-          "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-          "publishedAt": "2026-12-28T07:50:08Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T07:50:08Z",
-      "lastUpdatedAt": "2026-12-28T08:21:18.457870Z",
-      "path": "data/articles/2026/12/2026-12-28--securityweek--0d1ca240e1.json"
+      "publishedAt": "2026-12-28T09:04:53Z",
+      "lastUpdatedAt": "2026-12-28T09:51:28.170361Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--0dc8260047.json"
     }
   ]
 }

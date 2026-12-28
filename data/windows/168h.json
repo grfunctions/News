@@ -1,13 +1,13 @@
 {
   "windowHours": 168,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T08:21:18.458234Z",
-  "windowStart": "2026-12-21T08:21:18.458234Z",
-  "windowEnd": "2026-12-28T08:21:18.458234Z",
+  "generatedAt": "2026-12-28T09:51:28.170642Z",
+  "windowStart": "2026-12-21T09:51:28.170642Z",
+  "windowEnd": "2026-12-28T09:51:28.170642Z",
   "counts": {
-    "total": 55,
+    "total": 56,
     "cves": 27,
-    "articles": 28
+    "articles": 29
   },
   "cves": [
     {
@@ -1435,6 +1435,52 @@
     }
   ],
   "articles": [
+    {
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "category": "breach",
+      "summary": "Education technology company Blackboard took its learning management system offline worldwide after a cyberattack impacted nearly 1,000 institutions across more than 70 countries. Hackers accessed a limited number of customer LMS environments via a single sign-on configuration issue. Restoration efforts began on December 27, with the company expecting most customers to be back online within 24 to 36 hours.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Blackboard",
+        "Boston University",
+        "Syracuse University",
+        "KU Leuven",
+        "University of Antwerp"
+      ],
+      "affectedIndustries": [
+        "Education",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Blackboard suffered a global outage after a cyberattack exposed LMS environments of a limited number of customers via an SSO configuration issue.",
+        "The attack impacted higher education institutions globally across the Americas, Europe, Middle East, Africa, and Asia Pacific.",
+        "Restoration efforts are underway, with impacted institutions advised to verify configurations before regaining access."
+      ],
+      "tags": [
+        "Blackboard",
+        "Data Breach",
+        "Edtech",
+        "SSO"
+      ],
+      "recordType": "article",
+      "id": "ART-0DC8260047",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+          "publishedAt": "2026-12-28T09:04:53Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T09:04:53Z",
+      "lastUpdatedAt": "2026-12-28T09:51:28.170361Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--0dc8260047.json"
+    },
     {
       "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
       "category": "advisory",
