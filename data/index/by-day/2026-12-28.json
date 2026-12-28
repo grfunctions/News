@@ -1,7 +1,133 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T04:55:05.686075Z",
+  "generatedAt": "2026-12-28T05:49:40.123131Z",
   "entries": [
+    {
+      "id": "ART-3E9B75D72A",
+      "recordType": "article",
+      "title": "The old data you delete today could be what AI needs tomorrow",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T05:00:31Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.123069Z",
+      "path": "data/articles/2026/12/2026-12-28--help-net-security--3e9b75d72a.json"
+    },
+    {
+      "id": "ART-C74F296EB4",
+      "recordType": "article",
+      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T05:30:31Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.122952Z",
+      "path": "data/articles/2026/12/2026-12-28--help-net-security--c74f296eb4.json"
+    },
+    {
+      "id": "ART-6B68995390",
+      "recordType": "article",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:49:24Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.122848Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--6b68995390.json"
+    },
+    {
+      "id": "ART-C923650942",
+      "recordType": "article",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T04:34:56Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.122750Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--c923650942.json"
+    },
+    {
+      "id": "CVE-2026-146890",
+      "recordType": "cve",
+      "title": "Apache Airflow Kafka Provider OAuth Token Leak",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T04:16:20Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.122443Z",
+      "path": "data/cves/2026/CVE-2026-146890.json"
+    },
+    {
+      "id": "CVE-2026-137445",
+      "recordType": "cve",
+      "title": "Apache Airflow Keycloak Provider Information Disclosure",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T04:16:20Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.122333Z",
+      "path": "data/cves/2026/CVE-2026-137445.json"
+    },
+    {
+      "id": "CVE-2026-149118",
+      "recordType": "cve",
+      "title": "Apache ActiveMQ Classic WebSocket RCE Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T04:16:20Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.121962Z",
+      "path": "data/cves/2026/CVE-2026-149118.json"
+    },
     {
       "id": "CVE-2026-160641",
       "recordType": "cve",

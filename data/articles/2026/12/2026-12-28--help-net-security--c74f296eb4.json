@@ -1,0 +1,57 @@
+{
+  "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+  "category": "general",
+  "summary": "In a series of Help Net Security interviews, CISOs from various industries discuss security issues, expanding responsibilities, AI governance, vulnerability prioritization, industrial cybersecurity, and operational resilience. Leaders from U.S. Bank, Qualys, Zurich, Google Cloud, and other organizations share insights on managing evolving risks and resource allocation.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "U.S. Bank",
+    "Qualys",
+    "City of Zurich",
+    "Google Cloud",
+    "Bellini Capital",
+    "ConnectSecure",
+    "Immuta",
+    "Cohesity",
+    "Marathon Petroleum",
+    "Orbia",
+    "Aisle"
+  ],
+  "affectedIndustries": [
+    "Banking and Finance",
+    "Cybersecurity",
+    "Public Sector",
+    "Cloud Computing",
+    "Energy",
+    "Critical Infrastructure"
+  ],
+  "keyTakeaways": [
+    "CISOs face expanding responsibilities encompassing AI governance, fraud prevention, operational resilience, and third-party risk management.",
+    "Effective vulnerability prioritization requires combining risk-based models, threat intelligence, and active exploit tracking.",
+    "Securing autonomous AI agents requires task-specific access controls, traceable authorization chains, and appropriate logging."
+  ],
+  "tags": [
+    "AI governance",
+    "CISO",
+    "vulnerability management",
+    "operational resilience",
+    "OT security"
+  ],
+  "recordType": "article",
+  "id": "ART-C74F296EB4",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+      "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+      "publishedAt": "2026-12-28T05:30:31Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T05:30:31Z",
+  "lastUpdatedAt": "2026-12-28T05:49:40.122952Z",
+  "path": "data/articles/2026/12/2026-12-28--help-net-security--c74f296eb4.json"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+  "category": "breach",
+  "summary": "An unidentified intruder accessed a limited number of temporary cloud sandboxes at Mistral AI in early November, potentially exposing source code, uploaded files, and session histories. Mistral stated it contained the access within hours, revoked system credentials, and shut down affected environments, while advising users to rotate any stored secrets.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Mistral AI"
+  ],
+  "affectedIndustries": [
+    "Artificial Intelligence",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "Intruder accessed temporary cloud workspaces (Vibe sandboxes) on November 3 and 4.",
+    "Potentially exposed data includes source code, uploaded files, session histories, and stored credentials.",
+    "Mistral AI revoked system credentials and shut down affected sandboxes; affected users are advised to rotate secrets and review logs."
+  ],
+  "tags": [
+    "Mistral AI",
+    "Cloud Security",
+    "Data Breach",
+    "Sandboxes"
+  ],
+  "recordType": "article",
+  "id": "ART-C923650942",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "publishedAt": "2026-12-28T04:34:56Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T04:34:56Z",
+  "lastUpdatedAt": "2026-12-28T05:49:40.122750Z",
+  "path": "data/articles/2026/12/2026-12-28--the-hacker-news--c923650942.json"
+}

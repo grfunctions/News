@@ -1,0 +1,42 @@
+{
+  "title": "The old data you delete today could be what AI needs tomorrow",
+  "category": "general",
+  "summary": "A survey by Seagate reveals that many companies clearing out old data to save on storage costs later regret it, particularly as future AI projects require historical data. A significant percentage of businesses that cut back on data retention faced costs exceeding half a million dollars due to lost access, highlighting the need for cross-departmental collaboration before data deletion.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Seagate"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Data Storage"
+  ],
+  "keyTakeaways": [
+    "Over 80% of companies surveyed cut back on data retention due to cost or capacity pressures, and roughly 70% of those later needed the data.",
+    "Deleting historical data can severely impact future AI projects that rely on old video, audio, images, and text.",
+    "Data retention decisions should involve technology, AI, finance, and business leaders rather than relying solely on IT operations."
+  ],
+  "tags": [
+    "data retention",
+    "storage",
+    "artificial intelligence",
+    "Seagate"
+  ],
+  "recordType": "article",
+  "id": "ART-3E9B75D72A",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "The old data you delete today could be what AI needs tomorrow",
+      "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+      "publishedAt": "2026-12-28T05:00:31Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T05:00:31Z",
+  "lastUpdatedAt": "2026-12-28T05:49:40.123069Z",
+  "path": "data/articles/2026/12/2026-12-28--help-net-security--3e9b75d72a.json"
+}

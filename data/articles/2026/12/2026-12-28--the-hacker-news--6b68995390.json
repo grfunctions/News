@@ -1,0 +1,44 @@
+{
+  "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+  "category": "breach",
+  "summary": "Halo Service Solutions took its entire hosted HaloPSA platform offline after a researcher published an unauthenticated exploit chain dubbed 'Halo2Shell' allowing remote code execution. While hosted instances were patched and taken offline as a precaution, self-hosted operators were urged to apply firewall rules or take servers down until patches are available.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Halo Service Solutions",
+    "HaloPSA"
+  ],
+  "affectedIndustries": [
+    "Managed Service Providers (MSPs)",
+    "IT Services"
+  ],
+  "keyTakeaways": [
+    "Publicly released unauthenticated exploit chain ('Halo2Shell') allows code execution on HaloPSA servers.",
+    "Halo took all hosted instances offline globally as a precaution while rolling out critical patches.",
+    "Self-hosted customers must manually block specific API endpoints at the WAF or take their instances offline until fixes are deployed."
+  ],
+  "tags": [
+    "HaloPSA",
+    "Halo2Shell",
+    "RCE",
+    "MSPs",
+    "Incident Response"
+  ],
+  "recordType": "article",
+  "id": "ART-6B68995390",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "publishedAt": "2026-12-28T03:49:24Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T03:49:24Z",
+  "lastUpdatedAt": "2026-12-28T05:49:40.122848Z",
+  "path": "data/articles/2026/12/2026-12-28--the-hacker-news--6b68995390.json"
+}

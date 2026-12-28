@@ -1,15 +1,182 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T04:55:05.686075Z",
-  "windowStart": "2026-12-27T04:55:05.686075Z",
-  "windowEnd": "2026-12-28T04:55:05.686075Z",
+  "generatedAt": "2026-12-28T05:49:40.123131Z",
+  "windowStart": "2026-12-27T05:49:40.123131Z",
+  "windowEnd": "2026-12-28T05:49:40.123131Z",
   "counts": {
-    "total": 41,
-    "cves": 23,
-    "articles": 18
+    "total": 48,
+    "cves": 26,
+    "articles": 22
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-146890",
+      "title": "Apache Airflow Kafka Provider OAuth Token Leak",
+      "summary": "The Apache Airflow Kafka provider improperly assumed any broker address containing managedkafka and cloud.goog belonged to Google Managed Kafka without strict host verification, sending OAuth access tokens to unauthorized endpoints when using SASL_SSL with OAUTHBEARER.",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Apache"
+      ],
+      "affectedProducts": [
+        "Airflow Kafka provider"
+      ],
+      "affectedVersions": [
+        "1.8.0 before 3.2.0"
+      ],
+      "patchedVersions": [
+        "3.2.0"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Token Leak",
+      "remediation": "Upgrade the Kafka provider to version 3.2.0 or later.",
+      "tags": [
+        "Airflow",
+        "Kafka",
+        "OAuth"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+          "publishedAt": "2026-12-28T04:16:20Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T04:16:20Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.122443Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T05:49:40.122443Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-146890.json"
+    },
+    {
+      "cveId": "CVE-2026-137445",
+      "title": "Apache Airflow Keycloak Provider Information Disclosure",
+      "summary": "In the Apache Airflow Keycloak provider, default roles incorrectly allow a Viewer to read audit logs, Variable values, and Connection details under single-team deployments using the AFFIRMATIVE decision strategy.",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Apache"
+      ],
+      "affectedProducts": [
+        "Airflow Keycloak provider"
+      ],
+      "affectedVersions": [
+        "0.7.2 through 0.14.0"
+      ],
+      "patchedVersions": [
+        "0.15.0"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Information Disclosure",
+      "remediation": "Upgrade the Keycloak provider to version 0.15.0 and re-run the permission creation command.",
+      "tags": [
+        "Airflow",
+        "Keycloak",
+        "Authorization"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+          "publishedAt": "2026-12-28T04:16:20Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T04:16:20Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.122333Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T05:49:40.122333Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-137445.json"
+    },
+    {
+      "cveId": "CVE-2026-149118",
+      "title": "Apache ActiveMQ Classic WebSocket RCE Vulnerability",
+      "summary": "A critical flaw in Apache ActiveMQ Classic message broker allows unauthenticated remote code execution on installations that keep a WebSocket connector enabled and reachable, by processing a crafted connection request that loads attacker-controlled configuration.",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Apache"
+      ],
+      "affectedProducts": [
+        "ActiveMQ Classic"
+      ],
+      "affectedVersions": [
+        "5.14.0 through 5.19.12",
+        "6.0.0 through 6.4.0"
+      ],
+      "patchedVersions": [
+        "5.19.13",
+        "6.4.1"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Upgrade to Apache ActiveMQ Classic version 5.19.13 or 6.4.1, disable unneeded WS or WSS connectors, or restrict network access to them.",
+      "tags": [
+        "ActiveMQ",
+        "WebSocket",
+        "RCE"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+          "publishedAt": "2026-12-28T04:16:20Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T04:16:20Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.121962Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T05:49:40.121962Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-149118.json"
+    },
     {
       "cveId": "CVE-2026-160641",
       "title": "Vim Import Line Code Execution",
@@ -1218,6 +1385,191 @@
     }
   ],
   "articles": [
+    {
+      "title": "The old data you delete today could be what AI needs tomorrow",
+      "category": "general",
+      "summary": "A survey by Seagate reveals that many companies clearing out old data to save on storage costs later regret it, particularly as future AI projects require historical data. A significant percentage of businesses that cut back on data retention faced costs exceeding half a million dollars due to lost access, highlighting the need for cross-departmental collaboration before data deletion.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Seagate"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Data Storage"
+      ],
+      "keyTakeaways": [
+        "Over 80% of companies surveyed cut back on data retention due to cost or capacity pressures, and roughly 70% of those later needed the data.",
+        "Deleting historical data can severely impact future AI projects that rely on old video, audio, images, and text.",
+        "Data retention decisions should involve technology, AI, finance, and business leaders rather than relying solely on IT operations."
+      ],
+      "tags": [
+        "data retention",
+        "storage",
+        "artificial intelligence",
+        "Seagate"
+      ],
+      "recordType": "article",
+      "id": "ART-3E9B75D72A",
+      "sources": [
+        {
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "The old data you delete today could be what AI needs tomorrow",
+          "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
+          "publishedAt": "2026-12-28T05:00:31Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T05:00:31Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.123069Z",
+      "path": "data/articles/2026/12/2026-12-28--help-net-security--3e9b75d72a.json"
+    },
+    {
+      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+      "category": "general",
+      "summary": "In a series of Help Net Security interviews, CISOs from various industries discuss security issues, expanding responsibilities, AI governance, vulnerability prioritization, industrial cybersecurity, and operational resilience. Leaders from U.S. Bank, Qualys, Zurich, Google Cloud, and other organizations share insights on managing evolving risks and resource allocation.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "U.S. Bank",
+        "Qualys",
+        "City of Zurich",
+        "Google Cloud",
+        "Bellini Capital",
+        "ConnectSecure",
+        "Immuta",
+        "Cohesity",
+        "Marathon Petroleum",
+        "Orbia",
+        "Aisle"
+      ],
+      "affectedIndustries": [
+        "Banking and Finance",
+        "Cybersecurity",
+        "Public Sector",
+        "Cloud Computing",
+        "Energy",
+        "Critical Infrastructure"
+      ],
+      "keyTakeaways": [
+        "CISOs face expanding responsibilities encompassing AI governance, fraud prevention, operational resilience, and third-party risk management.",
+        "Effective vulnerability prioritization requires combining risk-based models, threat intelligence, and active exploit tracking.",
+        "Securing autonomous AI agents requires task-specific access controls, traceable authorization chains, and appropriate logging."
+      ],
+      "tags": [
+        "AI governance",
+        "CISO",
+        "vulnerability management",
+        "operational resilience",
+        "OT security"
+      ],
+      "recordType": "article",
+      "id": "ART-C74F296EB4",
+      "sources": [
+        {
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+          "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
+          "publishedAt": "2026-12-28T05:30:31Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T05:30:31Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.122952Z",
+      "path": "data/articles/2026/12/2026-12-28--help-net-security--c74f296eb4.json"
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "category": "breach",
+      "summary": "Halo Service Solutions took its entire hosted HaloPSA platform offline after a researcher published an unauthenticated exploit chain dubbed 'Halo2Shell' allowing remote code execution. While hosted instances were patched and taken offline as a precaution, self-hosted operators were urged to apply firewall rules or take servers down until patches are available.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Halo Service Solutions",
+        "HaloPSA"
+      ],
+      "affectedIndustries": [
+        "Managed Service Providers (MSPs)",
+        "IT Services"
+      ],
+      "keyTakeaways": [
+        "Publicly released unauthenticated exploit chain ('Halo2Shell') allows code execution on HaloPSA servers.",
+        "Halo took all hosted instances offline globally as a precaution while rolling out critical patches.",
+        "Self-hosted customers must manually block specific API endpoints at the WAF or take their instances offline until fixes are deployed."
+      ],
+      "tags": [
+        "HaloPSA",
+        "Halo2Shell",
+        "RCE",
+        "MSPs",
+        "Incident Response"
+      ],
+      "recordType": "article",
+      "id": "ART-6B68995390",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+          "publishedAt": "2026-12-28T03:49:24Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T03:49:24Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.122848Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--6b68995390.json"
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "category": "breach",
+      "summary": "An unidentified intruder accessed a limited number of temporary cloud sandboxes at Mistral AI in early November, potentially exposing source code, uploaded files, and session histories. Mistral stated it contained the access within hours, revoked system credentials, and shut down affected environments, while advising users to rotate any stored secrets.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Mistral AI"
+      ],
+      "affectedIndustries": [
+        "Artificial Intelligence",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Intruder accessed temporary cloud workspaces (Vibe sandboxes) on November 3 and 4.",
+        "Potentially exposed data includes source code, uploaded files, session histories, and stored credentials.",
+        "Mistral AI revoked system credentials and shut down affected sandboxes; affected users are advised to rotate secrets and review logs."
+      ],
+      "tags": [
+        "Mistral AI",
+        "Cloud Security",
+        "Data Breach",
+        "Sandboxes"
+      ],
+      "recordType": "article",
+      "id": "ART-C923650942",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+          "publishedAt": "2026-12-28T04:34:56Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T04:34:56Z",
+      "lastUpdatedAt": "2026-12-28T05:49:40.122750Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--c923650942.json"
+    },
     {
       "title": "Rogers warns of data breach impacting internet and TV customers",
       "category": "breach",
