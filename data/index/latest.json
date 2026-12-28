@@ -1,16 +1,34 @@
 {
-  "generatedAt": "2026-12-28T09:51:28.170642Z",
+  "generatedAt": "2026-12-28T10:44:38.530534Z",
   "retentionDays": 30,
   "counts": {
-    "total": 56,
+    "total": 57,
     "cves": 27,
-    "articles": 29
+    "articles": 30
   },
   "days": [
     "2026-12-28",
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-73E66AAE06",
+      "recordType": "article",
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T09:57:23Z",
+      "lastUpdatedAt": "2026-12-28T10:44:38.530304Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--73e66aae06.json"
+    },
     {
       "id": "ART-0DC8260047",
       "recordType": "article",

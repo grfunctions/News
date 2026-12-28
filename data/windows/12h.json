@@ -1,13 +1,13 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T09:51:28.170642Z",
-  "windowStart": "2026-12-27T21:51:28.170642Z",
-  "windowEnd": "2026-12-28T09:51:28.170642Z",
+  "generatedAt": "2026-12-28T10:44:38.530534Z",
+  "windowStart": "2026-12-27T22:44:38.530534Z",
+  "windowEnd": "2026-12-28T10:44:38.530534Z",
   "counts": {
-    "total": 21,
+    "total": 22,
     "cves": 10,
-    "articles": 11
+    "articles": 12
   },
   "cves": [
     {
@@ -546,6 +546,55 @@
     }
   ],
   "articles": [
+    {
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "category": "breach",
+      "summary": "British telecommunications company Vodafone suffered a cyberattack on its digital business on December 22, resulting in unauthorized access to limited information about some customers. The incident did not affect core communications services, and affected users were notified by email. This breach adds to a rising number of cybersecurity incidents targeting UK businesses and government entities.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Vodafone",
+        "VodafoneThree",
+        "Information Commissioner's Office",
+        "J Sainsbury",
+        "New Look",
+        "Asos",
+        "Department for Work and Pensions"
+      ],
+      "affectedIndustries": [
+        "Telecommunications",
+        "Retail",
+        "Government"
+      ],
+      "keyTakeaways": [
+        "Vodafone experienced a cyberattack on parts of its digital environment on December 22.",
+        "Limited customer information was accessed, but communication services remained operational.",
+        "The UK is facing an increasing volume of cyberattacks across both business and government sectors."
+      ],
+      "tags": [
+        "Vodafone",
+        "Data Breach",
+        "Telecommunications",
+        "UK"
+      ],
+      "recordType": "article",
+      "id": "ART-73E66AAE06",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+          "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+          "publishedAt": "2026-12-28T09:57:23Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T09:57:23Z",
+      "lastUpdatedAt": "2026-12-28T10:44:38.530304Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--73e66aae06.json"
+    },
     {
       "title": "Blackboard Breach Triggers Global Learning Platform Outage",
       "category": "breach",
