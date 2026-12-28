@@ -1,15 +1,352 @@
 {
   "windowHours": 6,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T19:38:42.427385Z",
-  "windowStart": "2026-12-28T13:38:42.427385Z",
-  "windowEnd": "2026-12-28T19:38:42.427385Z",
+  "generatedAt": "2026-12-28T20:27:40.161461Z",
+  "windowStart": "2026-12-28T14:27:40.161461Z",
+  "windowEnd": "2026-12-28T20:27:40.161461Z",
   "counts": {
-    "total": 15,
-    "cves": 5,
+    "total": 18,
+    "cves": 8,
     "articles": 10
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-155261",
+      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication",
+      "summary": "A missing authentication for critical function vulnerability exists in Rocket Software Rocket Terminal Emulator, actively exploited in the wild.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Rocket Software"
+      ],
+      "affectedProducts": [
+        "Rocket Terminal Emulator"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Missing Authentication",
+      "remediation": "Apply available security updates from the vendor as outlined in CISA guidelines.",
+      "tags": [
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-28T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-28T20:27:40.160912Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T20:27:40.160912Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-155261.json"
+    },
+    {
+      "cveId": "CVE-2026-152654",
+      "title": "SonicWall SMA1000 Appliances Authentication Bypass",
+      "summary": "An authentication bypass vulnerability using an alternate path or channel exists in SonicWall SMA1000 Appliances, actively exploited in the wild.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "SonicWall"
+      ],
+      "affectedProducts": [
+        "SMA1000 Appliances"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Authentication Bypass",
+      "remediation": "Apply available security updates from the vendor as outlined in CISA guidelines.",
+      "tags": [
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-28T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-28T20:27:40.160791Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T20:27:40.160791Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-152654.json"
+    },
+    {
+      "cveId": "CVE-2026-139968",
+      "title": "Six Apart Movable Type Code Injection Vulnerability",
+      "summary": "A code injection vulnerability exists in Six Apart Movable Type that is actively exploited in the wild.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Six Apart"
+      ],
+      "affectedProducts": [
+        "Movable Type"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Code Injection",
+      "remediation": "Apply available security updates from the vendor as outlined in CISA guidelines.",
+      "tags": [
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-28T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-28T20:27:40.160610Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T20:27:40.160610Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-139968.json"
+    },
+    {
+      "cveId": "CVE-2026-42271",
+      "title": "LiteLLM Command Injection Vulnerability",
+      "summary": "A command injection vulnerability in LiteLLM via an unauthenticated POST request to the mcp-rest test connection endpoint, allowing authenticated or unauthenticated users to execute arbitrary commands on the host.",
+      "severity": "HIGH",
+      "cvssScore": 8.7,
+      "affectedVendors": [
+        "LiteLLM"
+      ],
+      "affectedProducts": [
+        "LiteLLM"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Command Injection",
+      "remediation": "Update to the latest version of LiteLLM or restrict network exposure.",
+      "tags": [
+        "RCE",
+        "LiteLLM"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+          "publishedAt": "2026-12-28T16:27:40Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+          "publishedAt": "2026-12-28T17:00:39Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-28T20:27:40.159304Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T17:36:44.541592Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-28T20:27:40.159304Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-42271.json"
+    },
+    {
+      "cveId": "CVE-2026-42208",
+      "title": "LiteLLM SQL Injection Vulnerability",
+      "summary": "An SQL injection flaw in internet-accessible LiteLLM gateways allows attackers to extract encrypted AI provider credentials from the LiteLLM_CredentialsTable table.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "LiteLLM"
+      ],
+      "affectedProducts": [
+        "LiteLLM",
+        "LiteLLM proxy"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "SQL Injection",
+      "remediation": "Apply available security updates and software patches provided by LiteLLM.",
+      "tags": [
+        "SQLi",
+        "LiteLLM"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+          "publishedAt": "2026-12-28T16:27:40Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+          "publishedAt": "2026-12-28T17:00:39Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-28T20:27:36.250763Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T17:36:44.541459Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-28T20:27:36.250763Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-42208.json"
+    },
+    {
+      "cveId": "CVE-2025-55182",
+      "title": "Next.js React2Shell Vulnerability",
+      "summary": "A vulnerability in Next.js front-end applications allows threat actors to compromise enterprise applications, move into Kubernetes clusters, and extract sensitive information such as master keys and environment variables.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Vercel"
+      ],
+      "affectedProducts": [
+        "Next.js"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Apply available security patches from the vendor.",
+      "tags": [
+        "React2Shell",
+        "Next.js"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+          "publishedAt": "2026-12-28T16:27:40Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+          "publishedAt": "2026-12-28T17:00:39Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-28T20:27:34.555951Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T17:36:44.541105Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-28T20:27:34.555951Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2025/CVE-2025-55182.json"
+    },
     {
       "cveId": "CVE-2026-145459",
       "title": "Apple MobileBackup Arbitrary Code Execution",
@@ -113,156 +450,53 @@
         }
       ],
       "path": "data/cves/2018/CVE-2018-10059.json"
-    },
-    {
-      "cveId": "CVE-2026-42271",
-      "title": "LiteLLM Command Injection Vulnerability",
-      "summary": "A command injection vulnerability in LiteLLM allows authenticated users to run arbitrary commands on the host via unauthenticated endpoints or connection requests.",
-      "severity": "HIGH",
-      "cvssScore": 8.7,
-      "affectedVendors": [
-        "LiteLLM"
-      ],
-      "affectedProducts": [
-        "LiteLLM"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Command Injection",
-      "remediation": "Apply vendor-supplied patches or restrict network exposure.",
-      "tags": [
-        "RCE"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-          "publishedAt": "2026-12-28T16:27:40Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T16:27:40Z",
-      "lastUpdatedAt": "2026-12-28T17:36:44.541592Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T17:36:44.541592Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-42271.json"
-    },
-    {
-      "cveId": "CVE-2026-42208",
-      "title": "LiteLLM SQL Injection Vulnerability",
-      "summary": "An SQL injection flaw in LiteLLM gateways allows attackers to extract encrypted AI provider credentials from the LiteLLM_CredentialsTable table.",
-      "severity": "HIGH",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "LiteLLM"
-      ],
-      "affectedProducts": [
-        "LiteLLM"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "SQL Injection",
-      "remediation": "Apply available security updates provided by LiteLLM.",
-      "tags": [
-        "SQLi"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-          "publishedAt": "2026-12-28T16:27:40Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T16:27:40Z",
-      "lastUpdatedAt": "2026-12-28T17:36:44.541459Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T17:36:44.541459Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-42208.json"
-    },
-    {
-      "cveId": "CVE-2025-55182",
-      "title": "Next.js React2Shell Vulnerability",
-      "summary": "A vulnerability in Next.js front-ends allows threat actors to compromise enterprise applications, move into Kubernetes clusters, and extract sensitive keys from environment variables.",
-      "severity": "HIGH",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vercel"
-      ],
-      "affectedProducts": [
-        "Next.js"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Apply available security patches from the vendor.",
-      "tags": [
-        "React2Shell"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-          "publishedAt": "2026-12-28T16:27:40Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T16:27:40Z",
-      "lastUpdatedAt": "2026-12-28T17:36:44.541105Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T17:36:44.541105Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2025/CVE-2025-55182.json"
     }
   ],
   "articles": [
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "category": "advisory",
+      "summary": "HaloPSA is urging self-hosted customers to take their instances offline and apply patches following active exploitation of a zero-day vulnerability dubbed Halo2Shell. The unauthenticated remote code execution flaw allows attackers to bypass authentication, create admin API keys, and elevate permissions to SYSTEM level. The vendor temporarily shut down its hosted platform globally to deploy web application firewall mitigations and patches.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Halo",
+        "HaloPSA"
+      ],
+      "affectedIndustries": [
+        "Information Technology",
+        "Managed Service Providers"
+      ],
+      "keyTakeaways": [
+        "Halo2Shell zero-day vulnerability allows unauthenticated RCE and SYSTEM level privileges.",
+        "Self-hosted HaloPSA customers are urged to take instances offline and apply standard patches.",
+        "Active exploitation attempts have been observed in the wild targeting unpatched endpoints."
+      ],
+      "tags": [
+        "HaloPSA",
+        "Halo2Shell",
+        "Zero-Day",
+        "RCE",
+        "MSP"
+      ],
+      "recordType": "article",
+      "id": "ART-88D1867898",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+          "publishedAt": "2026-12-28T19:59:35Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T19:59:35Z",
+      "lastUpdatedAt": "2026-12-28T20:27:40.161169Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--88d1867898.json"
+    },
     {
       "title": "W3C Resets All Account Passwords after Breach",
       "category": "breach",
@@ -648,46 +882,6 @@
       "publishedAt": "2026-12-28T15:23:54Z",
       "lastUpdatedAt": "2026-12-28T15:39:31.377803Z",
       "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--d4219c9c69.json"
-    },
-    {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "category": "general",
-      "summary": "Microsoft Teams introduced a new capability allowing administrators to customize blocked file extensions under Weaponizable File Protection. The update gives organizations control over blocking dangerous file attachments to prevent security threats. Additional security features like QR code blurring and meeting protection policies have also been rolled out globally.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Microsoft"
-      ],
-      "affectedIndustries": [
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "Administrators can now configure custom blocked file extensions in Microsoft Teams.",
-        "The feature is part of the Weaponizable File Protection messaging safety updates.",
-        "Other security improvements include QR code blurring and enhanced meeting protection policies."
-      ],
-      "tags": [
-        "Microsoft Teams",
-        "File Extensions",
-        "Security"
-      ],
-      "recordType": "article",
-      "id": "ART-A10E6D7810",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Microsoft Teams now lets admins block custom file extensions",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-          "publishedAt": "2026-12-28T13:28:56Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T13:28:56Z",
-      "lastUpdatedAt": "2026-12-28T13:54:02.993487Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--a10e6d7810.json"
     }
   ]
 }

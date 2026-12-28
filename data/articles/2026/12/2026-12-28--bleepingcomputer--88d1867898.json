@@ -1,0 +1,44 @@
+{
+  "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+  "category": "advisory",
+  "summary": "HaloPSA is urging self-hosted customers to take their instances offline and apply patches following active exploitation of a zero-day vulnerability dubbed Halo2Shell. The unauthenticated remote code execution flaw allows attackers to bypass authentication, create admin API keys, and elevate permissions to SYSTEM level. The vendor temporarily shut down its hosted platform globally to deploy web application firewall mitigations and patches.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Halo",
+    "HaloPSA"
+  ],
+  "affectedIndustries": [
+    "Information Technology",
+    "Managed Service Providers"
+  ],
+  "keyTakeaways": [
+    "Halo2Shell zero-day vulnerability allows unauthenticated RCE and SYSTEM level privileges.",
+    "Self-hosted HaloPSA customers are urged to take instances offline and apply standard patches.",
+    "Active exploitation attempts have been observed in the wild targeting unpatched endpoints."
+  ],
+  "tags": [
+    "HaloPSA",
+    "Halo2Shell",
+    "Zero-Day",
+    "RCE",
+    "MSP"
+  ],
+  "recordType": "article",
+  "id": "ART-88D1867898",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "publishedAt": "2026-12-28T19:59:35Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T19:59:35Z",
+  "lastUpdatedAt": "2026-12-28T20:27:40.161169Z",
+  "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--88d1867898.json"
+}
