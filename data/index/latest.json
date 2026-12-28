@@ -1,16 +1,52 @@
 {
-  "generatedAt": "2026-12-28T22:28:55.771900Z",
+  "generatedAt": "2026-12-28T23:30:17.826201Z",
   "retentionDays": 30,
   "counts": {
-    "total": 80,
+    "total": 82,
     "cves": 35,
-    "articles": 45
+    "articles": 47
   },
   "days": [
     "2026-12-28",
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-E7B7152FC3",
+      "recordType": "article",
+      "title": "A Tour of Hacktivism in the United States",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T14:30:00Z",
+      "lastUpdatedAt": "2026-12-28T23:30:17.826002Z",
+      "path": "data/articles/2026/12/2026-12-28--dark-reading--e7b7152fc3.json"
+    },
+    {
+      "id": "ART-60CC62FE11",
+      "recordType": "article",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T22:51:08Z",
+      "lastUpdatedAt": "2026-12-28T23:30:17.825584Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--60cc62fe11.json"
+    },
     {
       "id": "ART-FE0500F066",
       "recordType": "article",

@@ -1,0 +1,36 @@
+{
+  "title": "A Tour of Hacktivism in the United States",
+  "category": "general",
+  "summary": "This Dark Reading Confidential episode provides an overview of hacktivism within the United States. Threat landscape experts discuss what constitutes hacktivism and identify the organizations and individuals who need to pay attention to these trends.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "Explores the modern landscape of hacktivism in the US.",
+    "Clarifies definitions and distinctions of what is and is not hacktivism.",
+    "Analyzes who needs to care about hacktivists and their operations."
+  ],
+  "tags": [
+    "Hacktivism",
+    "Threat Intelligence",
+    "Podcast"
+  ],
+  "recordType": "article",
+  "id": "ART-E7B7152FC3",
+  "sources": [
+    {
+      "sourceId": "dark-reading",
+      "sourceName": "Dark Reading",
+      "title": "A Tour of Hacktivism in the United States",
+      "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "publishedAt": "2026-12-28T14:30:00Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T14:30:00Z",
+  "lastUpdatedAt": "2026-12-28T23:30:17.826002Z",
+  "path": "data/articles/2026/12/2026-12-28--dark-reading--e7b7152fc3.json"
+}

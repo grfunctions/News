@@ -1,0 +1,41 @@
+{
+  "title": "Japan suspends some online services after My Number Portal breach",
+  "category": "breach",
+  "summary": "Japan's Digital Agency disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of around 300,000 people including national ID numbers for about 9,000. Multiple online government services were taken offline as a result of the incident discovered on December 19.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Japan's Digital Agency"
+  ],
+  "affectedIndustries": [
+    "Government"
+  ],
+  "keyTakeaways": [
+    "Unauthorized access to My Number Portal exposed data for about 300,000 people.",
+    "Multiple government services, including passport applications and pension procedures, were suspended.",
+    "Authorities warned that leaked data could potentially be used in phishing and impersonation attacks."
+  ],
+  "tags": [
+    "Data Breach",
+    "Government",
+    "Japan",
+    "IT Outage"
+  ],
+  "recordType": "article",
+  "id": "ART-60CC62FE11",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "publishedAt": "2026-12-28T22:51:08Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T22:51:08Z",
+  "lastUpdatedAt": "2026-12-28T23:30:17.825584Z",
+  "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--60cc62fe11.json"
+}

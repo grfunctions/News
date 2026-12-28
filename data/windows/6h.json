@@ -1,13 +1,13 @@
 {
   "windowHours": 6,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T22:28:55.771900Z",
-  "windowStart": "2026-12-28T16:28:55.771900Z",
-  "windowEnd": "2026-12-28T22:28:55.771900Z",
+  "generatedAt": "2026-12-28T23:30:17.826201Z",
+  "windowStart": "2026-12-28T17:30:17.826201Z",
+  "windowEnd": "2026-12-28T23:30:17.826201Z",
   "counts": {
-    "total": 17,
+    "total": 18,
     "cves": 8,
-    "articles": 9
+    "articles": 10
   },
   "cves": [
     {
@@ -454,6 +454,83 @@
   ],
   "articles": [
     {
+      "title": "A Tour of Hacktivism in the United States",
+      "category": "general",
+      "summary": "This Dark Reading Confidential episode provides an overview of hacktivism within the United States. Threat landscape experts discuss what constitutes hacktivism and identify the organizations and individuals who need to pay attention to these trends.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Explores the modern landscape of hacktivism in the US.",
+        "Clarifies definitions and distinctions of what is and is not hacktivism.",
+        "Analyzes who needs to care about hacktivists and their operations."
+      ],
+      "tags": [
+        "Hacktivism",
+        "Threat Intelligence",
+        "Podcast"
+      ],
+      "recordType": "article",
+      "id": "ART-E7B7152FC3",
+      "sources": [
+        {
+          "sourceId": "dark-reading",
+          "sourceName": "Dark Reading",
+          "title": "A Tour of Hacktivism in the United States",
+          "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+          "publishedAt": "2026-12-28T14:30:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T14:30:00Z",
+      "lastUpdatedAt": "2026-12-28T23:30:17.826002Z",
+      "path": "data/articles/2026/12/2026-12-28--dark-reading--e7b7152fc3.json"
+    },
+    {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "category": "breach",
+      "summary": "Japan's Digital Agency disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of around 300,000 people including national ID numbers for about 9,000. Multiple online government services were taken offline as a result of the incident discovered on December 19.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Japan's Digital Agency"
+      ],
+      "affectedIndustries": [
+        "Government"
+      ],
+      "keyTakeaways": [
+        "Unauthorized access to My Number Portal exposed data for about 300,000 people.",
+        "Multiple government services, including passport applications and pension procedures, were suspended.",
+        "Authorities warned that leaked data could potentially be used in phishing and impersonation attacks."
+      ],
+      "tags": [
+        "Data Breach",
+        "Government",
+        "Japan",
+        "IT Outage"
+      ],
+      "recordType": "article",
+      "id": "ART-60CC62FE11",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Japan suspends some online services after My Number Portal breach",
+          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+          "publishedAt": "2026-12-28T22:51:08Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T22:51:08Z",
+      "lastUpdatedAt": "2026-12-28T23:30:17.825584Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--60cc62fe11.json"
+    },
+    {
       "title": "Blackboard confirms security breach behind global LMS outage",
       "category": "breach",
       "summary": "Blackboard took its Learning Management System (LMS) offline following a security breach impacting customer environments due to an SSO configuration issue. The company rotated compromised credentials and began restoring services while notifying affected institutions.",
@@ -798,47 +875,6 @@
       "publishedAt": "2026-12-28T16:27:40Z",
       "lastUpdatedAt": "2026-12-28T17:36:44.542092Z",
       "path": "data/articles/2026/12/2026-12-28--the-hacker-news--25cd586db4.json"
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "category": "breach",
-      "summary": "Mistral AI notified customers of a security breach after unauthorized parties accessed Vibe sandboxes in early November 2026. The company urged affected customers to revoke or rotate credentials stored in their temporary environments, noting that source code and session data may have been exposed. The incident was contained within hours, but marks the second breach disclosed by the AI firm this year.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Mistral AI"
-      ],
-      "affectedIndustries": [
-        "Artificial Intelligence"
-      ],
-      "keyTakeaways": [
-        "Unauthorized access affected a limited number of Vibe sandboxes on November 3 and 4, 2026.",
-        "Mistral advised users to rotate secrets and review accounts for suspicious activity.",
-        "The attack was contained within hours and compromised sandboxes were decommissioned."
-      ],
-      "tags": [
-        "Mistral AI",
-        "Data Breach",
-        "Vibe Sandbox",
-        "Credentials"
-      ],
-      "recordType": "article",
-      "id": "ART-253A7835F2",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Mistral AI discloses breach, asks users to rotate credentials",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-          "publishedAt": "2026-12-28T15:45:22Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T15:45:22Z",
-      "lastUpdatedAt": "2026-12-28T16:43:21.602004Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--253a7835f2.json"
     }
   ]
 }

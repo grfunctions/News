@@ -1,13 +1,13 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T22:28:55.771900Z",
-  "windowStart": "2026-12-28T10:28:55.771900Z",
-  "windowEnd": "2026-12-28T22:28:55.771900Z",
+  "generatedAt": "2026-12-28T23:30:17.826201Z",
+  "windowStart": "2026-12-28T11:30:17.826201Z",
+  "windowEnd": "2026-12-28T23:30:17.826201Z",
   "counts": {
-    "total": 24,
+    "total": 25,
     "cves": 8,
-    "articles": 16
+    "articles": 17
   },
   "cves": [
     {
@@ -453,6 +453,83 @@
     }
   ],
   "articles": [
+    {
+      "title": "A Tour of Hacktivism in the United States",
+      "category": "general",
+      "summary": "This Dark Reading Confidential episode provides an overview of hacktivism within the United States. Threat landscape experts discuss what constitutes hacktivism and identify the organizations and individuals who need to pay attention to these trends.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Explores the modern landscape of hacktivism in the US.",
+        "Clarifies definitions and distinctions of what is and is not hacktivism.",
+        "Analyzes who needs to care about hacktivists and their operations."
+      ],
+      "tags": [
+        "Hacktivism",
+        "Threat Intelligence",
+        "Podcast"
+      ],
+      "recordType": "article",
+      "id": "ART-E7B7152FC3",
+      "sources": [
+        {
+          "sourceId": "dark-reading",
+          "sourceName": "Dark Reading",
+          "title": "A Tour of Hacktivism in the United States",
+          "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+          "publishedAt": "2026-12-28T14:30:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T14:30:00Z",
+      "lastUpdatedAt": "2026-12-28T23:30:17.826002Z",
+      "path": "data/articles/2026/12/2026-12-28--dark-reading--e7b7152fc3.json"
+    },
+    {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "category": "breach",
+      "summary": "Japan's Digital Agency disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of around 300,000 people including national ID numbers for about 9,000. Multiple online government services were taken offline as a result of the incident discovered on December 19.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Japan's Digital Agency"
+      ],
+      "affectedIndustries": [
+        "Government"
+      ],
+      "keyTakeaways": [
+        "Unauthorized access to My Number Portal exposed data for about 300,000 people.",
+        "Multiple government services, including passport applications and pension procedures, were suspended.",
+        "Authorities warned that leaked data could potentially be used in phishing and impersonation attacks."
+      ],
+      "tags": [
+        "Data Breach",
+        "Government",
+        "Japan",
+        "IT Outage"
+      ],
+      "recordType": "article",
+      "id": "ART-60CC62FE11",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Japan suspends some online services after My Number Portal breach",
+          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+          "publishedAt": "2026-12-28T22:51:08Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T22:51:08Z",
+      "lastUpdatedAt": "2026-12-28T23:30:17.825584Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--60cc62fe11.json"
+    },
     {
       "title": "Blackboard confirms security breach behind global LMS outage",
       "category": "breach",
@@ -1088,55 +1165,6 @@
       "publishedAt": "2026-12-28T12:23:41Z",
       "lastUpdatedAt": "2026-12-28T12:41:54.951251Z",
       "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--017f14f397.json"
-    },
-    {
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "category": "breach",
-      "summary": "British telecommunications company Vodafone suffered a cyberattack on its digital business on December 22, resulting in unauthorized access to limited information about some customers. The incident did not affect core communications services, and affected users were notified by email. This breach adds to a rising number of cybersecurity incidents targeting UK businesses and government entities.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Vodafone",
-        "VodafoneThree",
-        "Information Commissioner's Office",
-        "J Sainsbury",
-        "New Look",
-        "Asos",
-        "Department for Work and Pensions"
-      ],
-      "affectedIndustries": [
-        "Telecommunications",
-        "Retail",
-        "Government"
-      ],
-      "keyTakeaways": [
-        "Vodafone experienced a cyberattack on parts of its digital environment on December 22.",
-        "Limited customer information was accessed, but communication services remained operational.",
-        "The UK is facing an increasing volume of cyberattacks across both business and government sectors."
-      ],
-      "tags": [
-        "Vodafone",
-        "Data Breach",
-        "Telecommunications",
-        "UK"
-      ],
-      "recordType": "article",
-      "id": "ART-73E66AAE06",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-          "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-          "publishedAt": "2026-12-28T09:57:23Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T09:57:23Z",
-      "lastUpdatedAt": "2026-12-28T10:44:38.530304Z",
-      "path": "data/articles/2026/12/2026-12-28--securityweek--73e66aae06.json"
     }
   ]
 }
