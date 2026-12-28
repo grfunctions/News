@@ -1,0 +1,40 @@
+{
+  "title": "Microsoft Teams now lets admins block custom file extensions",
+  "category": "general",
+  "summary": "Microsoft Teams introduced a new capability allowing administrators to customize blocked file extensions under Weaponizable File Protection. The update gives organizations control over blocking dangerous file attachments to prevent security threats. Additional security features like QR code blurring and meeting protection policies have also been rolled out globally.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Microsoft"
+  ],
+  "affectedIndustries": [
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "Administrators can now configure custom blocked file extensions in Microsoft Teams.",
+    "The feature is part of the Weaponizable File Protection messaging safety updates.",
+    "Other security improvements include QR code blurring and enhanced meeting protection policies."
+  ],
+  "tags": [
+    "Microsoft Teams",
+    "File Extensions",
+    "Security"
+  ],
+  "recordType": "article",
+  "id": "ART-A10E6D7810",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "publishedAt": "2026-12-28T13:28:56Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T13:28:56Z",
+  "lastUpdatedAt": "2026-12-28T13:54:02.993487Z",
+  "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--a10e6d7810.json"
+}

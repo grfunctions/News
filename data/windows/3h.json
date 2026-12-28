@@ -1,16 +1,56 @@
 {
   "windowHours": 3,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T12:41:54.951951Z",
-  "windowStart": "2026-12-28T09:41:54.951951Z",
-  "windowEnd": "2026-12-28T12:41:54.951951Z",
+  "generatedAt": "2026-12-28T13:54:02.993845Z",
+  "windowStart": "2026-12-28T10:54:02.993845Z",
+  "windowEnd": "2026-12-28T13:54:02.993845Z",
   "counts": {
-    "total": 5,
+    "total": 4,
     "cves": 0,
-    "articles": 5
+    "articles": 4
   },
   "cves": [],
   "articles": [
+    {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "category": "general",
+      "summary": "Microsoft Teams introduced a new capability allowing administrators to customize blocked file extensions under Weaponizable File Protection. The update gives organizations control over blocking dangerous file attachments to prevent security threats. Additional security features like QR code blurring and meeting protection policies have also been rolled out globally.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Microsoft"
+      ],
+      "affectedIndustries": [
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Administrators can now configure custom blocked file extensions in Microsoft Teams.",
+        "The feature is part of the Weaponizable File Protection messaging safety updates.",
+        "Other security improvements include QR code blurring and enhanced meeting protection policies."
+      ],
+      "tags": [
+        "Microsoft Teams",
+        "File Extensions",
+        "Security"
+      ],
+      "recordType": "article",
+      "id": "ART-A10E6D7810",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Microsoft Teams now lets admins block custom file extensions",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+          "publishedAt": "2026-12-28T13:28:56Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T13:28:56Z",
+      "lastUpdatedAt": "2026-12-28T13:54:02.993487Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--a10e6d7810.json"
+    },
     {
       "title": "Backdoor in Debian Linux",
       "category": "malware",
@@ -135,101 +175,6 @@
       "publishedAt": "2026-12-28T12:23:41Z",
       "lastUpdatedAt": "2026-12-28T12:41:54.951251Z",
       "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--017f14f397.json"
-    },
-    {
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "category": "breach",
-      "summary": "British telecommunications company Vodafone suffered a cyberattack on its digital business on December 22, resulting in unauthorized access to limited information about some customers. The incident did not affect core communications services, and affected users were notified by email. This breach adds to a rising number of cybersecurity incidents targeting UK businesses and government entities.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Vodafone",
-        "VodafoneThree",
-        "Information Commissioner's Office",
-        "J Sainsbury",
-        "New Look",
-        "Asos",
-        "Department for Work and Pensions"
-      ],
-      "affectedIndustries": [
-        "Telecommunications",
-        "Retail",
-        "Government"
-      ],
-      "keyTakeaways": [
-        "Vodafone experienced a cyberattack on parts of its digital environment on December 22.",
-        "Limited customer information was accessed, but communication services remained operational.",
-        "The UK is facing an increasing volume of cyberattacks across both business and government sectors."
-      ],
-      "tags": [
-        "Vodafone",
-        "Data Breach",
-        "Telecommunications",
-        "UK"
-      ],
-      "recordType": "article",
-      "id": "ART-73E66AAE06",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-          "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-          "publishedAt": "2026-12-28T09:57:23Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T09:57:23Z",
-      "lastUpdatedAt": "2026-12-28T10:44:38.530304Z",
-      "path": "data/articles/2026/12/2026-12-28--securityweek--73e66aae06.json"
-    },
-    {
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "category": "breach",
-      "summary": "Education technology company Blackboard took its learning management system offline worldwide after a cyberattack impacted nearly 1,000 institutions across more than 70 countries. Hackers accessed a limited number of customer LMS environments via a single sign-on configuration issue. Restoration efforts began on December 27, with the company expecting most customers to be back online within 24 to 36 hours.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Blackboard",
-        "Boston University",
-        "Syracuse University",
-        "KU Leuven",
-        "University of Antwerp"
-      ],
-      "affectedIndustries": [
-        "Education",
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "Blackboard suffered a global outage after a cyberattack exposed LMS environments of a limited number of customers via an SSO configuration issue.",
-        "The attack impacted higher education institutions globally across the Americas, Europe, Middle East, Africa, and Asia Pacific.",
-        "Restoration efforts are underway, with impacted institutions advised to verify configurations before regaining access."
-      ],
-      "tags": [
-        "Blackboard",
-        "Data Breach",
-        "Edtech",
-        "SSO"
-      ],
-      "recordType": "article",
-      "id": "ART-0DC8260047",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-          "publishedAt": "2026-12-28T09:04:53Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T09:04:53Z",
-      "lastUpdatedAt": "2026-12-28T09:51:28.170361Z",
-      "path": "data/articles/2026/12/2026-12-28--securityweek--0dc8260047.json"
     }
   ]
 }

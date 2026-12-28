@@ -1,7 +1,25 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T12:41:54.951951Z",
+  "generatedAt": "2026-12-28T13:54:02.993845Z",
   "entries": [
+    {
+      "id": "ART-A10E6D7810",
+      "recordType": "article",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T13:28:56Z",
+      "lastUpdatedAt": "2026-12-28T13:54:02.993487Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--a10e6d7810.json"
+    },
     {
       "id": "ART-61B03A4E46",
       "recordType": "article",
