@@ -1,0 +1,42 @@
+{
+  "title": "Microsoft to disable Exchange Online basic auth by default in January",
+  "category": "policy",
+  "summary": "Microsoft announced plans to disable SMTP basic authentication by default for existing Exchange Online tenants in late January 2027, with full removal dates coming later. The move follows years of warnings regarding the security risks of legacy authentication, which is heavily abused in password-spray and credential-stuffing attacks. New tenants will have basic authentication unavailable by default, relying exclusively on modern authentication methods.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Microsoft"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Cloud Services"
+  ],
+  "keyTakeaways": [
+    "SMTP basic authentication will be disabled by default for existing Exchange Online tenants starting late January 2027.",
+    "Over 99% of password spray attacks leverage basic authentication.",
+    "Administrators can temporarily exempt up to 50 mailboxes using a self-service option until March 31, 2027."
+  ],
+  "tags": [
+    "Exchange Online",
+    "Microsoft",
+    "Authentication",
+    "Security"
+  ],
+  "recordType": "article",
+  "id": "ART-8ACC890E49",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "publishedAt": "2026-12-28T14:39:18Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T14:39:18Z",
+  "lastUpdatedAt": "2026-12-28T15:39:31.378039Z",
+  "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--8acc890e49.json"
+}

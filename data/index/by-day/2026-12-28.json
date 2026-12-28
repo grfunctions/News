@@ -1,7 +1,43 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T14:43:40.618159Z",
+  "generatedAt": "2026-12-28T15:39:31.378260Z",
   "entries": [
+    {
+      "id": "ART-8ACC890E49",
+      "recordType": "article",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "severity": null,
+      "cvssScore": null,
+      "category": "policy",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T14:39:18Z",
+      "lastUpdatedAt": "2026-12-28T15:39:31.378039Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--8acc890e49.json"
+    },
+    {
+      "id": "ART-D4219C9C69",
+      "recordType": "article",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T15:23:54Z",
+      "lastUpdatedAt": "2026-12-28T15:39:31.377803Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--d4219c9c69.json"
+    },
     {
       "id": "ART-A10E6D7810",
       "recordType": "article",

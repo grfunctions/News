@@ -1,0 +1,42 @@
+{
+  "title": "Anthropic removes Claude app system scanner after privacy backlash",
+  "category": "research",
+  "summary": "Anthropic disabled a device-fingerprinting and system-scanning mechanism named Umber Finch in its Claude Desktop application for Windows and macOS following privacy backlash. A researcher discovered that the undocumented component collected extensive system information during an experiment intended to detect account resellers. Anthropic subsequently removed the module in version 20.3155.2 of the desktop client.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Anthropic"
+  ],
+  "affectedIndustries": [
+    "Artificial Intelligence",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "Anthropic embedded an undocumented system-scanning module called Umber Finch in Claude Desktop.",
+    "The module collected over 120 data points to detect account resellers and farms.",
+    "Following public backlash and reverse-engineering findings, Anthropic removed the module in app version 20.3155.2."
+  ],
+  "tags": [
+    "Claude",
+    "Anthropic",
+    "Privacy",
+    "Fingerprinting"
+  ],
+  "recordType": "article",
+  "id": "ART-D4219C9C69",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "publishedAt": "2026-12-28T15:23:54Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T15:23:54Z",
+  "lastUpdatedAt": "2026-12-28T15:39:31.377803Z",
+  "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--d4219c9c69.json"
+}

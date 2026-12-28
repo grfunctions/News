@@ -1,16 +1,100 @@
 {
   "windowHours": 6,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T14:43:40.618159Z",
-  "windowStart": "2026-12-28T08:43:40.618159Z",
-  "windowEnd": "2026-12-28T14:43:40.618159Z",
+  "generatedAt": "2026-12-28T15:39:31.378260Z",
+  "windowStart": "2026-12-28T09:39:31.378260Z",
+  "windowEnd": "2026-12-28T15:39:31.378260Z",
   "counts": {
-    "total": 6,
+    "total": 8,
     "cves": 0,
-    "articles": 6
+    "articles": 8
   },
   "cves": [],
   "articles": [
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "category": "policy",
+      "summary": "Microsoft announced plans to disable SMTP basic authentication by default for existing Exchange Online tenants in late January 2027, with full removal dates coming later. The move follows years of warnings regarding the security risks of legacy authentication, which is heavily abused in password-spray and credential-stuffing attacks. New tenants will have basic authentication unavailable by default, relying exclusively on modern authentication methods.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Microsoft"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Cloud Services"
+      ],
+      "keyTakeaways": [
+        "SMTP basic authentication will be disabled by default for existing Exchange Online tenants starting late January 2027.",
+        "Over 99% of password spray attacks leverage basic authentication.",
+        "Administrators can temporarily exempt up to 50 mailboxes using a self-service option until March 31, 2027."
+      ],
+      "tags": [
+        "Exchange Online",
+        "Microsoft",
+        "Authentication",
+        "Security"
+      ],
+      "recordType": "article",
+      "id": "ART-8ACC890E49",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Microsoft to disable Exchange Online basic auth by default in January",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+          "publishedAt": "2026-12-28T14:39:18Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T14:39:18Z",
+      "lastUpdatedAt": "2026-12-28T15:39:31.378039Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--8acc890e49.json"
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "category": "research",
+      "summary": "Anthropic disabled a device-fingerprinting and system-scanning mechanism named Umber Finch in its Claude Desktop application for Windows and macOS following privacy backlash. A researcher discovered that the undocumented component collected extensive system information during an experiment intended to detect account resellers. Anthropic subsequently removed the module in version 20.3155.2 of the desktop client.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Anthropic"
+      ],
+      "affectedIndustries": [
+        "Artificial Intelligence",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Anthropic embedded an undocumented system-scanning module called Umber Finch in Claude Desktop.",
+        "The module collected over 120 data points to detect account resellers and farms.",
+        "Following public backlash and reverse-engineering findings, Anthropic removed the module in app version 20.3155.2."
+      ],
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "Privacy",
+        "Fingerprinting"
+      ],
+      "recordType": "article",
+      "id": "ART-D4219C9C69",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Anthropic removes Claude app system scanner after privacy backlash",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+          "publishedAt": "2026-12-28T15:23:54Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T15:23:54Z",
+      "lastUpdatedAt": "2026-12-28T15:39:31.377803Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--d4219c9c69.json"
+    },
     {
       "title": "Microsoft Teams now lets admins block custom file extensions",
       "category": "general",
