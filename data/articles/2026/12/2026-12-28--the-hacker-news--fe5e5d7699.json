@@ -1,0 +1,42 @@
+{
+  "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+  "category": "research",
+  "summary": "A critical configuration-dependent vulnerability in Cacti network monitoring tool allows unauthenticated attackers to create permanent administrator accounts when Nginx forwards requests to PHP-FPM without validating if the requested file exists. Versions 1.2.0 through 1.2.31 are affected, and public proof-of-concept code is available. Administrators are advised to apply proper Nginx configuration checks and restrict web interface access until a fixed release is available.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Cacti"
+  ],
+  "affectedIndustries": [
+    "Information Technology",
+    "Network Monitoring"
+  ],
+  "keyTakeaways": [
+    "Unauthenticated admin account creation is possible under specific Nginx and PHP-FPM routing configurations.",
+    "Ensure Nginx checks if files exist using 'if (!-f $document_root$fastcgi_script_name) { return 404; }'.",
+    "No official fix release has been issued yet, requiring manual configuration hardening."
+  ],
+  "tags": [
+    "Cacti",
+    "Nginx",
+    "Authentication Bypass",
+    "GHSA-qpc4-4j9q-wc9g"
+  ],
+  "recordType": "article",
+  "id": "ART-FE5E5D7699",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "publishedAt": "2026-12-28T05:46:55Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T05:46:55Z",
+  "lastUpdatedAt": "2026-12-28T06:54:37.287352Z",
+  "path": "data/articles/2026/12/2026-12-28--the-hacker-news--fe5e5d7699.json"
+}

@@ -1,15 +1,65 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T05:49:40.123131Z",
-  "windowStart": "2026-12-27T17:49:40.123131Z",
-  "windowEnd": "2026-12-28T05:49:40.123131Z",
+  "generatedAt": "2026-12-28T06:54:37.287920Z",
+  "windowStart": "2026-12-27T18:54:37.287920Z",
+  "windowEnd": "2026-12-28T06:54:37.287920Z",
   "counts": {
-    "total": 48,
-    "cves": 26,
-    "articles": 22
+    "total": 18,
+    "cves": 10,
+    "articles": 8
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-149146",
+      "title": "Apache ActiveMQ Unauthorized Message Reading via Wildcard Durable Subscriptions",
+      "summary": "An important flaw in Apache ActiveMQ Classic allows an authenticated subscriber to receive messages from topics it has no permission to read using wildcard durable subscriptions.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Apache"
+      ],
+      "affectedProducts": [
+        "ActiveMQ Classic"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Unauthorized Access",
+      "remediation": "Apply the appropriate vendor updates and enable the opt-in WildcardAuthorizationPlugin for reactivated subscriptions.",
+      "tags": [
+        "ActiveMQ",
+        "Authorization"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+          "publishedAt": "2026-12-28T04:16:20Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T04:16:20Z",
+      "lastUpdatedAt": "2026-12-28T06:54:37.286735Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T06:54:37.286735Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-149146.json"
+    },
     {
       "cveId": "CVE-2026-146890",
       "title": "Apache Airflow Kafka Provider OAuth Token Leak",
@@ -493,898 +543,168 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-160591.json"
-    },
+    }
+  ],
+  "articles": [
     {
-      "cveId": "CVE-2026-93304",
-      "title": "wolfSSL TLS 1.2 Client Flaw",
-      "summary": "TLS 1.2 client flaw in wolfSSL fixed in handshake changes.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "wolfSSL"
+      "title": "Companies give AI agents human-level access, often without a key security control",
+      "category": "research",
+      "summary": "A survey conducted by Ory reveals that organizations granting AI agents human-level permissions or higher are more than twice as likely to lack essential security and tracing controls. Nearly half of respondents reported that their AI agents possess equal or greater access than human workers. Despite high confidence in identifying agent actions, many companies struggle with explaining authorization and reconstructing events.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Ory"
       ],
-      "affectedProducts": [
-        "wolfSSL"
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "51% of organizations giving AI agents human-level access miss at least one critical security capability.",
+        "47% of surveyed organizations stated their AI agents hold equal or greater access than human counterparts.",
+        "Adoption of AI agents is frequently delayed by security and compliance concerns."
       ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "5.9.4"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "TLS",
-      "remediation": "Update wolfSSL.",
       "tags": [
-        "wolfSSL",
-        "TLS"
+        "AI Agents",
+        "Identity and Access Management",
+        "Security Controls",
+        "Survey"
       ],
-      "recordType": "cve",
+      "recordType": "article",
+      "id": "ART-7643E4C1AC",
       "sources": [
         {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-          "publishedAt": "2026-12-25T09:15:38Z"
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "Companies give AI agents human-level access, often without a key security control",
+          "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+          "publishedAt": "2026-12-28T06:00:46Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-25T09:15:38Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.365694Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.365694Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-93304.json"
+      "publishedAt": "2026-12-28T06:00:46Z",
+      "lastUpdatedAt": "2026-12-28T06:54:37.287801Z",
+      "path": "data/articles/2026/12/2026-12-28--help-net-security--7643e4c1ac.json"
     },
     {
-      "cveId": "CVE-2026-154343",
-      "title": "wolfSSL Client Authentication Flaw",
-      "summary": "Flaw involving client authentication in wolfSSL.",
-      "severity": "LOW",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "wolfSSL"
+      "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+      "category": "research",
+      "summary": "Pathbreak has released an open-source tool called pathbreak-audit designed to identify AWS IAM roles and users with permissions susceptible to privilege escalation. The scanner reads IAM policies, flags dangerous direct grants and toxic combinations, and suggests least-privilege remediations. While it does not evaluate service control policies or boundary conditions, it serves as a helpful prioritized checklist for security teams.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Pathbreak-audit scans AWS accounts for IAM privilege escalation paths.",
+        "The tool flags single dangerous permissions as well as complex toxic combinations.",
+        "Security teams must cross-reference findings with AWS service control policies and boundaries."
       ],
-      "affectedProducts": [
-        "wolfSSL"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "5.9.6"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "TLS / Handshake",
-      "remediation": "Update wolfSSL to version 5.9.6 or later.",
       "tags": [
-        "wolfSSL",
-        "TLS"
+        "AWS",
+        "IAM",
+        "Privilege Escalation",
+        "Open Source"
       ],
-      "recordType": "cve",
+      "recordType": "article",
+      "id": "ART-F9305EE739",
       "sources": [
         {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-          "publishedAt": "2026-12-25T09:15:38Z"
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+          "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+          "publishedAt": "2026-12-28T06:30:17Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-25T09:15:38Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.365525Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.365525Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-154343.json"
+      "publishedAt": "2026-12-28T06:30:17Z",
+      "lastUpdatedAt": "2026-12-28T06:54:37.287694Z",
+      "path": "data/articles/2026/12/2026-12-28--help-net-security--f9305ee739.json"
     },
     {
-      "cveId": "CVE-2026-154342",
-      "title": "wolfSSL Client Authentication Resumed Session Flaw",
-      "summary": "Flaw involving client authentication on resumed sessions in wolfSSL.",
-      "severity": "LOW",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "wolfSSL"
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "category": "breach",
+      "summary": "Canadian telecom giant Rogers Communications disclosed a data breach after detecting an unauthorized intrusion on December 20, 2026, impacting residential and business internet and television customers in Ontario, New Brunswick, and Newfoundland and Labrador. Compromised information potentially includes names, email addresses, postal addresses, phone numbers, and account numbers, while financial data, passwords, and dates of birth were reportedly not exposed. This marks the second public data breach disclosed by Rogers in 2026, following a previous incident in March.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Rogers Communications",
+        "Fido"
       ],
-      "affectedProducts": [
-        "wolfSSL"
+      "affectedIndustries": [
+        "Telecommunications"
       ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "5.9.6"
+      "keyTakeaways": [
+        "Rogers Communications suffered its second public data breach of 2026.",
+        "The intrusion affected internal systems supporting internet and television operations across multiple Canadian provinces.",
+        "Exposed data includes customer names, contact information, and account numbers, but excludes financial details and passwords."
       ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "TLS / Handshake",
-      "remediation": "Update wolfSSL to version 5.9.6 or later.",
       "tags": [
-        "wolfSSL",
-        "TLS"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-          "publishedAt": "2026-12-25T09:15:38Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T09:15:38Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.365353Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.365353Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-154342.json"
-    },
-    {
-      "cveId": "CVE-2026-75604",
-      "title": "Next.js Critical Vulnerability",
-      "summary": "Critical vulnerability in Next.js targeted in Cinnabar Starling campaigns.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vercel"
-      ],
-      "affectedProducts": [
-        "Next.js"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Web Application",
-      "remediation": "Apply latest vendor patches for Next.js.",
-      "tags": [
-        "Next.js",
-        "Web Application"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "publishedAt": "2026-12-25T18:28:52Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.365163Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.365163Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-75604.json"
-    },
-    {
-      "cveId": "CVE-2026-106125",
-      "title": "Sneeit Framework Vulnerability",
-      "summary": "Vulnerability in Sneeit Framework for WordPress.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "WordPress"
-      ],
-      "affectedProducts": [
-        "Sneeit Framework"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Web Application",
-      "remediation": "Update framework.",
-      "tags": [
-        "WordPress"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "publishedAt": "2026-12-25T18:28:52Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.364994Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.364994Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-106125.json"
-    },
-    {
-      "cveId": "CVE-2026-87902",
-      "title": "WordPress Core Vulnerability",
-      "summary": "Vulnerability in WordPress Core targeted by scanning campaign.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "WordPress"
-      ],
-      "affectedProducts": [
-        "WordPress Core"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Web Application",
-      "remediation": "Update WordPress Core.",
-      "tags": [
-        "WordPress"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "publishedAt": "2026-12-25T18:28:52Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.364816Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.364816Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-87902.json"
-    },
-    {
-      "cveId": "CVE-2026-81780",
-      "title": "Hash Form Vulnerability",
-      "summary": "Vulnerability in Hash Form plugin for WordPress.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "WordPress"
-      ],
-      "affectedProducts": [
-        "Hash Form"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Web Application",
-      "remediation": "Update plugin.",
-      "tags": [
-        "WordPress"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "publishedAt": "2026-12-25T18:28:52Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.364617Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.364617Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-81780.json"
-    },
-    {
-      "cveId": "CVE-2026-32475",
-      "title": "Elementor Pro Vulnerability",
-      "summary": "Vulnerability in Elementor Pro plugin for WordPress.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "WordPress"
-      ],
-      "affectedProducts": [
-        "Elementor Pro"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Web Application",
-      "remediation": "Update plugin.",
-      "tags": [
-        "WordPress"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "publishedAt": "2026-12-25T18:28:52Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.364446Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.364446Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-32475.json"
-    },
-    {
-      "cveId": "CVE-2026-15748",
-      "title": "Forminator WordPress Plugin Vulnerability",
-      "summary": "Vulnerability in Forminator plugin for WordPress.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "WordPress"
-      ],
-      "affectedProducts": [
-        "Forminator"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Web Application",
-      "remediation": "Update plugin.",
-      "tags": [
-        "WordPress"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "publishedAt": "2026-12-25T18:28:52Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.364246Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.364246Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-15748.json"
-    },
-    {
-      "cveId": "CVE-2026-18351",
-      "title": "Drag and Drop File Upload for Elementor Forms Vulnerability",
-      "summary": "Vulnerability in Drag and Drop File Upload for Elementor Forms plugin.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "WordPress"
-      ],
-      "affectedProducts": [
-        "Drag and Drop File Upload for Elementor Forms"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "File Upload",
-      "remediation": "Update plugin.",
-      "tags": [
-        "WordPress"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "publishedAt": "2026-12-25T18:28:52Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.364069Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.364069Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-18351.json"
-    },
-    {
-      "cveId": "CVE-2026-13001",
-      "title": "Poodle Podcast Publisher Vulnerability",
-      "summary": "Vulnerability in Poodle Podcast Publisher plugin for WordPress.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "WordPress"
-      ],
-      "affectedProducts": [
-        "Poodle Podcast Publisher"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Web Application",
-      "remediation": "Update plugin.",
-      "tags": [
-        "WordPress"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "publishedAt": "2026-12-25T18:28:52Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.363891Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.363891Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-13001.json"
-    },
-    {
-      "cveId": "CVE-2026-5718",
-      "title": "Drag and Drop Multiple File Upload for Contact Form 7 Vulnerability",
-      "summary": "Vulnerability in Drag and Drop Multiple File Upload for Contact Form 7 plugin.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "WordPress"
-      ],
-      "affectedProducts": [
-        "Drag and Drop Multiple File Upload for Contact Form 7"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "File Upload",
-      "remediation": "Update plugin to the latest patched version.",
-      "tags": [
-        "WordPress"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "publishedAt": "2026-12-25T18:28:52Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.363707Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.363707Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-5718.json"
-    },
-    {
-      "cveId": "CVE-2026-0740",
-      "title": "Ninja Forms File Uploads Vulnerability",
-      "summary": "Vulnerability in Ninja Forms - File Uploads plugin for WordPress exploited in file upload campaigns.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "WordPress"
-      ],
-      "affectedProducts": [
-        "Ninja Forms - File Uploads"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "File Upload / Remote Code Execution",
-      "remediation": "Update the plugin to the latest version.",
-      "tags": [
-        "WordPress",
-        "Web Shell"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "publishedAt": "2026-12-25T18:28:52Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.363512Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.363512Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-0740.json"
-    },
-    {
-      "cveId": "CVE-2021-21311",
-      "title": "Adminer Server-Side Request Forgery",
-      "summary": "An earlier server-side request forgery vulnerability in Adminer.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Adminer"
-      ],
-      "affectedProducts": [
-        "Adminer"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Server-Side Request Forgery",
-      "remediation": "Update Adminer to a secure patched version.",
-      "tags": [
-        "SSRF",
-        "CISA KEV"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-          "publishedAt": "2026-12-25T15:53:47Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T15:53:47Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.363004Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.363004Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2021/CVE-2021-21311.json"
-    },
-    {
-      "cveId": "CVE-2026-114015",
-      "title": "iOS AirDrop Certificate Validation Bypass",
-      "summary": "A certificate validation flaw in Apple's build of BoringSSL in iOS allowed a nearby attacker to bypass the AirDrop identity check and force iPhones to open AirDrop PDFs without a tap.",
-      "severity": "HIGH",
-      "cvssScore": 8.1,
-      "affectedVendors": [
-        "Apple"
-      ],
-      "affectedProducts": [
-        "iOS",
-        "iPadOS",
-        "macOS",
-        "Safari",
-        "tvOS",
-        "watchOS",
-        "visionOS"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "27.3.1",
-        "18.7.13",
-        "26.7.5",
-        "17.7.12"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Adjacent Network / AirDrop",
-      "remediation": "Update iOS and affected Apple operating systems to the latest security patch versions.",
-      "tags": [
-        "AirDrop",
-        "Certificate Validation",
-        "BoringSSL"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-          "publishedAt": "2026-12-25T06:53:34Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T06:53:34Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.362709Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.362709Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-114015.json"
-    },
-    {
-      "cveId": "CVE-2026-126983",
-      "title": "Windows SMB 3.1.1 Protocol Vulnerability",
-      "summary": "Microsoft confirmed that Windows is affected by an SMB 3.1.1 protocol vulnerability where attackers intercepting traffic in sessions using AES-GMAC signing could forge SMB messages to read, alter, or erase files within the targeted user's permissions.",
-      "severity": "HIGH",
-      "cvssScore": 7.4,
-      "affectedVendors": [
-        "Microsoft"
-      ],
-      "affectedProducts": [
-        "Windows",
-        "SMB 3.1.1"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Network",
-      "remediation": "Microsoft is developing a patch and recommends implementing temporary mitigations in the meantime.",
-      "recordType": "cve",
+        "Data Breach",
+        "Telecommunications",
+        "Rogers Communications"
+      ],
+      "recordType": "article",
+      "id": "ART-BEBEF230BC",
       "sources": [
         {
           "sourceId": "securityweek",
           "sourceName": "SecurityWeek",
-          "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-          "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-          "publishedAt": "2026-12-25T12:33:46Z"
+          "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+          "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+          "publishedAt": "2026-12-28T05:41:08Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-25T12:33:46Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.287562Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:00:09.287562Z",
-          "action": "created",
-          "summary": "Created from SecurityWeek.",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-126983.json"
+      "publishedAt": "2026-12-28T05:41:08Z",
+      "lastUpdatedAt": "2026-12-28T06:54:37.287567Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--bebef230bc.json"
     },
     {
-      "cveId": "CVE-2026-159651",
-      "title": "Debian Anacron Local Code-Execution Backdoor Vulnerability",
-      "summary": "A backdoor inserted into Debian's anacron versions 2.3-46 through 2.3-53 allows a local attacker able to create /tmp content matching a specific SHA-256 hash or leverage configuration parsing and email notification features to run arbitrary code and payloads with root privileges.",
-      "severity": "HIGH",
-      "cvssScore": 7.0,
-      "affectedVendors": [
-        "Debian",
-        "Canonical",
-        "Ubuntu",
-        "Kali Linux"
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "category": "research",
+      "summary": "A critical configuration-dependent vulnerability in Cacti network monitoring tool allows unauthenticated attackers to create permanent administrator accounts when Nginx forwards requests to PHP-FPM without validating if the requested file exists. Versions 1.2.0 through 1.2.31 are affected, and public proof-of-concept code is available. Administrators are advised to apply proper Nginx configuration checks and restrict web interface access until a fixed release is available.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Cacti"
       ],
-      "affectedProducts": [
-        "anacron",
-        "Anacron"
+      "affectedIndustries": [
+        "Information Technology",
+        "Network Monitoring"
       ],
-      "affectedVersions": [
-        "2.3-46 through 2.3-53"
+      "keyTakeaways": [
+        "Unauthenticated admin account creation is possible under specific Nginx and PHP-FPM routing configurations.",
+        "Ensure Nginx checks if files exist using 'if (!-f $document_root$fastcgi_script_name) { return 404; }'.",
+        "No official fix release has been issued yet, requiring manual configuration hardening."
       ],
-      "patchedVersions": [
-        "2.3-53.1"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Local Code Execution / Privilege Escalation",
-      "remediation": "Upgrade affected Anacron packages to version 2.3-53.1 or later and check systems for signs of compromise.",
       "tags": [
-        "Supply Chain",
-        "Backdoor",
-        "Privilege Escalation",
-        "Linux",
-        "Anacron"
+        "Cacti",
+        "Nginx",
+        "Authentication Bypass",
+        "GHSA-qpc4-4j9q-wc9g"
       ],
-      "recordType": "cve",
+      "recordType": "article",
+      "id": "ART-FE5E5D7699",
       "sources": [
         {
           "sourceId": "the-hacker-news",
           "sourceName": "The Hacker News",
-          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-          "publishedAt": "2026-12-25T05:46:28Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-          "publishedAt": "2026-12-25T15:21:32Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Vodafone data breach exposes banking details of some UK customers",
-          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-          "publishedAt": "2026-12-27T16:40:59Z"
+          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+          "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+          "publishedAt": "2026-12-28T05:46:55Z"
         }
       ],
-      "sourceCount": 3,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-25T05:46:28Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.287028Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T17:02:13.973Z",
-          "action": "deduplicated",
-          "summary": "Merged 2 independent source reports.",
-          "sourcesAdded": [
-            "The Hacker News",
-            "BleepingComputer"
-          ]
-        },
-        {
-          "timestamp": "2026-12-27T18:00:09.287028Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-159651.json"
-    }
-  ],
-  "articles": [
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T05:46:55Z",
+      "lastUpdatedAt": "2026-12-28T06:54:37.287352Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--fe5e5d7699.json"
+    },
     {
       "title": "The old data you delete today could be what AI needs tomorrow",
       "category": "general",
@@ -1569,799 +889,6 @@
       "publishedAt": "2026-12-28T04:34:56Z",
       "lastUpdatedAt": "2026-12-28T05:49:40.122750Z",
       "path": "data/articles/2026/12/2026-12-28--the-hacker-news--c923650942.json"
-    },
-    {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "category": "breach",
-      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal customer support system. The compromised system exposed names, addresses, emails, phone numbers, and account numbers for customers in Ontario, New Brunswick, and Newfoundland.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Rogers Communications"
-      ],
-      "affectedIndustries": [
-        "Telecommunications"
-      ],
-      "keyTakeaways": [
-        "Rogers discovered unauthorized third-party access on December 20.",
-        "Financial data, passwords, and dates of birth were not exposed in the incident.",
-        "Customers are advised to remain vigilant for phishing attempts."
-      ],
-      "tags": [
-        "Data Breach",
-        "Rogers",
-        "Telecommunications"
-      ],
-      "recordType": "article",
-      "id": "ART-F3A6A4F5A1",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Rogers warns of data breach impacting internet and TV customers",
-          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-          "publishedAt": "2026-12-27T15:37:46Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-27T15:37:46Z",
-      "lastUpdatedAt": "2026-12-27T18:03:29.890445Z",
-      "path": "data/articles/2026/12/2026-12-27--bleepingcomputer--f3a6a4f5a1.json"
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "category": "malware",
-      "summary": "A large-scale campaign leveraged an Indonesian university's firewall as infrastructure to scan over 351,000 WordPress sites for vulnerable plugins. The attacker utilized file upload flaws to deploy web shells for persistence and exfiltrate data, with artifacts pointing to potential AI-assisted workflow generation.",
-      "threatActors": [
-        "Cinnabar Starling"
-      ],
-      "malwareFamilies": [
-        "Alfa Team"
-      ],
-      "affectedOrganizations": [],
-      "affectedIndustries": [
-        "Education",
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "Over 351,000 WordPress websites scanned using a compromised university firewall.",
-        "Exploited numerous WordPress plugin vulnerabilities to install web shells.",
-        "Indicators suggest potential AI-assisted tooling usage by the operators."
-      ],
-      "tags": [
-        "WordPress",
-        "Web Shell",
-        "Scanner",
-        "AI-Assisted"
-      ],
-      "recordType": "article",
-      "id": "ART-B06E0D0936",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-          "publishedAt": "2026-12-25T18:28:52Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T18:28:52Z",
-      "lastUpdatedAt": "2026-12-27T18:03:29.890218Z",
-      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--b06e0d0936.json"
-    },
-    {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "category": "malware",
-      "summary": "Australian fashion retailer Supré suffered a card-skimming attack affecting over 32,000 customers. The campaign, attributed to threat actors using WebRTC to exfiltrate data, targeted third-party open-source components, widgets, and open-source CDNs to inject the malware without directly breaching core retail websites.",
-      "threatActors": [
-        "KghRtc",
-        "QuickFetch",
-        "RTCGnaw"
-      ],
-      "malwareFamilies": [
-        "Magecart",
-        "KghRtc",
-        "RTCGnaw"
-      ],
-      "affectedOrganizations": [
-        "Supré",
-        "Electrolux"
-      ],
-      "affectedIndustries": [
-        "Retail",
-        "E-commerce"
-      ],
-      "keyTakeaways": [
-        "Over 32,000 Supré customers potentially impacted by WebRTC-based skimming.",
-        "Skimmers infiltrate sites via third-party CDN scripts, accessibility widgets, and ad tags.",
-        "Exfiltration via WebRTC allows data to bypass ordinary web logs."
-      ],
-      "tags": [
-        "Magecart",
-        "WebRTC",
-        "Credit Card Skimmer",
-        "E-commerce"
-      ],
-      "recordType": "article",
-      "id": "ART-AE7E46DBEA",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-          "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-          "publishedAt": "2026-12-26T06:46:11Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-26T06:46:11Z",
-      "lastUpdatedAt": "2026-12-27T18:03:29.889933Z",
-      "path": "data/articles/2026/12/2026-12-26--the-hacker-news--ae7e46dbea.json"
-    },
-    {
-      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-      "category": "general",
-      "summary": "This post discusses the migration of jumbo squid to the California coast due to El Nino, alongside various user commentary touching upon surveillance, smart glasses sales in the Netherlands, and privacy safeguards for AI agents.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Meta",
-        "EssilorLuxottica",
-        "Flock Safety"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Law Enforcement"
-      ],
-      "keyTakeaways": [
-        "An Amsterdam court ordered Meta to halt smart glasses sales in the Netherlands due to privacy concerns.",
-        "Investigations highlight privacy and audit log concerns regarding Flock Safety's automated license-plate surveillance network.",
-        "Researchers proposed evaluation frameworks for privacy washing and examined control weaknesses in Anthropic's agent systems."
-      ],
-      "tags": [
-        "squid",
-        "privacy",
-        "surveillance",
-        "smart glasses",
-        "AI safety"
-      ],
-      "recordType": "article",
-      "id": "ART-2BF3199592",
-      "sources": [
-        {
-          "sourceId": "schneier-on-security",
-          "sourceName": "Schneier on Security",
-          "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-          "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
-          "publishedAt": "2026-12-25T22:01:45Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T22:01:45Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.290742Z",
-      "path": "data/articles/2026/12/2026-12-25--schneier-on-security--2bf3199592.json"
-    },
-    {
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "category": "general",
-      "summary": "SecurityWeek's weekly cybersecurity news roundup covers recent developments including quantum encryption research, State Department system shutdowns, LastPass phishing campaigns, a USPS cyber incident, and cyberattacks on Polish energy firms Orlen and Tauron. Additional items discuss suspected Chinese espionage targeting Signal tip lines, Yodeck cloud abuse for cryptocurrency mining malware, Erie Indemnity data breaches, an unpatched Windows SMB vulnerability, and the MOTT.ADB Android botnet.",
-      "threatActors": [
-        "The Cabal"
-      ],
-      "malwareFamilies": [
-        "SUOMIRAT",
-        "MOTT.ADB"
-      ],
-      "affectedOrganizations": [
-        "US State Department",
-        "LastPass",
-        "US Postal Service",
-        "Orlen",
-        "Tauron",
-        "The Intercept",
-        "Yodeck",
-        "Erie Indemnity",
-        "Microsoft"
-      ],
-      "affectedIndustries": [
-        "Energy",
-        "Government",
-        "Insurance",
-        "Telecommunications",
-        "Information Technology"
-      ],
-      "keyTakeaways": [
-        "Alice & Bob research reduces the logical qubits required to theoretically break RSA-2048 using Shor's algorithm.",
-        "Polish energy giants Orlen and Tauron experienced cyberattacks resulting in ransomware disruptions and potential customer data breaches.",
-        "A Rust-based backdoor named SUOMIRAT was analyzed by Elastic Security Labs, featuring remote command execution and propagation capabilities.",
-        "Microsoft warned of an unpatched SMB vulnerability (CVE-2026-126983) affecting Windows sessions using AES-GMAC signing."
-      ],
-      "tags": [
-        "Quantum Computing",
-        "Ransomware",
-        "Phishing",
-        "Botnet",
-        "Data Breach"
-      ],
-      "recordType": "article",
-      "id": "ART-E7D252BD93",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-          "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-          "publishedAt": "2026-12-25T12:33:46Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T12:33:46Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.290538Z",
-      "path": "data/articles/2026/12/2026-12-25--securityweek--e7d252bd93.json"
-    },
-    {
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "category": "breach",
-      "summary": "Singapore's NHG Health disclosed a data breach impacting approximately 1.1 million individuals after threat actors breached its customer relationship management system via a feedback survey application. Authorities indicate the attack may have involved AI tools to exploit vulnerabilities.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "NHG Health",
-        "Synapxe"
-      ],
-      "affectedIndustries": [
-        "Healthcare"
-      ],
-      "keyTakeaways": [
-        "1.1 million people affected with names, contact info, and NRIC numbers exposed.",
-        "The CRM system was isolated from patient medical records and financial systems.",
-        "Singaporean officials warn of the rising threat of autonomous AI-driven cyberattacks."
-      ],
-      "tags": [
-        "data breach",
-        "Singapore",
-        "healthcare",
-        "AI"
-      ],
-      "recordType": "article",
-      "id": "ART-58F4D34932",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Singapore healthcare data breach impacts 1.1 million people",
-          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-          "publishedAt": "2026-12-24T20:35:45Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-24T20:35:45Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.290353Z",
-      "path": "data/articles/2026/12/2026-12-24--bleepingcomputer--58f4d34932.json"
-    },
-    {
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "category": "general",
-      "summary": "Kali Linux released version 2026.4 featuring five new hacking tools, the GNOME 51 desktop environment, updated Linux kernels, and improved NetHunter support. The update also includes security package upgrades and fixes for underlying distribution issues.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [
-        "Cybersecurity",
-        "Software Development"
-      ],
-      "keyTakeaways": [
-        "Introduces 5 new tools including cryptolyzer, koi, rekono, scrappy, and zeditor.",
-        "Upgrades the Linux kernel to version 7.2.15 and GNOME to version 51.",
-        "Includes rolling security updates for core software packages and NetHunter mobile improvements."
-      ],
-      "tags": [
-        "Kali Linux",
-        "pentesting",
-        "release",
-        "GNOME"
-      ],
-      "recordType": "article",
-      "id": "ART-D2C15A6E4D",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-          "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-          "publishedAt": "2026-12-26T14:31:40Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-26T14:31:40Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.290150Z",
-      "path": "data/articles/2026/12/2026-12-26--bleepingcomputer--d2c15a6e4d.json"
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "category": "breach",
-      "summary": "Cryptocurrency exchange Coinbase confirmed that threat actors exploited a deposit processing vulnerability on Christmas Day to steal corporate funds, leading to over $80 million in cryptocurrency withdrawals. Coinbase stated that the bug has been patched and customer funds or operations were not impacted.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Coinbase",
-        "Bybit"
-      ],
-      "affectedIndustries": [
-        "Cryptocurrency",
-        "Financial Services"
-      ],
-      "keyTakeaways": [
-        "A deposit processing bug was exploited to steal corporate cash.",
-        "Over $80 million in crypto withdrawals were traced, primarily in USDC and cbBTC.",
-        "Coinbase patched the bug and is coordinating with exchanges like Bybit to freeze funds."
-      ],
-      "tags": [
-        "Coinbase",
-        "cryptocurrency",
-        "exploit",
-        "theft"
-      ],
-      "recordType": "article",
-      "id": "ART-A5074D175F",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-          "publishedAt": "2026-12-26T15:32:34Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-26T15:32:34Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.289969Z",
-      "path": "data/articles/2026/12/2026-12-26--bleepingcomputer--a5074d175f.json"
-    },
-    {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "category": "malware",
-      "summary": "Florida healthcare system Orlando Health confirmed recent disruptions were caused by an AI-powered ARTEX cyberattack that forced the organization to take select IT systems offline. Recovery efforts are ongoing, with healthcare workers utilizing paper processes while systems are gradually restored.",
-      "threatActors": [],
-      "malwareFamilies": [
-        "ARTEX"
-      ],
-      "affectedOrganizations": [
-        "Orlando Health",
-        "ThreatLocker"
-      ],
-      "affectedIndustries": [
-        "Healthcare"
-      ],
-      "keyTakeaways": [
-        "ARTEX is an AI-powered penetration testing framework used in autonomous attacks.",
-        "Emergency rooms remain open, but administrative systems have experienced significant disruption.",
-        "Organizations are urged to harden systems and implement zero-trust security."
-      ],
-      "tags": [
-        "AI",
-        "ARTEX",
-        "healthcare",
-        "cyberattack"
-      ],
-      "recordType": "article",
-      "id": "ART-D83BCEC087",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-          "publishedAt": "2026-12-26T16:49:38Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-26T16:49:38Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.289786Z",
-      "path": "data/articles/2026/12/2026-12-26--bleepingcomputer--d83bcec087.json"
-    },
-    {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "category": "breach",
-      "summary": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. Unauthorized access to systems was detected on December 22, 2026, prompting Vodafone to take affected systems offline and notify affected individuals.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Vodafone"
-      ],
-      "affectedIndustries": [
-        "Telecommunications"
-      ],
-      "keyTakeaways": [
-        "Fewer than 25,000 UK customers impacted.",
-        "Exposed data includes partial payment cards, bank account numbers, sort codes, and email addresses.",
-        "Communication services were unaffected by the incident."
-      ],
-      "tags": [
-        "data breach",
-        "Vodafone",
-        "telecommunications"
-      ],
-      "recordType": "article",
-      "id": "ART-38569D1F2D",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Vodafone data breach exposes banking details of some UK customers",
-          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-          "publishedAt": "2026-12-27T16:40:59Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-27T16:40:59Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.289587Z",
-      "path": "data/articles/2026/12/2026-12-27--bleepingcomputer--38569d1f2d.json"
-    },
-    {
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "category": "breach",
-      "summary": "CI secrets and marketplace signing keys belonging to Eclipse Adoptium were leaked in GitHub logs, allowing an automated actor to briefly modify a Eclipse Temurin 17 marketplace download link to an external server.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Eclipse Foundation",
-        "Eclipse Adoptium"
-      ],
-      "affectedIndustries": [
-        "Software Development",
-        "Open Source"
-      ],
-      "keyTakeaways": [
-        "Leaked CI secrets and signing keys permitted unauthorized modifications to marketplace listing data.",
-        "The modified listing pointed to an external DNS log server for a brief window.",
-        "Adoptium rotated affected credentials and temporarily took its download API offline for auditing."
-      ],
-      "tags": [
-        "supply chain",
-        "eclipse adoptium",
-        "temurin",
-        "github logs",
-        "credential leak"
-      ],
-      "recordType": "article",
-      "id": "ART-7817774D5D",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-          "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-          "publishedAt": "2026-12-25T06:09:38Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T06:09:38Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.289403Z",
-      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--7817774d5d.json"
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "category": "advisory",
-      "summary": "Apple released security updates to fix a certificate parsing flaw in BoringSSL (CVE-2026-114015) that could be abused via AirDrop to bypass user consent prompts and automatically open files from nearby devices.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Apple"
-      ],
-      "affectedIndustries": [
-        "Consumer Electronics",
-        "Mobile Computing"
-      ],
-      "keyTakeaways": [
-        "CVE-2026-114015 allows nearby attackers to bypass AirDrop consent checks using crafted certificates.",
-        "Apple addressed the vulnerability in iOS 27.3.1 and related OS updates.",
-        "Exploitation requires specific Apple Account validation material or proximity."
-      ],
-      "tags": [
-        "apple",
-        "ios",
-        "airdrop",
-        "cve-2026-114015"
-      ],
-      "recordType": "article",
-      "id": "ART-959925EDD5",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-          "publishedAt": "2026-12-25T06:53:34Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T06:53:34Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.289196Z",
-      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--959925edd5.json"
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "category": "research",
-      "summary": "Security researcher Abhinav Agarwal discovered three client certificate verification bypass vulnerabilities in the wolfSSL TLS library. The flaws were patched across versions 5.9.4 and 5.9.6 without dedicated CVE identifiers.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "wolfSSL"
-      ],
-      "affectedIndustries": [
-        "Information Technology",
-        "Embedded Systems"
-      ],
-      "keyTakeaways": [
-        "Three bypasses allowed clients to bypass mTLS verification checks in specific server configurations.",
-        "Fixes were integrated into wolfSSL 5.9.4 and 5.9.6.",
-        "The vendor did not assign dedicated CVEs to these specific bypasses, complicating vulnerability tracking."
-      ],
-      "tags": [
-        "wolfssl",
-        "mtls",
-        "certificate bypass",
-        "tls"
-      ],
-      "recordType": "article",
-      "id": "ART-B53C2986A4",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-          "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-          "publishedAt": "2026-12-25T09:15:38Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T09:15:38Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.289006Z",
-      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--b53c2986a4.json"
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "category": "apt",
-      "summary": "The North Korean-linked Lazarus Group deployed a completely rewritten version of the BLINDINGCAN backdoor against targets in Japan, incorporating advanced encryption, native system calls, and specialized credential-stealing tools.",
-      "threatActors": [
-        "Lazarus Group",
-        "Hidden Cobra"
-      ],
-      "malwareFamilies": [
-        "BLINDINGCAN",
-        "AIRDRY",
-        "ZetaNile",
-        "ChromElevator"
-      ],
-      "affectedOrganizations": [],
-      "affectedIndustries": [
-        "Defense",
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "BLINDINGCAN features a rewritten codebase utilizing X25519, ChaCha20, and indirect system calls.",
-        "The malware drops DLL sideloading loaders and utilities designed to bypass Chromium App-Bound Encryption.",
-        "Attribution points to the North Korean state-sponsored Lazarus Group."
-      ],
-      "tags": [
-        "lazarus",
-        "blindingcan",
-        "apt",
-        "north korea",
-        "backdoor"
-      ],
-      "recordType": "article",
-      "id": "ART-1A034C3C76",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-          "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-          "publishedAt": "2026-12-25T10:01:01Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T10:01:01Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.288811Z",
-      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--1a034c3c76.json"
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "category": "advisory",
-      "summary": "Adminer released version 6.3.4 to patch a critical pre-authentication remote code execution vulnerability involving PostgreSQL connections. Researchers noted that official Docker images continued to ship vulnerable builds temporarily.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Adminer"
-      ],
-      "affectedIndustries": [
-        "Software Development",
-        "Web Administration"
-      ],
-      "keyTakeaways": [
-        "A pre-auth RCE vulnerability exists in Adminer's PostgreSQL and PDO driver handling.",
-        "Official Docker images shipped with the vulnerable version prior to container updates.",
-        "Administrators should update deployment files manually and verify container versions."
-      ],
-      "tags": [
-        "adminer",
-        "rce",
-        "docker",
-        "vulnerability"
-      ],
-      "recordType": "article",
-      "id": "ART-6DB379BBC8",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-          "publishedAt": "2026-12-25T15:53:47Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T15:53:47Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.288617Z",
-      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--6db379bbc8.json"
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "category": "breach",
-      "summary": "Cryptocurrency exchange Coinbase experienced a deposit processing bug that was exploited by attackers to steal corporate cash. The exchange stated that customer funds and internal accounts remained safe, and recovery efforts are underway.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Coinbase"
-      ],
-      "affectedIndustries": [
-        "Cryptocurrency",
-        "Financial Services"
-      ],
-      "keyTakeaways": [
-        "A deposit processing bug allowed attackers to siphon corporate cash from Coinbase.",
-        "On-chain trackers noted tens of millions in unusual stablecoin and cryptocurrency withdrawals.",
-        "Coinbase confirmed customer funds were unaffected and that the bug has been patched."
-      ],
-      "tags": [
-        "coinbase",
-        "crypto",
-        "theft",
-        "bug exploitation"
-      ],
-      "recordType": "article",
-      "id": "ART-29356C40F4",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-          "publishedAt": "2026-12-25T17:19:21Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T17:19:21Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.288422Z",
-      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--29356c40f4.json"
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "category": "general",
-      "summary": "A global law enforcement initiative dubbed Operation HAECHI-VII, coordinated by INTERPOL across 48 jurisdictions, led to the identification of 5,760 suspects and the seizure of approximately $142 million in assets tied to various cyber-enabled financial frauds.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "INTERPOL"
-      ],
-      "affectedIndustries": [
-        "Law Enforcement",
-        "Financial Sector"
-      ],
-      "keyTakeaways": [
-        "Operation HAECHI-VII targeted voice phishing, romance scams, BEC, and online fraud.",
-        "Authorities blocked 163,000 bank accounts and froze 50 virtual asset wallets.",
-        "The five-month effort involved 48 jurisdictions and private sector partners like Meta and Uppsala Security."
-      ],
-      "tags": [
-        "interpol",
-        "financial fraud",
-        "operation haechii",
-        "asset seizure"
-      ],
-      "recordType": "article",
-      "id": "ART-B1B86A7FBE",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-          "publishedAt": "2026-12-25T22:10:54Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-25T22:10:54Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.288174Z",
-      "path": "data/articles/2026/12/2026-12-25--the-hacker-news--b1b86a7fbe.json"
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "category": "breach",
-      "summary": "Italian payments group Nexi disclosed unauthorized access to its systems, affecting approximately 42,000 transactions. The breach compromised payment card details, and in a limited number of cases, CVV numbers and contact details.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Nexi"
-      ],
-      "affectedIndustries": [
-        "Financial Services",
-        "Payments"
-      ],
-      "keyTakeaways": [
-        "42,000 transactions were affected by unauthorized access.",
-        "CVVs were exposed in a small number of instances.",
-        "Strong payment authentication protocols mitigate complete transaction takeover using the leaked data alone."
-      ],
-      "tags": [
-        "data breach",
-        "payment card data",
-        "nexi"
-      ],
-      "recordType": "article",
-      "id": "ART-E2F7FC1710",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-          "publishedAt": "2026-12-26T08:47:44Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-26T08:47:44Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.287837Z",
-      "path": "data/articles/2026/12/2026-12-26--the-hacker-news--e2f7fc1710.json"
     }
   ]
 }

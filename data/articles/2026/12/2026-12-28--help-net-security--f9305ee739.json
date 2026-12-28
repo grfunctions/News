@@ -1,0 +1,37 @@
+{
+  "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+  "category": "research",
+  "summary": "Pathbreak has released an open-source tool called pathbreak-audit designed to identify AWS IAM roles and users with permissions susceptible to privilege escalation. The scanner reads IAM policies, flags dangerous direct grants and toxic combinations, and suggests least-privilege remediations. While it does not evaluate service control policies or boundary conditions, it serves as a helpful prioritized checklist for security teams.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "Pathbreak-audit scans AWS accounts for IAM privilege escalation paths.",
+    "The tool flags single dangerous permissions as well as complex toxic combinations.",
+    "Security teams must cross-reference findings with AWS service control policies and boundaries."
+  ],
+  "tags": [
+    "AWS",
+    "IAM",
+    "Privilege Escalation",
+    "Open Source"
+  ],
+  "recordType": "article",
+  "id": "ART-F9305EE739",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+      "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+      "publishedAt": "2026-12-28T06:30:17Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T06:30:17Z",
+  "lastUpdatedAt": "2026-12-28T06:54:37.287694Z",
+  "path": "data/articles/2026/12/2026-12-28--help-net-security--f9305ee739.json"
+}

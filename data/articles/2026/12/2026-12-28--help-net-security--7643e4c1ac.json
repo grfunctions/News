@@ -1,0 +1,39 @@
+{
+  "title": "Companies give AI agents human-level access, often without a key security control",
+  "category": "research",
+  "summary": "A survey conducted by Ory reveals that organizations granting AI agents human-level permissions or higher are more than twice as likely to lack essential security and tracing controls. Nearly half of respondents reported that their AI agents possess equal or greater access than human workers. Despite high confidence in identifying agent actions, many companies struggle with explaining authorization and reconstructing events.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Ory"
+  ],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "51% of organizations giving AI agents human-level access miss at least one critical security capability.",
+    "47% of surveyed organizations stated their AI agents hold equal or greater access than human counterparts.",
+    "Adoption of AI agents is frequently delayed by security and compliance concerns."
+  ],
+  "tags": [
+    "AI Agents",
+    "Identity and Access Management",
+    "Security Controls",
+    "Survey"
+  ],
+  "recordType": "article",
+  "id": "ART-7643E4C1AC",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "Companies give AI agents human-level access, often without a key security control",
+      "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+      "publishedAt": "2026-12-28T06:00:46Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T06:00:46Z",
+  "lastUpdatedAt": "2026-12-28T06:54:37.287801Z",
+  "path": "data/articles/2026/12/2026-12-28--help-net-security--7643e4c1ac.json"
+}

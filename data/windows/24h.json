@@ -1,15 +1,65 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T05:49:40.123131Z",
-  "windowStart": "2026-12-27T05:49:40.123131Z",
-  "windowEnd": "2026-12-28T05:49:40.123131Z",
+  "generatedAt": "2026-12-28T06:54:37.287920Z",
+  "windowStart": "2026-12-27T06:54:37.287920Z",
+  "windowEnd": "2026-12-28T06:54:37.287920Z",
   "counts": {
-    "total": 48,
-    "cves": 26,
-    "articles": 22
+    "total": 53,
+    "cves": 27,
+    "articles": 26
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-149146",
+      "title": "Apache ActiveMQ Unauthorized Message Reading via Wildcard Durable Subscriptions",
+      "summary": "An important flaw in Apache ActiveMQ Classic allows an authenticated subscriber to receive messages from topics it has no permission to read using wildcard durable subscriptions.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Apache"
+      ],
+      "affectedProducts": [
+        "ActiveMQ Classic"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Unauthorized Access",
+      "remediation": "Apply the appropriate vendor updates and enable the opt-in WildcardAuthorizationPlugin for reactivated subscriptions.",
+      "tags": [
+        "ActiveMQ",
+        "Authorization"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+          "publishedAt": "2026-12-28T04:16:20Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T04:16:20Z",
+      "lastUpdatedAt": "2026-12-28T06:54:37.286735Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T06:54:37.286735Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-149146.json"
+    },
     {
       "cveId": "CVE-2026-146890",
       "title": "Apache Airflow Kafka Provider OAuth Token Leak",
@@ -1385,6 +1435,165 @@
     }
   ],
   "articles": [
+    {
+      "title": "Companies give AI agents human-level access, often without a key security control",
+      "category": "research",
+      "summary": "A survey conducted by Ory reveals that organizations granting AI agents human-level permissions or higher are more than twice as likely to lack essential security and tracing controls. Nearly half of respondents reported that their AI agents possess equal or greater access than human workers. Despite high confidence in identifying agent actions, many companies struggle with explaining authorization and reconstructing events.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Ory"
+      ],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "51% of organizations giving AI agents human-level access miss at least one critical security capability.",
+        "47% of surveyed organizations stated their AI agents hold equal or greater access than human counterparts.",
+        "Adoption of AI agents is frequently delayed by security and compliance concerns."
+      ],
+      "tags": [
+        "AI Agents",
+        "Identity and Access Management",
+        "Security Controls",
+        "Survey"
+      ],
+      "recordType": "article",
+      "id": "ART-7643E4C1AC",
+      "sources": [
+        {
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "Companies give AI agents human-level access, often without a key security control",
+          "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
+          "publishedAt": "2026-12-28T06:00:46Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T06:00:46Z",
+      "lastUpdatedAt": "2026-12-28T06:54:37.287801Z",
+      "path": "data/articles/2026/12/2026-12-28--help-net-security--7643e4c1ac.json"
+    },
+    {
+      "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+      "category": "research",
+      "summary": "Pathbreak has released an open-source tool called pathbreak-audit designed to identify AWS IAM roles and users with permissions susceptible to privilege escalation. The scanner reads IAM policies, flags dangerous direct grants and toxic combinations, and suggests least-privilege remediations. While it does not evaluate service control policies or boundary conditions, it serves as a helpful prioritized checklist for security teams.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Pathbreak-audit scans AWS accounts for IAM privilege escalation paths.",
+        "The tool flags single dangerous permissions as well as complex toxic combinations.",
+        "Security teams must cross-reference findings with AWS service control policies and boundaries."
+      ],
+      "tags": [
+        "AWS",
+        "IAM",
+        "Privilege Escalation",
+        "Open Source"
+      ],
+      "recordType": "article",
+      "id": "ART-F9305EE739",
+      "sources": [
+        {
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "Free open-source scanner finds AWS roles that can make themselves admin",
+          "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+          "publishedAt": "2026-12-28T06:30:17Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T06:30:17Z",
+      "lastUpdatedAt": "2026-12-28T06:54:37.287694Z",
+      "path": "data/articles/2026/12/2026-12-28--help-net-security--f9305ee739.json"
+    },
+    {
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "category": "breach",
+      "summary": "Canadian telecom giant Rogers Communications disclosed a data breach after detecting an unauthorized intrusion on December 20, 2026, impacting residential and business internet and television customers in Ontario, New Brunswick, and Newfoundland and Labrador. Compromised information potentially includes names, email addresses, postal addresses, phone numbers, and account numbers, while financial data, passwords, and dates of birth were reportedly not exposed. This marks the second public data breach disclosed by Rogers in 2026, following a previous incident in March.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Rogers Communications",
+        "Fido"
+      ],
+      "affectedIndustries": [
+        "Telecommunications"
+      ],
+      "keyTakeaways": [
+        "Rogers Communications suffered its second public data breach of 2026.",
+        "The intrusion affected internal systems supporting internet and television operations across multiple Canadian provinces.",
+        "Exposed data includes customer names, contact information, and account numbers, but excludes financial details and passwords."
+      ],
+      "tags": [
+        "Data Breach",
+        "Telecommunications",
+        "Rogers Communications"
+      ],
+      "recordType": "article",
+      "id": "ART-BEBEF230BC",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+          "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+          "publishedAt": "2026-12-28T05:41:08Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T05:41:08Z",
+      "lastUpdatedAt": "2026-12-28T06:54:37.287567Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--bebef230bc.json"
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "category": "research",
+      "summary": "A critical configuration-dependent vulnerability in Cacti network monitoring tool allows unauthenticated attackers to create permanent administrator accounts when Nginx forwards requests to PHP-FPM without validating if the requested file exists. Versions 1.2.0 through 1.2.31 are affected, and public proof-of-concept code is available. Administrators are advised to apply proper Nginx configuration checks and restrict web interface access until a fixed release is available.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Cacti"
+      ],
+      "affectedIndustries": [
+        "Information Technology",
+        "Network Monitoring"
+      ],
+      "keyTakeaways": [
+        "Unauthenticated admin account creation is possible under specific Nginx and PHP-FPM routing configurations.",
+        "Ensure Nginx checks if files exist using 'if (!-f $document_root$fastcgi_script_name) { return 404; }'.",
+        "No official fix release has been issued yet, requiring manual configuration hardening."
+      ],
+      "tags": [
+        "Cacti",
+        "Nginx",
+        "Authentication Bypass",
+        "GHSA-qpc4-4j9q-wc9g"
+      ],
+      "recordType": "article",
+      "id": "ART-FE5E5D7699",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+          "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+          "publishedAt": "2026-12-28T05:46:55Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T05:46:55Z",
+      "lastUpdatedAt": "2026-12-28T06:54:37.287352Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--fe5e5d7699.json"
+    },
     {
       "title": "The old data you delete today could be what AI needs tomorrow",
       "category": "general",

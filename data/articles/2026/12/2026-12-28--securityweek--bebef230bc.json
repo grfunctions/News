@@ -1,0 +1,41 @@
+{
+  "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+  "category": "breach",
+  "summary": "Canadian telecom giant Rogers Communications disclosed a data breach after detecting an unauthorized intrusion on December 20, 2026, impacting residential and business internet and television customers in Ontario, New Brunswick, and Newfoundland and Labrador. Compromised information potentially includes names, email addresses, postal addresses, phone numbers, and account numbers, while financial data, passwords, and dates of birth were reportedly not exposed. This marks the second public data breach disclosed by Rogers in 2026, following a previous incident in March.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Rogers Communications",
+    "Fido"
+  ],
+  "affectedIndustries": [
+    "Telecommunications"
+  ],
+  "keyTakeaways": [
+    "Rogers Communications suffered its second public data breach of 2026.",
+    "The intrusion affected internal systems supporting internet and television operations across multiple Canadian provinces.",
+    "Exposed data includes customer names, contact information, and account numbers, but excludes financial details and passwords."
+  ],
+  "tags": [
+    "Data Breach",
+    "Telecommunications",
+    "Rogers Communications"
+  ],
+  "recordType": "article",
+  "id": "ART-BEBEF230BC",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "publishedAt": "2026-12-28T05:41:08Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T05:41:08Z",
+  "lastUpdatedAt": "2026-12-28T06:54:37.287567Z",
+  "path": "data/articles/2026/12/2026-12-28--securityweek--bebef230bc.json"
+}
