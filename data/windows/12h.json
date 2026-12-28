@@ -1,13 +1,13 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T15:39:31.378260Z",
-  "windowStart": "2026-12-28T03:39:31.378260Z",
-  "windowEnd": "2026-12-28T15:39:31.378260Z",
+  "generatedAt": "2026-12-28T16:43:21.602379Z",
+  "windowStart": "2026-12-28T04:43:21.602379Z",
+  "windowEnd": "2026-12-28T16:43:21.602379Z",
   "counts": {
-    "total": 28,
-    "cves": 10,
-    "articles": 18
+    "total": 23,
+    "cves": 4,
+    "articles": 19
   },
   "cves": [
     {
@@ -226,326 +226,50 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-149118.json"
-    },
-    {
-      "cveId": "CVE-2026-160641",
-      "title": "Vim Import Line Code Execution",
-      "summary": "Code execution vulnerability through the gf command on a crafted Vim import line.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "9.2.1611"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Code Execution",
-      "remediation": "Update Vim to patch 9.2.1611 or later.",
-      "tags": [
-        "Vim",
-        "Code Execution"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.441831Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.441831Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160641.json"
-    },
-    {
-      "cveId": "CVE-2026-160593",
-      "title": "Vim Netrw Command Injection",
-      "summary": "Command injection vulnerability through remote and marked file names in netrw for Vim.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "9.2.1610"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Command Injection",
-      "remediation": "Update Vim to patch 9.2.1610 or later.",
-      "tags": [
-        "Vim",
-        "Netrw",
-        "Command Injection"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.441652Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.441652Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160593.json"
-    },
-    {
-      "cveId": "CVE-2026-160592",
-      "title": "Vim Directory Name Command Execution",
-      "summary": "Command execution vulnerability through backticks in a directory name in Vim.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "9.2.1609"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Command Execution",
-      "remediation": "Update Vim to patch 9.2.1609 or later.",
-      "tags": [
-        "Vim",
-        "Command Execution"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.441457Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.441457Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160592.json"
-    },
-    {
-      "cveId": "CVE-2026-160589",
-      "title": "Vim Cucumber Feature File Code Injection",
-      "summary": "Code injection vulnerability in Vim when opening a cucumber feature file.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "9.2.1607"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Code Injection",
-      "remediation": "Update Vim to patch 9.2.1607 or later.",
-      "tags": [
-        "Vim",
-        "Code Injection"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.441223Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.441223Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160589.json"
-    },
-    {
-      "cveId": "CVE-2026-160590",
-      "title": "Vim Ruby File Code Injection",
-      "summary": "Code injection vulnerability in Vim when opening a Ruby file.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "9.2.1606"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Code Injection",
-      "remediation": "Update Vim to patch 9.2.1606 or later.",
-      "tags": [
-        "Vim",
-        "Code Injection"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.441013Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.441013Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160590.json"
-    },
-    {
-      "cveId": "CVE-2026-160591",
-      "title": "Vim Key Codes Set from Modeline Command Execution",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the user due to key codes being improperly set from a modeline.",
-      "severity": "HIGH",
-      "cvssScore": 8.5,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [
-        "before 9.2.1608"
-      ],
-      "patchedVersions": [
-        "9.2.1608",
-        "9.2.1611"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Update to Vim patch 9.2.1608 or later (9.2.1611 recommended to receive all batch patches).",
-      "tags": [
-        "Vim",
-        "Modeline",
-        "RCE"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.440682Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.440682Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160591.json"
     }
   ],
   "articles": [
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "category": "breach",
+      "summary": "Mistral AI notified customers of a security breach after unauthorized parties accessed Vibe sandboxes in early November 2026. The company urged affected customers to revoke or rotate credentials stored in their temporary environments, noting that source code and session data may have been exposed. The incident was contained within hours, but marks the second breach disclosed by the AI firm this year.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Mistral AI"
+      ],
+      "affectedIndustries": [
+        "Artificial Intelligence"
+      ],
+      "keyTakeaways": [
+        "Unauthorized access affected a limited number of Vibe sandboxes on November 3 and 4, 2026.",
+        "Mistral advised users to rotate secrets and review accounts for suspicious activity.",
+        "The attack was contained within hours and compromised sandboxes were decommissioned."
+      ],
+      "tags": [
+        "Mistral AI",
+        "Data Breach",
+        "Vibe Sandbox",
+        "Credentials"
+      ],
+      "recordType": "article",
+      "id": "ART-253A7835F2",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "publishedAt": "2026-12-28T15:45:22Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T15:45:22Z",
+      "lastUpdatedAt": "2026-12-28T16:43:21.602004Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--253a7835f2.json"
+    },
     {
       "title": "Microsoft to disable Exchange Online basic auth by default in January",
       "category": "policy",

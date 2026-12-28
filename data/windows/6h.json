@@ -1,9 +1,9 @@
 {
   "windowHours": 6,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T15:39:31.378260Z",
-  "windowStart": "2026-12-28T09:39:31.378260Z",
-  "windowEnd": "2026-12-28T15:39:31.378260Z",
+  "generatedAt": "2026-12-28T16:43:21.602379Z",
+  "windowStart": "2026-12-28T10:43:21.602379Z",
+  "windowEnd": "2026-12-28T16:43:21.602379Z",
   "counts": {
     "total": 8,
     "cves": 0,
@@ -11,6 +11,47 @@
   },
   "cves": [],
   "articles": [
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "category": "breach",
+      "summary": "Mistral AI notified customers of a security breach after unauthorized parties accessed Vibe sandboxes in early November 2026. The company urged affected customers to revoke or rotate credentials stored in their temporary environments, noting that source code and session data may have been exposed. The incident was contained within hours, but marks the second breach disclosed by the AI firm this year.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Mistral AI"
+      ],
+      "affectedIndustries": [
+        "Artificial Intelligence"
+      ],
+      "keyTakeaways": [
+        "Unauthorized access affected a limited number of Vibe sandboxes on November 3 and 4, 2026.",
+        "Mistral advised users to rotate secrets and review accounts for suspicious activity.",
+        "The attack was contained within hours and compromised sandboxes were decommissioned."
+      ],
+      "tags": [
+        "Mistral AI",
+        "Data Breach",
+        "Vibe Sandbox",
+        "Credentials"
+      ],
+      "recordType": "article",
+      "id": "ART-253A7835F2",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "publishedAt": "2026-12-28T15:45:22Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T15:45:22Z",
+      "lastUpdatedAt": "2026-12-28T16:43:21.602004Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--253a7835f2.json"
+    },
     {
       "title": "Microsoft to disable Exchange Online basic auth by default in January",
       "category": "policy",
@@ -308,52 +349,6 @@
       "publishedAt": "2026-12-28T09:57:23Z",
       "lastUpdatedAt": "2026-12-28T10:44:38.530304Z",
       "path": "data/articles/2026/12/2026-12-28--securityweek--73e66aae06.json"
-    },
-    {
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "category": "breach",
-      "summary": "Education technology company Blackboard took its learning management system offline worldwide after a cyberattack impacted nearly 1,000 institutions across more than 70 countries. Hackers accessed a limited number of customer LMS environments via a single sign-on configuration issue. Restoration efforts began on December 27, with the company expecting most customers to be back online within 24 to 36 hours.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Blackboard",
-        "Boston University",
-        "Syracuse University",
-        "KU Leuven",
-        "University of Antwerp"
-      ],
-      "affectedIndustries": [
-        "Education",
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "Blackboard suffered a global outage after a cyberattack exposed LMS environments of a limited number of customers via an SSO configuration issue.",
-        "The attack impacted higher education institutions globally across the Americas, Europe, Middle East, Africa, and Asia Pacific.",
-        "Restoration efforts are underway, with impacted institutions advised to verify configurations before regaining access."
-      ],
-      "tags": [
-        "Blackboard",
-        "Data Breach",
-        "Edtech",
-        "SSO"
-      ],
-      "recordType": "article",
-      "id": "ART-0DC8260047",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-          "publishedAt": "2026-12-28T09:04:53Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T09:04:53Z",
-      "lastUpdatedAt": "2026-12-28T09:51:28.170361Z",
-      "path": "data/articles/2026/12/2026-12-28--securityweek--0dc8260047.json"
     }
   ]
 }

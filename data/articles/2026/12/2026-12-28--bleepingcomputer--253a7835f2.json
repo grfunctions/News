@@ -1,0 +1,41 @@
+{
+  "title": "Mistral AI discloses breach, asks users to rotate credentials",
+  "category": "breach",
+  "summary": "Mistral AI notified customers of a security breach after unauthorized parties accessed Vibe sandboxes in early November 2026. The company urged affected customers to revoke or rotate credentials stored in their temporary environments, noting that source code and session data may have been exposed. The incident was contained within hours, but marks the second breach disclosed by the AI firm this year.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Mistral AI"
+  ],
+  "affectedIndustries": [
+    "Artificial Intelligence"
+  ],
+  "keyTakeaways": [
+    "Unauthorized access affected a limited number of Vibe sandboxes on November 3 and 4, 2026.",
+    "Mistral advised users to rotate secrets and review accounts for suspicious activity.",
+    "The attack was contained within hours and compromised sandboxes were decommissioned."
+  ],
+  "tags": [
+    "Mistral AI",
+    "Data Breach",
+    "Vibe Sandbox",
+    "Credentials"
+  ],
+  "recordType": "article",
+  "id": "ART-253A7835F2",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "publishedAt": "2026-12-28T15:45:22Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T15:45:22Z",
+  "lastUpdatedAt": "2026-12-28T16:43:21.602004Z",
+  "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--253a7835f2.json"
+}

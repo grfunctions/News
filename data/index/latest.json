@@ -1,16 +1,34 @@
 {
-  "generatedAt": "2026-12-28T15:39:31.378260Z",
+  "generatedAt": "2026-12-28T16:43:21.602379Z",
   "retentionDays": 30,
   "counts": {
-    "total": 63,
+    "total": 64,
     "cves": 27,
-    "articles": 36
+    "articles": 37
   },
   "days": [
     "2026-12-28",
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-253A7835F2",
+      "recordType": "article",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T15:45:22Z",
+      "lastUpdatedAt": "2026-12-28T16:43:21.602004Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--253a7835f2.json"
+    },
     {
       "id": "ART-8ACC890E49",
       "recordType": "article",

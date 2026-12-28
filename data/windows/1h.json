@@ -1,99 +1,56 @@
 {
   "windowHours": 1,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T15:39:31.378260Z",
-  "windowStart": "2026-12-28T14:39:31.378260Z",
-  "windowEnd": "2026-12-28T15:39:31.378260Z",
+  "generatedAt": "2026-12-28T16:43:21.602379Z",
+  "windowStart": "2026-12-28T15:43:21.602379Z",
+  "windowEnd": "2026-12-28T16:43:21.602379Z",
   "counts": {
-    "total": 2,
+    "total": 1,
     "cves": 0,
-    "articles": 2
+    "articles": 1
   },
   "cves": [],
   "articles": [
     {
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "category": "policy",
-      "summary": "Microsoft announced plans to disable SMTP basic authentication by default for existing Exchange Online tenants in late January 2027, with full removal dates coming later. The move follows years of warnings regarding the security risks of legacy authentication, which is heavily abused in password-spray and credential-stuffing attacks. New tenants will have basic authentication unavailable by default, relying exclusively on modern authentication methods.",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "category": "breach",
+      "summary": "Mistral AI notified customers of a security breach after unauthorized parties accessed Vibe sandboxes in early November 2026. The company urged affected customers to revoke or rotate credentials stored in their temporary environments, noting that source code and session data may have been exposed. The incident was contained within hours, but marks the second breach disclosed by the AI firm this year.",
       "threatActors": [],
       "malwareFamilies": [],
       "affectedOrganizations": [
-        "Microsoft"
+        "Mistral AI"
       ],
       "affectedIndustries": [
-        "Technology",
-        "Cloud Services"
+        "Artificial Intelligence"
       ],
       "keyTakeaways": [
-        "SMTP basic authentication will be disabled by default for existing Exchange Online tenants starting late January 2027.",
-        "Over 99% of password spray attacks leverage basic authentication.",
-        "Administrators can temporarily exempt up to 50 mailboxes using a self-service option until March 31, 2027."
+        "Unauthorized access affected a limited number of Vibe sandboxes on November 3 and 4, 2026.",
+        "Mistral advised users to rotate secrets and review accounts for suspicious activity.",
+        "The attack was contained within hours and compromised sandboxes were decommissioned."
       ],
       "tags": [
-        "Exchange Online",
-        "Microsoft",
-        "Authentication",
-        "Security"
+        "Mistral AI",
+        "Data Breach",
+        "Vibe Sandbox",
+        "Credentials"
       ],
       "recordType": "article",
-      "id": "ART-8ACC890E49",
+      "id": "ART-253A7835F2",
       "sources": [
         {
           "sourceId": "bleepingcomputer",
           "sourceName": "BleepingComputer",
-          "title": "Microsoft to disable Exchange Online basic auth by default in January",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-          "publishedAt": "2026-12-28T14:39:18Z"
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "publishedAt": "2026-12-28T15:45:22Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-28T14:39:18Z",
-      "lastUpdatedAt": "2026-12-28T15:39:31.378039Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--8acc890e49.json"
-    },
-    {
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "category": "research",
-      "summary": "Anthropic disabled a device-fingerprinting and system-scanning mechanism named Umber Finch in its Claude Desktop application for Windows and macOS following privacy backlash. A researcher discovered that the undocumented component collected extensive system information during an experiment intended to detect account resellers. Anthropic subsequently removed the module in version 20.3155.2 of the desktop client.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Anthropic"
-      ],
-      "affectedIndustries": [
-        "Artificial Intelligence",
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "Anthropic embedded an undocumented system-scanning module called Umber Finch in Claude Desktop.",
-        "The module collected over 120 data points to detect account resellers and farms.",
-        "Following public backlash and reverse-engineering findings, Anthropic removed the module in app version 20.3155.2."
-      ],
-      "tags": [
-        "Claude",
-        "Anthropic",
-        "Privacy",
-        "Fingerprinting"
-      ],
-      "recordType": "article",
-      "id": "ART-D4219C9C69",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Anthropic removes Claude app system scanner after privacy backlash",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-          "publishedAt": "2026-12-28T15:23:54Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T15:23:54Z",
-      "lastUpdatedAt": "2026-12-28T15:39:31.377803Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--d4219c9c69.json"
+      "publishedAt": "2026-12-28T15:45:22Z",
+      "lastUpdatedAt": "2026-12-28T16:43:21.602004Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--253a7835f2.json"
     }
   ]
 }
