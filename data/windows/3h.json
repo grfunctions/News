@@ -1,16 +1,430 @@
 {
   "windowHours": 3,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T16:43:21.602379Z",
-  "windowStart": "2026-12-28T13:43:21.602379Z",
-  "windowEnd": "2026-12-28T16:43:21.602379Z",
+  "generatedAt": "2026-12-28T17:36:44.542684Z",
+  "windowStart": "2026-12-28T14:36:44.542684Z",
+  "windowEnd": "2026-12-28T17:36:44.542684Z",
   "counts": {
-    "total": 4,
-    "cves": 0,
-    "articles": 4
+    "total": 12,
+    "cves": 4,
+    "articles": 8
   },
-  "cves": [],
+  "cves": [
+    {
+      "cveId": "CVE-2018-10059",
+      "title": "Cacti Page-Name Cross-Site Scripting / Parameter Flaw",
+      "summary": "A legacy security flaw in Cacti related to page-name handling where URL text can influence script paths.",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Cacti"
+      ],
+      "affectedProducts": [
+        "Cacti"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Path Traversal / Improper Input Handling",
+      "remediation": "Update Cacti and verify web server configurations.",
+      "tags": [],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+          "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+          "publishedAt": "2026-12-28T05:46:55Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T05:46:55Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.541687Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T17:36:44.541687Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2018/CVE-2018-10059.json"
+    },
+    {
+      "cveId": "CVE-2026-42271",
+      "title": "LiteLLM Command Injection Vulnerability",
+      "summary": "A command injection vulnerability in LiteLLM allows authenticated users to run arbitrary commands on the host via unauthenticated endpoints or connection requests.",
+      "severity": "HIGH",
+      "cvssScore": 8.7,
+      "affectedVendors": [
+        "LiteLLM"
+      ],
+      "affectedProducts": [
+        "LiteLLM"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Command Injection",
+      "remediation": "Apply vendor-supplied patches or restrict network exposure.",
+      "tags": [
+        "RCE"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+          "publishedAt": "2026-12-28T16:27:40Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.541592Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T17:36:44.541592Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-42271.json"
+    },
+    {
+      "cveId": "CVE-2026-42208",
+      "title": "LiteLLM SQL Injection Vulnerability",
+      "summary": "An SQL injection flaw in LiteLLM gateways allows attackers to extract encrypted AI provider credentials from the LiteLLM_CredentialsTable table.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "LiteLLM"
+      ],
+      "affectedProducts": [
+        "LiteLLM"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "SQL Injection",
+      "remediation": "Apply available security updates provided by LiteLLM.",
+      "tags": [
+        "SQLi"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+          "publishedAt": "2026-12-28T16:27:40Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.541459Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T17:36:44.541459Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-42208.json"
+    },
+    {
+      "cveId": "CVE-2025-55182",
+      "title": "Next.js React2Shell Vulnerability",
+      "summary": "A vulnerability in Next.js front-ends allows threat actors to compromise enterprise applications, move into Kubernetes clusters, and extract sensitive keys from environment variables.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Vercel"
+      ],
+      "affectedProducts": [
+        "Next.js"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Apply available security patches from the vendor.",
+      "tags": [
+        "React2Shell"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+          "publishedAt": "2026-12-28T16:27:40Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.541105Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T17:36:44.541105Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2025/CVE-2025-55182.json"
+    }
+  ],
   "articles": [
+    {
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "category": "general",
+      "summary": "A year after Dark Reading's 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Analyzed predictions made for the year 2026 in cybersecurity.",
+        "Evaluated which trends accelerated or stalled over the course of the year.",
+        "Examined the impact of artificial intelligence on fundamental cybersecurity practices."
+      ],
+      "tags": [
+        "Cybersecurity Trends",
+        "Threat Intelligence",
+        "AI"
+      ],
+      "recordType": "article",
+      "id": "ART-F414ADCDDE",
+      "sources": [
+        {
+          "sourceId": "dark-reading",
+          "sourceName": "Dark Reading",
+          "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+          "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+          "publishedAt": "2026-12-28T14:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T14:00:00Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.542577Z",
+      "path": "data/articles/2026/12/2026-12-28--dark-reading--f414adcdde.json"
+    },
+    {
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "category": "policy",
+      "summary": "Google updated its Generative AI Prohibited Use Policy to prevent Gemini models from being used to break cryptography, joining similar moves by Anthropic and OpenAI amid growing security concerns over AI-assisted cryptanalysis and quantum threats.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Google",
+        "OpenAI",
+        "Anthropic",
+        "Meta"
+      ],
+      "affectedIndustries": [
+        "Artificial Intelligence",
+        "Cybersecurity"
+      ],
+      "keyTakeaways": [
+        "Google introduced safeguards in Gemini to prevent cryptographic weakening and cryptanalysis abuses.",
+        "Defenders can still use AI for post-quantum cryptography migration and code reviews.",
+        "Industry migration deadlines to post-quantum cryptography are rapidly accelerating."
+      ],
+      "tags": [
+        "AI",
+        "Cryptography",
+        "Google",
+        "PQC"
+      ],
+      "recordType": "article",
+      "id": "ART-49FDD605EC",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+          "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+          "publishedAt": "2026-12-28T15:47:05Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T15:47:05Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.542387Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--49fdd605ec.json"
+    },
+    {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "category": "malware",
+      "summary": "A sophisticated supply chain attack dubbed CryRaster distributed the CryBound RAT by splitting its components across three npm packages, embedding an encrypted installer inside an SVG metadata block. Meanwhile, multiple projects faced CI secret leaks via compromised bot accounts.",
+      "threatActors": [
+        "LofyGang"
+      ],
+      "malwareFamilies": [
+        "CryBound",
+        "CryRaster"
+      ],
+      "affectedOrganizations": [
+        "npm",
+        "Adoptium"
+      ],
+      "affectedIndustries": [
+        "Software Development",
+        "Cryptocurrency"
+      ],
+      "keyTakeaways": [
+        "Malicious npm packages used staged publishing and hidden payloads within SVG files.",
+        "The CryBound RAT supports numerous remote commands, screenshot capture, and credential harvesting.",
+        "Separate incidents involved compromised bot accounts leaking CI secrets for Eclipse Temurin."
+      ],
+      "tags": [
+        "npm",
+        "RAT",
+        "Supply Chain",
+        "CI/CD"
+      ],
+      "recordType": "article",
+      "id": "ART-574C930342",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+          "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+          "publishedAt": "2026-12-28T16:04:50Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:04:50Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.542301Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--574c930342.json"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "category": "malware",
+      "summary": "Threat actors uploaded nine malicious versions of the PyPI library adalflow to deploy a robust credential stealer targeting AI API keys, cloud credentials, and browser data. The payload achieves persistence via .pth files and systemd configurations.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "credential stealer"
+      ],
+      "affectedOrganizations": [
+        "SylphAI",
+        "PyPI"
+      ],
+      "affectedIndustries": [
+        "Software Development",
+        "Open Source"
+      ],
+      "keyTakeaways": [
+        "Malicious library versions were pushed directly to PyPI under the adalflow package.",
+        "The stealer collects environment variables, developer secrets, crypto wallets, and browser data.",
+        "Persistence mechanisms allow the malware to survive package uninstallation."
+      ],
+      "tags": [
+        "PyPI",
+        "Supply Chain",
+        "Python",
+        "Stealer"
+      ],
+      "recordType": "article",
+      "id": "ART-4F0EA43B16",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+          "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+          "publishedAt": "2026-12-28T16:09:24Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:09:24Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.542196Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--4f0ea43b16.json"
+    },
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "category": "malware",
+      "summary": "An unknown threat actor targeted AI infrastructure like LiteLLM proxy deployments and MCP interfaces via techniques including SSRF, Python code injection, and SQL injection. The attacks aimed to steal credentials and compromise cloud accounts, leveraging zero-days or known vulnerabilities.",
+      "threatActors": [
+        "Mooncrack"
+      ],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "LiteLLM",
+        "Broadcom"
+      ],
+      "affectedIndustries": [
+        "Artificial Intelligence",
+        "Cloud Computing"
+      ],
+      "keyTakeaways": [
+        "AI gateways are increasingly targeted to achieve full cloud account takeover and credential theft.",
+        "Attackers utilized multiple vectors including SSRF, Python code injection, and SQL injection.",
+        "Operators should protect exposed API gateways and monitor key management endpoints."
+      ],
+      "tags": [
+        "AI",
+        "LiteLLM",
+        "SSRF",
+        "SQLi"
+      ],
+      "recordType": "article",
+      "id": "ART-25CD586DB4",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+          "publishedAt": "2026-12-28T16:27:40Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.542092Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--25cd586db4.json"
+    },
     {
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "category": "breach",
@@ -135,46 +549,6 @@
       "publishedAt": "2026-12-28T15:23:54Z",
       "lastUpdatedAt": "2026-12-28T15:39:31.377803Z",
       "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--d4219c9c69.json"
-    },
-    {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "category": "general",
-      "summary": "Microsoft Teams introduced a new capability allowing administrators to customize blocked file extensions under Weaponizable File Protection. The update gives organizations control over blocking dangerous file attachments to prevent security threats. Additional security features like QR code blurring and meeting protection policies have also been rolled out globally.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Microsoft"
-      ],
-      "affectedIndustries": [
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "Administrators can now configure custom blocked file extensions in Microsoft Teams.",
-        "The feature is part of the Weaponizable File Protection messaging safety updates.",
-        "Other security improvements include QR code blurring and enhanced meeting protection policies."
-      ],
-      "tags": [
-        "Microsoft Teams",
-        "File Extensions",
-        "Security"
-      ],
-      "recordType": "article",
-      "id": "ART-A10E6D7810",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Microsoft Teams now lets admins block custom file extensions",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-          "publishedAt": "2026-12-28T13:28:56Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T13:28:56Z",
-      "lastUpdatedAt": "2026-12-28T13:54:02.993487Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--a10e6d7810.json"
     }
   ]
 }

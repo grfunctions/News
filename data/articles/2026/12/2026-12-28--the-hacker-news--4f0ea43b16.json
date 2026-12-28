@@ -1,0 +1,45 @@
+{
+  "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+  "category": "malware",
+  "summary": "Threat actors uploaded nine malicious versions of the PyPI library adalflow to deploy a robust credential stealer targeting AI API keys, cloud credentials, and browser data. The payload achieves persistence via .pth files and systemd configurations.",
+  "threatActors": [],
+  "malwareFamilies": [
+    "credential stealer"
+  ],
+  "affectedOrganizations": [
+    "SylphAI",
+    "PyPI"
+  ],
+  "affectedIndustries": [
+    "Software Development",
+    "Open Source"
+  ],
+  "keyTakeaways": [
+    "Malicious library versions were pushed directly to PyPI under the adalflow package.",
+    "The stealer collects environment variables, developer secrets, crypto wallets, and browser data.",
+    "Persistence mechanisms allow the malware to survive package uninstallation."
+  ],
+  "tags": [
+    "PyPI",
+    "Supply Chain",
+    "Python",
+    "Stealer"
+  ],
+  "recordType": "article",
+  "id": "ART-4F0EA43B16",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "publishedAt": "2026-12-28T16:09:24Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T16:09:24Z",
+  "lastUpdatedAt": "2026-12-28T17:36:44.542196Z",
+  "path": "data/articles/2026/12/2026-12-28--the-hacker-news--4f0ea43b16.json"
+}

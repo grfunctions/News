@@ -1,0 +1,48 @@
+{
+  "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+  "category": "malware",
+  "summary": "A sophisticated supply chain attack dubbed CryRaster distributed the CryBound RAT by splitting its components across three npm packages, embedding an encrypted installer inside an SVG metadata block. Meanwhile, multiple projects faced CI secret leaks via compromised bot accounts.",
+  "threatActors": [
+    "LofyGang"
+  ],
+  "malwareFamilies": [
+    "CryBound",
+    "CryRaster"
+  ],
+  "affectedOrganizations": [
+    "npm",
+    "Adoptium"
+  ],
+  "affectedIndustries": [
+    "Software Development",
+    "Cryptocurrency"
+  ],
+  "keyTakeaways": [
+    "Malicious npm packages used staged publishing and hidden payloads within SVG files.",
+    "The CryBound RAT supports numerous remote commands, screenshot capture, and credential harvesting.",
+    "Separate incidents involved compromised bot accounts leaking CI secrets for Eclipse Temurin."
+  ],
+  "tags": [
+    "npm",
+    "RAT",
+    "Supply Chain",
+    "CI/CD"
+  ],
+  "recordType": "article",
+  "id": "ART-574C930342",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "publishedAt": "2026-12-28T16:04:50Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T16:04:50Z",
+  "lastUpdatedAt": "2026-12-28T17:36:44.542301Z",
+  "path": "data/articles/2026/12/2026-12-28--the-hacker-news--574c930342.json"
+}

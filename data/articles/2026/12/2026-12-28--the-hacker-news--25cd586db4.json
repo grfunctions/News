@@ -1,0 +1,45 @@
+{
+  "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+  "category": "malware",
+  "summary": "An unknown threat actor targeted AI infrastructure like LiteLLM proxy deployments and MCP interfaces via techniques including SSRF, Python code injection, and SQL injection. The attacks aimed to steal credentials and compromise cloud accounts, leveraging zero-days or known vulnerabilities.",
+  "threatActors": [
+    "Mooncrack"
+  ],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "LiteLLM",
+    "Broadcom"
+  ],
+  "affectedIndustries": [
+    "Artificial Intelligence",
+    "Cloud Computing"
+  ],
+  "keyTakeaways": [
+    "AI gateways are increasingly targeted to achieve full cloud account takeover and credential theft.",
+    "Attackers utilized multiple vectors including SSRF, Python code injection, and SQL injection.",
+    "Operators should protect exposed API gateways and monitor key management endpoints."
+  ],
+  "tags": [
+    "AI",
+    "LiteLLM",
+    "SSRF",
+    "SQLi"
+  ],
+  "recordType": "article",
+  "id": "ART-25CD586DB4",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "publishedAt": "2026-12-28T16:27:40Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T16:27:40Z",
+  "lastUpdatedAt": "2026-12-28T17:36:44.542092Z",
+  "path": "data/articles/2026/12/2026-12-28--the-hacker-news--25cd586db4.json"
+}

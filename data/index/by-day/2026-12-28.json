@@ -1,7 +1,169 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T16:43:21.602379Z",
+  "generatedAt": "2026-12-28T17:36:44.542684Z",
   "entries": [
+    {
+      "id": "ART-F414ADCDDE",
+      "recordType": "article",
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T14:00:00Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.542577Z",
+      "path": "data/articles/2026/12/2026-12-28--dark-reading--f414adcdde.json"
+    },
+    {
+      "id": "ART-49FDD605EC",
+      "recordType": "article",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "severity": null,
+      "cvssScore": null,
+      "category": "policy",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T15:47:05Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.542387Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--49fdd605ec.json"
+    },
+    {
+      "id": "ART-574C930342",
+      "recordType": "article",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:04:50Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.542301Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--574c930342.json"
+    },
+    {
+      "id": "ART-4F0EA43B16",
+      "recordType": "article",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:09:24Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.542196Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--4f0ea43b16.json"
+    },
+    {
+      "id": "ART-25CD586DB4",
+      "recordType": "article",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.542092Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--25cd586db4.json"
+    },
+    {
+      "id": "CVE-2018-10059",
+      "recordType": "cve",
+      "title": "Cacti Page-Name Cross-Site Scripting / Parameter Flaw",
+      "severity": "MEDIUM",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T05:46:55Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.541687Z",
+      "path": "data/cves/2018/CVE-2018-10059.json"
+    },
+    {
+      "id": "CVE-2026-42271",
+      "recordType": "cve",
+      "title": "LiteLLM Command Injection Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 8.7,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.541592Z",
+      "path": "data/cves/2026/CVE-2026-42271.json"
+    },
+    {
+      "id": "CVE-2026-42208",
+      "recordType": "cve",
+      "title": "LiteLLM SQL Injection Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.541459Z",
+      "path": "data/cves/2026/CVE-2026-42208.json"
+    },
+    {
+      "id": "CVE-2025-55182",
+      "recordType": "cve",
+      "title": "Next.js React2Shell Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-28T17:36:44.541105Z",
+      "path": "data/cves/2025/CVE-2025-55182.json"
+    },
     {
       "id": "ART-253A7835F2",
       "recordType": "article",

@@ -1,0 +1,45 @@
+{
+  "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+  "category": "policy",
+  "summary": "Google updated its Generative AI Prohibited Use Policy to prevent Gemini models from being used to break cryptography, joining similar moves by Anthropic and OpenAI amid growing security concerns over AI-assisted cryptanalysis and quantum threats.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Google",
+    "OpenAI",
+    "Anthropic",
+    "Meta"
+  ],
+  "affectedIndustries": [
+    "Artificial Intelligence",
+    "Cybersecurity"
+  ],
+  "keyTakeaways": [
+    "Google introduced safeguards in Gemini to prevent cryptographic weakening and cryptanalysis abuses.",
+    "Defenders can still use AI for post-quantum cryptography migration and code reviews.",
+    "Industry migration deadlines to post-quantum cryptography are rapidly accelerating."
+  ],
+  "tags": [
+    "AI",
+    "Cryptography",
+    "Google",
+    "PQC"
+  ],
+  "recordType": "article",
+  "id": "ART-49FDD605EC",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "publishedAt": "2026-12-28T15:47:05Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T15:47:05Z",
+  "lastUpdatedAt": "2026-12-28T17:36:44.542387Z",
+  "path": "data/articles/2026/12/2026-12-28--the-hacker-news--49fdd605ec.json"
+}
