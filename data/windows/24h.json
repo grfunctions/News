@@ -1,13 +1,13 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T06:54:37.287920Z",
-  "windowStart": "2026-12-27T06:54:37.287920Z",
-  "windowEnd": "2026-12-28T06:54:37.287920Z",
+  "generatedAt": "2026-12-28T08:21:18.458234Z",
+  "windowStart": "2026-12-27T08:21:18.458234Z",
+  "windowEnd": "2026-12-28T08:21:18.458234Z",
   "counts": {
-    "total": 53,
+    "total": 55,
     "cves": 27,
-    "articles": 26
+    "articles": 28
   },
   "cves": [
     {
@@ -1435,6 +1435,92 @@
     }
   ],
   "articles": [
+    {
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "category": "advisory",
+      "summary": "PaperCut warned customers of targeted AI-assisted attacks exploiting zero-day vulnerabilities in its NG/MF printing software as part of complex multi-step exploits identified by Anthropic. Administrators were advised to disconnect internet-facing servers until emergency patches could be applied. The attacks mark the second AI-assisted campaign targeting PaperCut within four months.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "PaperCut",
+        "Anthropic"
+      ],
+      "affectedIndustries": [
+        "Software",
+        "Information Technology"
+      ],
+      "keyTakeaways": [
+        "PaperCut NG/MF zero-day vulnerabilities were actively exploited in AI-assisted multi-step attacks.",
+        "Anthropic security researchers used Claude to identify and reproduce the complex exploit chains.",
+        "PaperCut released emergency patches for version 26 and 25 instances while advising users to temporarily block inbound connections."
+      ],
+      "tags": [
+        "PaperCut",
+        "Zero-Day",
+        "AI-Assisted",
+        "Vulnerability"
+      ],
+      "recordType": "article",
+      "id": "ART-86CB7F16F7",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+          "publishedAt": "2026-12-28T07:27:09Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T07:27:09Z",
+      "lastUpdatedAt": "2026-12-28T08:21:18.458096Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--86cb7f16f7.json"
+    },
+    {
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "category": "policy",
+      "summary": "A Dutch court ordered an immediate ban on the sale of Meta smart glasses in the Netherlands due to large-scale and structural privacy risks from built-in cameras. Meta disagreed with the ruling and announced plans to appeal. Similar concerns and proposed restrictions have emerged in other regions like Norway and California.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Meta",
+        "Hans Anders"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Retail"
+      ],
+      "keyTakeaways": [
+        "A Dutch court banned the sale of Meta smart glasses in the Netherlands over privacy concerns.",
+        "Meta faces daily fines up to 10.7 million euros if it fails to comply with the sales ban and AI training restrictions.",
+        "Meta has vowed to appeal the decision, arguing its products comply with EU regulations like the GDPR."
+      ],
+      "tags": [
+        "Privacy",
+        "Smart Glasses",
+        "Meta",
+        "Netherlands"
+      ],
+      "recordType": "article",
+      "id": "ART-0D1CA240E1",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+          "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+          "publishedAt": "2026-12-28T07:50:08Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T07:50:08Z",
+      "lastUpdatedAt": "2026-12-28T08:21:18.457870Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--0d1ca240e1.json"
+    },
     {
       "title": "Companies give AI agents human-level access, often without a key security control",
       "category": "research",

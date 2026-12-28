@@ -1,0 +1,43 @@
+{
+  "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+  "category": "policy",
+  "summary": "A Dutch court ordered an immediate ban on the sale of Meta smart glasses in the Netherlands due to large-scale and structural privacy risks from built-in cameras. Meta disagreed with the ruling and announced plans to appeal. Similar concerns and proposed restrictions have emerged in other regions like Norway and California.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Meta",
+    "Hans Anders"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Retail"
+  ],
+  "keyTakeaways": [
+    "A Dutch court banned the sale of Meta smart glasses in the Netherlands over privacy concerns.",
+    "Meta faces daily fines up to 10.7 million euros if it fails to comply with the sales ban and AI training restrictions.",
+    "Meta has vowed to appeal the decision, arguing its products comply with EU regulations like the GDPR."
+  ],
+  "tags": [
+    "Privacy",
+    "Smart Glasses",
+    "Meta",
+    "Netherlands"
+  ],
+  "recordType": "article",
+  "id": "ART-0D1CA240E1",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "publishedAt": "2026-12-28T07:50:08Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T07:50:08Z",
+  "lastUpdatedAt": "2026-12-28T08:21:18.457870Z",
+  "path": "data/articles/2026/12/2026-12-28--securityweek--0d1ca240e1.json"
+}

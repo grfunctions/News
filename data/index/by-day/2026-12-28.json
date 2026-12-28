@@ -1,7 +1,43 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T06:54:37.287920Z",
+  "generatedAt": "2026-12-28T08:21:18.458234Z",
   "entries": [
+    {
+      "id": "ART-86CB7F16F7",
+      "recordType": "article",
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "severity": null,
+      "cvssScore": null,
+      "category": "advisory",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T07:27:09Z",
+      "lastUpdatedAt": "2026-12-28T08:21:18.458096Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--86cb7f16f7.json"
+    },
+    {
+      "id": "ART-0D1CA240E1",
+      "recordType": "article",
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "severity": null,
+      "cvssScore": null,
+      "category": "policy",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T07:50:08Z",
+      "lastUpdatedAt": "2026-12-28T08:21:18.457870Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--0d1ca240e1.json"
+    },
     {
       "id": "ART-7643E4C1AC",
       "recordType": "article",
