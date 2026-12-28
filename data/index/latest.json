@@ -1,16 +1,34 @@
 {
-  "generatedAt": "2026-12-28T20:27:40.161461Z",
+  "generatedAt": "2026-12-28T22:28:55.771900Z",
   "retentionDays": 30,
   "counts": {
-    "total": 79,
+    "total": 80,
     "cves": 35,
-    "articles": 44
+    "articles": 45
   },
   "days": [
     "2026-12-28",
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-FE0500F066",
+      "recordType": "article",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T21:37:41Z",
+      "lastUpdatedAt": "2026-12-28T22:28:55.771362Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--fe0500f066.json"
+    },
     {
       "id": "ART-88D1867898",
       "recordType": "article",

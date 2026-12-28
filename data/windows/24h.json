@@ -1,13 +1,13 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T20:27:40.161461Z",
-  "windowStart": "2026-12-27T20:27:40.161461Z",
-  "windowEnd": "2026-12-28T20:27:40.161461Z",
+  "generatedAt": "2026-12-28T22:28:55.771900Z",
+  "windowStart": "2026-12-27T22:28:55.771900Z",
+  "windowEnd": "2026-12-28T22:28:55.771900Z",
   "counts": {
-    "total": 44,
+    "total": 45,
     "cves": 18,
-    "articles": 26
+    "articles": 27
   },
   "cves": [
     {
@@ -987,6 +987,47 @@
     }
   ],
   "articles": [
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "category": "breach",
+      "summary": "Blackboard took its Learning Management System (LMS) offline following a security breach impacting customer environments due to an SSO configuration issue. The company rotated compromised credentials and began restoring services while notifying affected institutions.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Blackboard"
+      ],
+      "affectedIndustries": [
+        "Education"
+      ],
+      "keyTakeaways": [
+        "Single sign-on configuration issue led to unauthorized access in limited customer LMS environments.",
+        "Services were taken down proactively on December 26 to investigate and harden systems.",
+        "Users are advised to enforce multi-factor authentication and check identity provider settings."
+      ],
+      "tags": [
+        "Blackboard",
+        "LMS",
+        "Data Breach",
+        "SSO"
+      ],
+      "recordType": "article",
+      "id": "ART-FE0500F066",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Blackboard confirms security breach behind global LMS outage",
+          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+          "publishedAt": "2026-12-28T21:37:41Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T21:37:41Z",
+      "lastUpdatedAt": "2026-12-28T22:28:55.771362Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--fe0500f066.json"
+    },
     {
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
       "category": "advisory",

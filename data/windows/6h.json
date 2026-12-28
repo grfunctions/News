@@ -1,13 +1,13 @@
 {
   "windowHours": 6,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T20:27:40.161461Z",
-  "windowStart": "2026-12-28T14:27:40.161461Z",
-  "windowEnd": "2026-12-28T20:27:40.161461Z",
+  "generatedAt": "2026-12-28T22:28:55.771900Z",
+  "windowStart": "2026-12-28T16:28:55.771900Z",
+  "windowEnd": "2026-12-28T22:28:55.771900Z",
   "counts": {
-    "total": 18,
+    "total": 17,
     "cves": 8,
-    "articles": 10
+    "articles": 9
   },
   "cves": [
     {
@@ -454,6 +454,47 @@
   ],
   "articles": [
     {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "category": "breach",
+      "summary": "Blackboard took its Learning Management System (LMS) offline following a security breach impacting customer environments due to an SSO configuration issue. The company rotated compromised credentials and began restoring services while notifying affected institutions.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Blackboard"
+      ],
+      "affectedIndustries": [
+        "Education"
+      ],
+      "keyTakeaways": [
+        "Single sign-on configuration issue led to unauthorized access in limited customer LMS environments.",
+        "Services were taken down proactively on December 26 to investigate and harden systems.",
+        "Users are advised to enforce multi-factor authentication and check identity provider settings."
+      ],
+      "tags": [
+        "Blackboard",
+        "LMS",
+        "Data Breach",
+        "SSO"
+      ],
+      "recordType": "article",
+      "id": "ART-FE0500F066",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Blackboard confirms security breach behind global LMS outage",
+          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+          "publishedAt": "2026-12-28T21:37:41Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T21:37:41Z",
+      "lastUpdatedAt": "2026-12-28T22:28:55.771362Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--fe0500f066.json"
+    },
+    {
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
       "category": "advisory",
       "summary": "HaloPSA is urging self-hosted customers to take their instances offline and apply patches following active exploitation of a zero-day vulnerability dubbed Halo2Shell. The unauthenticated remote code execution flaw allows attackers to bypass authentication, create admin API keys, and elevate permissions to SYSTEM level. The vendor temporarily shut down its hosted platform globally to deploy web application firewall mitigations and patches.",
@@ -798,90 +839,6 @@
       "publishedAt": "2026-12-28T15:45:22Z",
       "lastUpdatedAt": "2026-12-28T16:43:21.602004Z",
       "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--253a7835f2.json"
-    },
-    {
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "category": "policy",
-      "summary": "Microsoft announced plans to disable SMTP basic authentication by default for existing Exchange Online tenants in late January 2027, with full removal dates coming later. The move follows years of warnings regarding the security risks of legacy authentication, which is heavily abused in password-spray and credential-stuffing attacks. New tenants will have basic authentication unavailable by default, relying exclusively on modern authentication methods.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Microsoft"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Cloud Services"
-      ],
-      "keyTakeaways": [
-        "SMTP basic authentication will be disabled by default for existing Exchange Online tenants starting late January 2027.",
-        "Over 99% of password spray attacks leverage basic authentication.",
-        "Administrators can temporarily exempt up to 50 mailboxes using a self-service option until March 31, 2027."
-      ],
-      "tags": [
-        "Exchange Online",
-        "Microsoft",
-        "Authentication",
-        "Security"
-      ],
-      "recordType": "article",
-      "id": "ART-8ACC890E49",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Microsoft to disable Exchange Online basic auth by default in January",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-          "publishedAt": "2026-12-28T14:39:18Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T14:39:18Z",
-      "lastUpdatedAt": "2026-12-28T15:39:31.378039Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--8acc890e49.json"
-    },
-    {
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "category": "research",
-      "summary": "Anthropic disabled a device-fingerprinting and system-scanning mechanism named Umber Finch in its Claude Desktop application for Windows and macOS following privacy backlash. A researcher discovered that the undocumented component collected extensive system information during an experiment intended to detect account resellers. Anthropic subsequently removed the module in version 20.3155.2 of the desktop client.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Anthropic"
-      ],
-      "affectedIndustries": [
-        "Artificial Intelligence",
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "Anthropic embedded an undocumented system-scanning module called Umber Finch in Claude Desktop.",
-        "The module collected over 120 data points to detect account resellers and farms.",
-        "Following public backlash and reverse-engineering findings, Anthropic removed the module in app version 20.3155.2."
-      ],
-      "tags": [
-        "Claude",
-        "Anthropic",
-        "Privacy",
-        "Fingerprinting"
-      ],
-      "recordType": "article",
-      "id": "ART-D4219C9C69",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Anthropic removes Claude app system scanner after privacy backlash",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-          "publishedAt": "2026-12-28T15:23:54Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T15:23:54Z",
-      "lastUpdatedAt": "2026-12-28T15:39:31.377803Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--d4219c9c69.json"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T20:27:40.161461Z",
-  "windowStart": "2026-12-28T08:27:40.161461Z",
-  "windowEnd": "2026-12-28T20:27:40.161461Z",
+  "generatedAt": "2026-12-28T22:28:55.771900Z",
+  "windowStart": "2026-12-28T10:28:55.771900Z",
+  "windowEnd": "2026-12-28T22:28:55.771900Z",
   "counts": {
     "total": 24,
     "cves": 8,
@@ -453,6 +453,47 @@
     }
   ],
   "articles": [
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "category": "breach",
+      "summary": "Blackboard took its Learning Management System (LMS) offline following a security breach impacting customer environments due to an SSO configuration issue. The company rotated compromised credentials and began restoring services while notifying affected institutions.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Blackboard"
+      ],
+      "affectedIndustries": [
+        "Education"
+      ],
+      "keyTakeaways": [
+        "Single sign-on configuration issue led to unauthorized access in limited customer LMS environments.",
+        "Services were taken down proactively on December 26 to investigate and harden systems.",
+        "Users are advised to enforce multi-factor authentication and check identity provider settings."
+      ],
+      "tags": [
+        "Blackboard",
+        "LMS",
+        "Data Breach",
+        "SSO"
+      ],
+      "recordType": "article",
+      "id": "ART-FE0500F066",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Blackboard confirms security breach behind global LMS outage",
+          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+          "publishedAt": "2026-12-28T21:37:41Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T21:37:41Z",
+      "lastUpdatedAt": "2026-12-28T22:28:55.771362Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--fe0500f066.json"
+    },
     {
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
       "category": "advisory",
@@ -1096,52 +1137,6 @@
       "publishedAt": "2026-12-28T09:57:23Z",
       "lastUpdatedAt": "2026-12-28T10:44:38.530304Z",
       "path": "data/articles/2026/12/2026-12-28--securityweek--73e66aae06.json"
-    },
-    {
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "category": "breach",
-      "summary": "Education technology company Blackboard took its learning management system offline worldwide after a cyberattack impacted nearly 1,000 institutions across more than 70 countries. Hackers accessed a limited number of customer LMS environments via a single sign-on configuration issue. Restoration efforts began on December 27, with the company expecting most customers to be back online within 24 to 36 hours.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Blackboard",
-        "Boston University",
-        "Syracuse University",
-        "KU Leuven",
-        "University of Antwerp"
-      ],
-      "affectedIndustries": [
-        "Education",
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "Blackboard suffered a global outage after a cyberattack exposed LMS environments of a limited number of customers via an SSO configuration issue.",
-        "The attack impacted higher education institutions globally across the Americas, Europe, Middle East, Africa, and Asia Pacific.",
-        "Restoration efforts are underway, with impacted institutions advised to verify configurations before regaining access."
-      ],
-      "tags": [
-        "Blackboard",
-        "Data Breach",
-        "Edtech",
-        "SSO"
-      ],
-      "recordType": "article",
-      "id": "ART-0DC8260047",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-          "publishedAt": "2026-12-28T09:04:53Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T09:04:53Z",
-      "lastUpdatedAt": "2026-12-28T09:51:28.170361Z",
-      "path": "data/articles/2026/12/2026-12-28--securityweek--0dc8260047.json"
     }
   ]
 }
