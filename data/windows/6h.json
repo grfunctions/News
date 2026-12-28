@@ -1,13 +1,13 @@
 {
   "windowHours": 6,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T18:34:40.464691Z",
-  "windowStart": "2026-12-28T12:34:40.464691Z",
-  "windowEnd": "2026-12-28T18:34:40.464691Z",
+  "generatedAt": "2026-12-28T19:38:42.427385Z",
+  "windowStart": "2026-12-28T13:38:42.427385Z",
+  "windowEnd": "2026-12-28T19:38:42.427385Z",
   "counts": {
-    "total": 18,
+    "total": 15,
     "cves": 5,
-    "articles": 13
+    "articles": 10
   },
   "cves": [
     {
@@ -688,131 +688,6 @@
       "publishedAt": "2026-12-28T13:28:56Z",
       "lastUpdatedAt": "2026-12-28T13:54:02.993487Z",
       "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--a10e6d7810.json"
-    },
-    {
-      "title": "Backdoor in Debian Linux",
-      "category": "malware",
-      "summary": "Google discovered a backdoor in the anacron package for Debian Linux affecting versions 2.3-46 through 2.3-53. The backdoor allows an attacker to execute a 4KB payload matching a specific SHA256 hash with root privileges. It remained undiscovered for a year after being introduced via a commit that ostensibly fixed a bug.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Debian",
-        "Google"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Open Source Software"
-      ],
-      "keyTakeaways": [
-        "A backdoor was discovered in Debian Linux anacron packages (versions 2.3-46 to 2.3-53).",
-        "The backdoor permits root execution of a 4KB payload matching a specific SHA256 hash.",
-        "The malicious code was hidden inside a legitimate bug fix commit and persisted for a year before discovery."
-      ],
-      "tags": [
-        "backdoors",
-        "Linux",
-        "Debian",
-        "supply chain"
-      ],
-      "recordType": "article",
-      "id": "ART-61B03A4E46",
-      "sources": [
-        {
-          "sourceId": "schneier-on-security",
-          "sourceName": "Schneier on Security",
-          "title": "Backdoor in Debian Linux",
-          "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-          "publishedAt": "2026-12-28T12:04:38Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T12:04:38Z",
-      "lastUpdatedAt": "2026-12-28T12:41:54.951834Z",
-      "path": "data/articles/2026/12/2026-12-28--schneier-on-security--61b03a4e46.json"
-    },
-    {
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "category": "breach",
-      "summary": "French artificial intelligence company Mistral AI disclosed a security breach exposing source code, files, and AI session histories in isolated cloud-based sandboxes for its Vibe coding tool. The unauthorized access affected sandboxes created on November 3 and 4, prompting Mistral to revoke stolen credentials and advise users to replace exposed secrets.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Mistral AI"
-      ],
-      "affectedIndustries": [
-        "Artificial Intelligence"
-      ],
-      "keyTakeaways": [
-        "Mistral AI suffered a breach impacting a limited number of cloud sandboxes used for Vibe.",
-        "Potentially exposed data includes source code, uploaded files, and Vibe session histories from November 3-4.",
-        "Mistral advised users to replace any credentials or secrets stored in the affected environments."
-      ],
-      "tags": [
-        "Mistral AI",
-        "Vibe",
-        "Data Breach",
-        "Cloud Security"
-      ],
-      "recordType": "article",
-      "id": "ART-81DDF8CC87",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-          "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-          "publishedAt": "2026-12-28T12:15:22Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T12:15:22Z",
-      "lastUpdatedAt": "2026-12-28T12:41:54.951540Z",
-      "path": "data/articles/2026/12/2026-12-28--securityweek--81ddf8cc87.json"
-    },
-    {
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "category": "breach",
-      "summary": "Academic publishing giant Springer Nature suffered a cyberattack on Christmas Eve, prompting the company to proactively take multiple systems and digital platforms offline as a precautionary measure. The publisher stated that research records and customer data were not impacted, while external specialists assist in investigating the incident. Access to impacted platforms like Nature, Springer Nature Link, BioMed Central, and SNAPP is expected to be restored in a phased approach.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Springer Nature"
-      ],
-      "affectedIndustries": [
-        "Academic Publishing"
-      ],
-      "keyTakeaways": [
-        "Springer Nature detected a cyberattack on Christmas Eve and took platforms offline.",
-        "The company claims no research records or customer data were accessed.",
-        "Affected publishing platforms include Nature, BioMed Central, and Springer Nature Link."
-      ],
-      "tags": [
-        "Springer Nature",
-        "Cyberattack",
-        "Publishing",
-        "Data Breach"
-      ],
-      "recordType": "article",
-      "id": "ART-017F14F397",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Academic publishing giant Springer Nature hit by cyberattack",
-          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-          "publishedAt": "2026-12-28T12:23:41Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T12:23:41Z",
-      "lastUpdatedAt": "2026-12-28T12:41:54.951251Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--017f14f397.json"
     }
   ]
 }
