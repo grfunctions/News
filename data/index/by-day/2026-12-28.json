@@ -1,7 +1,43 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T17:36:44.542684Z",
+  "generatedAt": "2026-12-28T18:34:40.464691Z",
   "entries": [
+    {
+      "id": "ART-38D99E058A",
+      "recordType": "article",
+      "title": "W3C Resets All Account Passwords after Breach",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T17:00:39Z",
+      "lastUpdatedAt": "2026-12-28T18:34:40.464403Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--38d99e058a.json"
+    },
+    {
+      "id": "CVE-2026-145459",
+      "recordType": "cve",
+      "title": "Apple MobileBackup Arbitrary Code Execution",
+      "severity": "HIGH",
+      "cvssScore": 7.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T17:00:39Z",
+      "lastUpdatedAt": "2026-12-28T18:34:40.463740Z",
+      "path": "data/cves/2026/CVE-2026-145459.json"
+    },
     {
       "id": "ART-F414ADCDDE",
       "recordType": "article",

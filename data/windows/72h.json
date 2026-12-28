@@ -1,15 +1,72 @@
 {
   "windowHours": 72,
   "timeField": "updated",
-  "generatedAt": "2026-12-28T17:36:44.542684Z",
-  "windowStart": "2026-12-25T17:36:44.542684Z",
-  "windowEnd": "2026-12-28T17:36:44.542684Z",
+  "generatedAt": "2026-12-28T18:34:40.464691Z",
+  "windowStart": "2026-12-25T18:34:40.464691Z",
+  "windowEnd": "2026-12-28T18:34:40.464691Z",
   "counts": {
-    "total": 73,
-    "cves": 31,
-    "articles": 42
+    "total": 75,
+    "cves": 32,
+    "articles": 43
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-145459",
+      "title": "Apple MobileBackup Arbitrary Code Execution",
+      "summary": "An issue impacts MobileBackup in Apple iOS and iPadOS and could allow arbitrary code execution when processing a maliciously crafted SQLite database.",
+      "severity": "HIGH",
+      "cvssScore": 7.0,
+      "affectedVendors": [
+        "Apple"
+      ],
+      "affectedProducts": [
+        "iOS",
+        "iPadOS",
+        "MobileBackup"
+      ],
+      "affectedVersions": [
+        "versions before iOS 27.3"
+      ],
+      "patchedVersions": [
+        "iOS 27.3"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Arbitrary Code Execution",
+      "remediation": "Update to the latest patched version of iOS and iPadOS.",
+      "tags": [
+        "zero-day",
+        "mobilebackup",
+        "sqlite"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+          "publishedAt": "2026-12-28T17:00:39Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T17:00:39Z",
+      "lastUpdatedAt": "2026-12-28T18:34:40.463740Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T18:34:40.463740Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-145459.json"
+    },
     {
       "cveId": "CVE-2018-10059",
       "title": "Cacti Page-Name Cross-Site Scripting / Parameter Flaw",
@@ -1629,6 +1686,48 @@
     }
   ],
   "articles": [
+    {
+      "title": "W3C Resets All Account Passwords after Breach",
+      "category": "breach",
+      "summary": "The World Wide Web Consortium (W3C) disclosed a security incident where an unknown threat actor exploited a critical remote code execution vulnerability in the Nu HTML Checker to access account credentials, internal databases, emails, and source code between December 19 and 20, 2026.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "World Wide Web Consortium (W3C)"
+      ],
+      "affectedIndustries": [
+        "Non-Profit",
+        "Standards Organization"
+      ],
+      "keyTakeaways": [
+        "Attackers exploited a critical RCE in the Nu HTML Checker.",
+        "Stolen data included password hashes, internal databases, and board emails.",
+        "W3C reset all account passwords following the breach."
+      ],
+      "tags": [
+        "w3c",
+        "breach",
+        "rce",
+        "nu html checker"
+      ],
+      "recordType": "article",
+      "id": "ART-38D99E058A",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+          "publishedAt": "2026-12-28T17:00:39Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-28T17:00:39Z",
+      "lastUpdatedAt": "2026-12-28T18:34:40.464403Z",
+      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--38d99e058a.json"
+    },
     {
       "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
       "category": "general",

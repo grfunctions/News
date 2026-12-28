@@ -1,0 +1,42 @@
+{
+  "title": "W3C Resets All Account Passwords after Breach",
+  "category": "breach",
+  "summary": "The World Wide Web Consortium (W3C) disclosed a security incident where an unknown threat actor exploited a critical remote code execution vulnerability in the Nu HTML Checker to access account credentials, internal databases, emails, and source code between December 19 and 20, 2026.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "World Wide Web Consortium (W3C)"
+  ],
+  "affectedIndustries": [
+    "Non-Profit",
+    "Standards Organization"
+  ],
+  "keyTakeaways": [
+    "Attackers exploited a critical RCE in the Nu HTML Checker.",
+    "Stolen data included password hashes, internal databases, and board emails.",
+    "W3C reset all account passwords following the breach."
+  ],
+  "tags": [
+    "w3c",
+    "breach",
+    "rce",
+    "nu html checker"
+  ],
+  "recordType": "article",
+  "id": "ART-38D99E058A",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "publishedAt": "2026-12-28T17:00:39Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T17:00:39Z",
+  "lastUpdatedAt": "2026-12-28T18:34:40.464403Z",
+  "path": "data/articles/2026/12/2026-12-28--the-hacker-news--38d99e058a.json"
+}
