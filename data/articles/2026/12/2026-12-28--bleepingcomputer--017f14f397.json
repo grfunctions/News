@@ -1,0 +1,41 @@
+{
+  "title": "Academic publishing giant Springer Nature hit by cyberattack",
+  "category": "breach",
+  "summary": "Academic publishing giant Springer Nature suffered a cyberattack on Christmas Eve, prompting the company to proactively take multiple systems and digital platforms offline as a precautionary measure. The publisher stated that research records and customer data were not impacted, while external specialists assist in investigating the incident. Access to impacted platforms like Nature, Springer Nature Link, BioMed Central, and SNAPP is expected to be restored in a phased approach.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Springer Nature"
+  ],
+  "affectedIndustries": [
+    "Academic Publishing"
+  ],
+  "keyTakeaways": [
+    "Springer Nature detected a cyberattack on Christmas Eve and took platforms offline.",
+    "The company claims no research records or customer data were accessed.",
+    "Affected publishing platforms include Nature, BioMed Central, and Springer Nature Link."
+  ],
+  "tags": [
+    "Springer Nature",
+    "Cyberattack",
+    "Publishing",
+    "Data Breach"
+  ],
+  "recordType": "article",
+  "id": "ART-017F14F397",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "publishedAt": "2026-12-28T12:23:41Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-28T12:23:41Z",
+  "lastUpdatedAt": "2026-12-28T12:41:54.951251Z",
+  "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--017f14f397.json"
+}

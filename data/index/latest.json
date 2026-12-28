@@ -1,16 +1,70 @@
 {
-  "generatedAt": "2026-12-28T11:38:14.113825Z",
+  "generatedAt": "2026-12-28T12:41:54.951951Z",
   "retentionDays": 30,
   "counts": {
-    "total": 57,
+    "total": 60,
     "cves": 27,
-    "articles": 30
+    "articles": 33
   },
   "days": [
     "2026-12-28",
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-61B03A4E46",
+      "recordType": "article",
+      "title": "Backdoor in Debian Linux",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Schneier on Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T12:04:38Z",
+      "lastUpdatedAt": "2026-12-28T12:41:54.951834Z",
+      "path": "data/articles/2026/12/2026-12-28--schneier-on-security--61b03a4e46.json"
+    },
+    {
+      "id": "ART-81DDF8CC87",
+      "recordType": "article",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T12:15:22Z",
+      "lastUpdatedAt": "2026-12-28T12:41:54.951540Z",
+      "path": "data/articles/2026/12/2026-12-28--securityweek--81ddf8cc87.json"
+    },
+    {
+      "id": "ART-017F14F397",
+      "recordType": "article",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-28T12:23:41Z",
+      "lastUpdatedAt": "2026-12-28T12:41:54.951251Z",
+      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--017f14f397.json"
+    },
     {
       "id": "ART-73E66AAE06",
       "recordType": "article",
