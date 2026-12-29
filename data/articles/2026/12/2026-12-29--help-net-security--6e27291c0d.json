@@ -1,0 +1,47 @@
+{
+  "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+  "category": "research",
+  "summary": "A survey of 472 U.S. public safety workers by Mark43 indicates that deliberate insider misuse of sensitive records is a greater concern than ransomware. About a third of respondents also admitted to using unauthorized external AI tools to summarize case files or transcribe recordings, creating significant data governance risks.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Mark43",
+    "Lafayette Parish Sheriff's Office",
+    "Thomasville Police Department",
+    "Denton County"
+  ],
+  "affectedIndustries": [
+    "Public Safety",
+    "Law Enforcement",
+    "Emergency Services"
+  ],
+  "keyTakeaways": [
+    "Public safety workers consider insider misuse a greater risk than ransomware.",
+    "Widespread use of unauthorized external AI tools poses compliance and privacy threats.",
+    "A significant portion of public safety agencies lack adequate operational outage backup plans."
+  ],
+  "tags": [
+    "Insider Threat",
+    "Public Safety",
+    "AI",
+    "Ransomware",
+    "Report"
+  ],
+  "recordType": "article",
+  "id": "ART-6E27291C0D",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+      "publishedAt": "2026-12-29T05:00:33Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T05:00:33Z",
+  "lastUpdatedAt": "2026-12-29T05:45:29.704418Z",
+  "path": "data/articles/2026/12/2026-12-29--help-net-security--6e27291c0d.json"
+}

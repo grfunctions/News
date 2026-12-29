@@ -1,9 +1,9 @@
 {
   "windowHours": 6,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T03:05:06.158294Z",
-  "windowStart": "2026-12-28T21:05:06.158294Z",
-  "windowEnd": "2026-12-29T03:05:06.158294Z",
+  "generatedAt": "2026-12-29T05:45:29.704839Z",
+  "windowStart": "2026-12-28T23:45:29.704839Z",
+  "windowEnd": "2026-12-29T05:45:29.704839Z",
   "counts": {
     "total": 3,
     "cves": 0,
@@ -12,122 +12,139 @@
   "cves": [],
   "articles": [
     {
-      "title": "A Tour of Hacktivism in the United States",
-      "category": "general",
-      "summary": "This Dark Reading Confidential episode provides an overview of hacktivism within the United States. Threat landscape experts discuss what constitutes hacktivism and identify the organizations and individuals who need to pay attention to these trends.",
+      "title": "Backdoor in Debian Linux",
+      "category": "research",
+      "summary": "Google discovered a backdoor in Debian Linux affecting the anacron package versions 2.3-46 through 2.3-53. The backdoor allowed an attacker to execute a specific 4KB payload as root and remained hidden for approximately one year before discovery.",
       "threatActors": [],
       "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [],
+      "affectedOrganizations": [
+        "Debian"
+      ],
+      "affectedIndustries": [
+        "Software Development",
+        "Open Source"
+      ],
       "keyTakeaways": [
-        "Explores the modern landscape of hacktivism in the US.",
-        "Clarifies definitions and distinctions of what is and is not hacktivism.",
-        "Analyzes who needs to care about hacktivists and their operations."
+        "A backdoor was discovered in anacron packages in Debian Linux testing/unstable branches.",
+        "The vulnerability allowed root execution of a payload matching a specific sha256 hash.",
+        "The backdoor was concealed inside a bug fix commit and remained undetected for a year."
       ],
       "tags": [
-        "Hacktivism",
-        "Threat Intelligence",
-        "Podcast"
+        "backdoors",
+        "Linux",
+        "Debian"
       ],
       "recordType": "article",
-      "id": "ART-E7B7152FC3",
+      "id": "ART-61B03A4E46",
       "sources": [
         {
-          "sourceId": "dark-reading",
-          "sourceName": "Dark Reading",
-          "title": "A Tour of Hacktivism in the United States",
-          "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
-          "publishedAt": "2026-12-28T14:30:00Z"
+          "sourceId": "schneier-on-security",
+          "sourceName": "Schneier on Security",
+          "title": "Backdoor in Debian Linux",
+          "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+          "publishedAt": "2026-12-29T03:13:57Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-28T14:30:00Z",
-      "lastUpdatedAt": "2026-12-28T23:30:17.826002Z",
-      "path": "data/articles/2026/12/2026-12-28--dark-reading--e7b7152fc3.json"
+      "publishedAt": "2026-12-29T03:13:57Z",
+      "lastUpdatedAt": "2026-12-29T05:45:29.704677Z",
+      "path": "data/articles/2026/12/2026-12-29--schneier-on-security--61b03a4e46.json"
     },
     {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "category": "breach",
-      "summary": "Japan's Digital Agency disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of around 300,000 people including national ID numbers for about 9,000. Multiple online government services were taken offline as a result of the incident discovered on December 19.",
+      "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+      "category": "research",
+      "summary": "A survey of 472 U.S. public safety workers by Mark43 indicates that deliberate insider misuse of sensitive records is a greater concern than ransomware. About a third of respondents also admitted to using unauthorized external AI tools to summarize case files or transcribe recordings, creating significant data governance risks.",
       "threatActors": [],
       "malwareFamilies": [],
       "affectedOrganizations": [
-        "Japan's Digital Agency"
+        "Mark43",
+        "Lafayette Parish Sheriff's Office",
+        "Thomasville Police Department",
+        "Denton County"
       ],
       "affectedIndustries": [
-        "Government"
+        "Public Safety",
+        "Law Enforcement",
+        "Emergency Services"
       ],
       "keyTakeaways": [
-        "Unauthorized access to My Number Portal exposed data for about 300,000 people.",
-        "Multiple government services, including passport applications and pension procedures, were suspended.",
-        "Authorities warned that leaked data could potentially be used in phishing and impersonation attacks."
+        "Public safety workers consider insider misuse a greater risk than ransomware.",
+        "Widespread use of unauthorized external AI tools poses compliance and privacy threats.",
+        "A significant portion of public safety agencies lack adequate operational outage backup plans."
       ],
       "tags": [
-        "Data Breach",
+        "Insider Threat",
+        "Public Safety",
+        "AI",
+        "Ransomware",
+        "Report"
+      ],
+      "recordType": "article",
+      "id": "ART-6E27291C0D",
+      "sources": [
+        {
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+          "url": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+          "publishedAt": "2026-12-29T05:00:33Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T05:00:33Z",
+      "lastUpdatedAt": "2026-12-29T05:45:29.704418Z",
+      "path": "data/articles/2026/12/2026-12-29--help-net-security--6e27291c0d.json"
+    },
+    {
+      "title": "Automation overtakes humans in responding to high-impact security incidents",
+      "category": "research",
+      "summary": "A new Anomali report surveying 302 U.S. cybersecurity leaders reveals that organizations utilizing automated systems under human oversight during high-impact security incidents grew from 9% to 40% over a year. Meanwhile, humans holding primary decision authority dropped from nearly three quarters to 47%. The survey also highlighted concerns over unexplainable automated decisions and the legal risks faced by executives.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Anomali"
+      ],
+      "affectedIndustries": [
+        "Banking",
+        "Healthcare",
         "Government",
-        "Japan",
-        "IT Outage"
-      ],
-      "recordType": "article",
-      "id": "ART-60CC62FE11",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Japan suspends some online services after My Number Portal breach",
-          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-          "publishedAt": "2026-12-28T22:51:08Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T22:51:08Z",
-      "lastUpdatedAt": "2026-12-28T23:30:17.825584Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--60cc62fe11.json"
-    },
-    {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "category": "breach",
-      "summary": "Blackboard took its Learning Management System (LMS) offline following a security breach impacting customer environments due to an SSO configuration issue. The company rotated compromised credentials and began restoring services while notifying affected institutions.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Blackboard"
-      ],
-      "affectedIndustries": [
-        "Education"
+        "Energy",
+        "Fintech",
+        "Aviation"
       ],
       "keyTakeaways": [
-        "Single sign-on configuration issue led to unauthorized access in limited customer LMS environments.",
-        "Services were taken down proactively on December 26 to investigate and harden systems.",
-        "Users are advised to enforce multi-factor authentication and check identity provider settings."
+        "Automation in security incident response has surged significantly.",
+        "Concerns regarding unexplainable AI decisions and executive legal liability are growing.",
+        "Guardrails like human approval and audit trails are heavily prioritized by security leaders."
       ],
       "tags": [
-        "Blackboard",
-        "LMS",
-        "Data Breach",
-        "SSO"
+        "AI",
+        "Automation",
+        "Cybersecurity",
+        "Report",
+        "Survey"
       ],
       "recordType": "article",
-      "id": "ART-FE0500F066",
+      "id": "ART-47FAB5A7F7",
       "sources": [
         {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Blackboard confirms security breach behind global LMS outage",
-          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-          "publishedAt": "2026-12-28T21:37:41Z"
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "Automation overtakes humans in responding to high-impact security incidents",
+          "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+          "publishedAt": "2026-12-29T05:30:17Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-28T21:37:41Z",
-      "lastUpdatedAt": "2026-12-28T22:28:55.771362Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--fe0500f066.json"
+      "publishedAt": "2026-12-29T05:30:17Z",
+      "lastUpdatedAt": "2026-12-29T05:45:29.704090Z",
+      "path": "data/articles/2026/12/2026-12-29--help-net-security--47fab5a7f7.json"
     }
   ]
 }

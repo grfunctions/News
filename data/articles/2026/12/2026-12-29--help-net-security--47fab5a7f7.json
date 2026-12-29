@@ -1,0 +1,47 @@
+{
+  "title": "Automation overtakes humans in responding to high-impact security incidents",
+  "category": "research",
+  "summary": "A new Anomali report surveying 302 U.S. cybersecurity leaders reveals that organizations utilizing automated systems under human oversight during high-impact security incidents grew from 9% to 40% over a year. Meanwhile, humans holding primary decision authority dropped from nearly three quarters to 47%. The survey also highlighted concerns over unexplainable automated decisions and the legal risks faced by executives.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Anomali"
+  ],
+  "affectedIndustries": [
+    "Banking",
+    "Healthcare",
+    "Government",
+    "Energy",
+    "Fintech",
+    "Aviation"
+  ],
+  "keyTakeaways": [
+    "Automation in security incident response has surged significantly.",
+    "Concerns regarding unexplainable AI decisions and executive legal liability are growing.",
+    "Guardrails like human approval and audit trails are heavily prioritized by security leaders."
+  ],
+  "tags": [
+    "AI",
+    "Automation",
+    "Cybersecurity",
+    "Report",
+    "Survey"
+  ],
+  "recordType": "article",
+  "id": "ART-47FAB5A7F7",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "Automation overtakes humans in responding to high-impact security incidents",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+      "publishedAt": "2026-12-29T05:30:17Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T05:30:17Z",
+  "lastUpdatedAt": "2026-12-29T05:45:29.704090Z",
+  "path": "data/articles/2026/12/2026-12-29--help-net-security--47fab5a7f7.json"
+}

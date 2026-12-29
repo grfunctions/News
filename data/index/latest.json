@@ -1,16 +1,71 @@
 {
-  "generatedAt": "2026-12-29T03:05:06.158294Z",
+  "generatedAt": "2026-12-29T05:45:29.704839Z",
   "retentionDays": 30,
   "counts": {
-    "total": 82,
+    "total": 85,
     "cves": 35,
-    "articles": 47
+    "articles": 50
   },
   "days": [
+    "2026-12-29",
     "2026-12-28",
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-61B03A4E46",
+      "recordType": "article",
+      "title": "Backdoor in Debian Linux",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Schneier on Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:13:57Z",
+      "lastUpdatedAt": "2026-12-29T05:45:29.704677Z",
+      "path": "data/articles/2026/12/2026-12-29--schneier-on-security--61b03a4e46.json"
+    },
+    {
+      "id": "ART-6E27291C0D",
+      "recordType": "article",
+      "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T05:00:33Z",
+      "lastUpdatedAt": "2026-12-29T05:45:29.704418Z",
+      "path": "data/articles/2026/12/2026-12-29--help-net-security--6e27291c0d.json"
+    },
+    {
+      "id": "ART-47FAB5A7F7",
+      "recordType": "article",
+      "title": "Automation overtakes humans in responding to high-impact security incidents",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T05:30:17Z",
+      "lastUpdatedAt": "2026-12-29T05:45:29.704090Z",
+      "path": "data/articles/2026/12/2026-12-29--help-net-security--47fab5a7f7.json"
+    },
     {
       "id": "ART-E7B7152FC3",
       "recordType": "article",
