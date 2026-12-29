@@ -1,0 +1,41 @@
+{
+  "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+  "category": "breach",
+  "summary": "Citrix experienced a cloud breach in its Endpoint Management service resulting from an Axis vulnerability, prompting urgent recommendations for all cloud customers to rotate all stored credentials and API tokens.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Citrix",
+    "Cloud Software Group"
+  ],
+  "affectedIndustries": [
+    "Enterprise Software",
+    "Cloud Services"
+  ],
+  "keyTakeaways": [
+    "The intrusion leveraged the Axis 1.4 vulnerability (CVE-2026-90436) to access service credentials and backup data.",
+    "Cloud customers must manually rotate Active Directory credentials, certificates, APNs tokens, and Wi-Fi/VPN keys stored in the service."
+  ],
+  "tags": [
+    "Citrix",
+    "CloudBreach",
+    "CredentialRotation"
+  ],
+  "recordType": "article",
+  "id": "ART-25292A9E20",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "publishedAt": "2026-12-29T03:48:40Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T03:48:40Z",
+  "lastUpdatedAt": "2026-12-29T10:44:16.701863Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--25292a9e20.json"
+}

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T09:43:34.295973Z",
+  "generatedAt": "2026-12-29T10:44:16.702629Z",
   "retentionDays": 30,
   "counts": {
-    "total": 109,
-    "cves": 49,
-    "articles": 60
+    "total": 112,
+    "cves": 50,
+    "articles": 62
   },
   "days": [
     "2026-12-29",
@@ -12,6 +12,80 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-F1B4936FCB",
+      "recordType": "article",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T09:16:32Z",
+      "lastUpdatedAt": "2026-12-29T10:44:16.702276Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--f1b4936fcb.json"
+    },
+    {
+      "id": "ART-25292A9E20",
+      "recordType": "article",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:48:40Z",
+      "lastUpdatedAt": "2026-12-29T10:44:16.701863Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--25292a9e20.json"
+    },
+    {
+      "id": "CVE-2026-160777",
+      "recordType": "cve",
+      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T10:25:43Z",
+      "lastUpdatedAt": "2026-12-29T10:44:16.701408Z",
+      "path": "data/cves/2026/CVE-2026-160777.json"
+    },
+    {
+      "id": "CVE-2026-90436",
+      "recordType": "cve",
+      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News",
+        "BleepingComputer",
+        "The Hacker News"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:48:40Z",
+      "lastUpdatedAt": "2026-12-29T10:44:16.699908Z",
+      "path": "data/cves/2026/CVE-2026-90436.json"
+    },
     {
       "id": "ART-FD70D8DD5E",
       "recordType": "article",
@@ -259,25 +333,6 @@
       "publishedAt": "2026-12-29T03:36:54Z",
       "lastUpdatedAt": "2026-12-29T09:42:59.531810Z",
       "path": "data/cves/2026/CVE-2026-160619.json"
-    },
-    {
-      "id": "CVE-2026-90436",
-      "recordType": "cve",
-      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "The Hacker News",
-        "BleepingComputer"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T09:42:58.355008Z",
-      "path": "data/cves/2026/CVE-2026-90436.json"
     },
     {
       "id": "CVE-2026-77359",

@@ -1,0 +1,42 @@
+{
+  "title": "Microsoft Teams now lets admins block custom file extensions",
+  "category": "general",
+  "summary": "Microsoft Teams reached general availability for a new capability allowing administrators to customize blocked file extensions under its Weaponizable File Protection feature to prevent malicious attachments in chats.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Microsoft"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Enterprise IT"
+  ],
+  "keyTakeaways": [
+    "Weaponizable File Protection in Microsoft Teams now allows administrators to define custom lists of blocked file extensions.",
+    "Admins can configure the block lists via the Teams admin center or PowerShell commands.",
+    "Organizations using custom blocking lists can revert to default Microsoft recommendations at any time."
+  ],
+  "tags": [
+    "Microsoft Teams",
+    "File Protection",
+    "Security",
+    "Enterprise"
+  ],
+  "recordType": "article",
+  "id": "ART-F1B4936FCB",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "publishedAt": "2026-12-29T09:16:32Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T09:16:32Z",
+  "lastUpdatedAt": "2026-12-29T10:44:16.702276Z",
+  "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--f1b4936fcb.json"
+}

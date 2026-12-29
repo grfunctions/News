@@ -1,15 +1,167 @@
 {
   "windowHours": 3,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T09:43:34.295973Z",
-  "windowStart": "2026-12-29T06:43:34.295973Z",
-  "windowEnd": "2026-12-29T09:43:34.295973Z",
+  "generatedAt": "2026-12-29T10:44:16.702629Z",
+  "windowStart": "2026-12-29T07:44:16.702629Z",
+  "windowEnd": "2026-12-29T10:44:16.702629Z",
   "counts": {
-    "total": 29,
-    "cves": 19,
+    "total": 30,
+    "cves": 20,
     "articles": 10
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-160777",
+      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
+      "summary": "An unauthenticated remote code execution chain vulnerability, dubbed Halo2Shell, exists in HaloPSA. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, and reset the linked Administrator password.",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Halo"
+      ],
+      "affectedProducts": [
+        "HaloPSA"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "2.250.115",
+        "2.264.9"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Upgrade to version 2.250.115 (Stable) or 2.264.9 (Beta) or apply available self-hosted patches and check for signs of compromise.",
+      "tags": [
+        "Halo2Shell",
+        "RCE"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+          "publishedAt": "2026-12-29T10:25:43Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T10:25:43Z",
+      "lastUpdatedAt": "2026-12-29T10:44:16.701408Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T10:44:16.701408Z",
+          "action": "created",
+          "summary": "Created from SecurityWeek.",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160777.json"
+    },
+    {
+      "cveId": "CVE-2026-90436",
+      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
+      "summary": "An outdated software component (Apache Axis 1.4) in Citrix Endpoint Management cloud production environment and XenMobile Server allows an attacker to load a class named in an incoming request before authentication checks run, leading to remote code execution, unauthorized access, and subsequent access to customer secrets, databases, and backup data.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "affectedVendors": [
+        "Apache",
+        "Citrix",
+        "Cloud Software Group"
+      ],
+      "affectedProducts": [
+        "Axis",
+        "Endpoint Management",
+        "XenMobile Server",
+        "Citrix Endpoint Management (CEM) cloud service",
+        "Apache Axis",
+        "Axis 1.4",
+        "Citrix Endpoint Management (XenMobile Server)"
+      ],
+      "affectedVersions": [
+        "1.x",
+        "XenMobile Server 10.15 before Rolling Patch 15",
+        "XenMobile Server 10.16 before Rolling Patch 10"
+      ],
+      "patchedVersions": [
+        "XenMobile Server 10.15 Rolling Patch 15 Hotfix",
+        "XenMobile Server 10.16 Rolling Patch 10 Hotfix"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": true,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Apply the latest rolling patch hotfixes for XenMobile Server and patches provided by Citrix, and rotate all access tokens, API keys, certificates, and credentials stored or configured through the service.",
+      "tags": [
+        "Apache Axis",
+        "Citrix",
+        "RCE",
+        "Cloud Breach",
+        "CisaKev",
+        "ActiveExploitation"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+          "publishedAt": "2026-12-29T03:48:40Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Citrix discloses breach, urges customers to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+          "publishedAt": "2026-12-29T08:14:58Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "publishedAt": "2026-12-29T07:50:25Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:48:40Z",
+      "lastUpdatedAt": "2026-12-29T10:44:16.699908Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087183Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:42:58.355008Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T10:44:16.699908Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-90436.json"
+    },
     {
       "cveId": "CVE-2026-152654",
       "title": "SonicWall SMA1000 Series Authentication Bypass",
@@ -834,85 +986,6 @@
       "path": "data/cves/2026/CVE-2026-160619.json"
     },
     {
-      "cveId": "CVE-2026-90436",
-      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
-      "summary": "An outdated software component (Apache Axis 1.4) in Citrix Endpoint Management cloud production environment and XenMobile Server allows an attacker to load a class named in an incoming request before authentication checks run, leading to remote code execution, unauthorized access, and subsequent access to customer secrets, databases, and backup data.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "affectedVendors": [
-        "Apache",
-        "Citrix"
-      ],
-      "affectedProducts": [
-        "Axis",
-        "Endpoint Management",
-        "XenMobile Server",
-        "Citrix Endpoint Management (CEM) cloud service",
-        "Apache Axis"
-      ],
-      "affectedVersions": [
-        "1.x",
-        "XenMobile Server 10.15 before Rolling Patch 15",
-        "XenMobile Server 10.16 before Rolling Patch 10"
-      ],
-      "patchedVersions": [
-        "XenMobile Server 10.15 Rolling Patch 15 Hotfix",
-        "XenMobile Server 10.16 Rolling Patch 10 Hotfix"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": true,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Apply the latest rolling patch hotfixes for XenMobile Server and patches provided by Citrix, and rotate all access tokens, API keys, certificates, and credentials stored or configured through the service.",
-      "tags": [
-        "Apache Axis",
-        "Citrix",
-        "RCE",
-        "Cloud Breach"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-          "publishedAt": "2026-12-29T03:48:40Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Citrix discloses breach, urges customers to rotate credentials",
-          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-          "publishedAt": "2026-12-29T08:14:58Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T09:42:58.355008Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087183Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:42:58.355008Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-90436.json"
-    },
-    {
       "cveId": "CVE-2026-77359",
       "title": "Jupyter MCP Server Vulnerability",
       "summary": "Vulnerability identified in jupyter-mcp-server allowing potential command execution or unauthorized interaction.",
@@ -1283,6 +1356,89 @@
   ],
   "articles": [
     {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "category": "general",
+      "summary": "Microsoft Teams reached general availability for a new capability allowing administrators to customize blocked file extensions under its Weaponizable File Protection feature to prevent malicious attachments in chats.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Microsoft"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Enterprise IT"
+      ],
+      "keyTakeaways": [
+        "Weaponizable File Protection in Microsoft Teams now allows administrators to define custom lists of blocked file extensions.",
+        "Admins can configure the block lists via the Teams admin center or PowerShell commands.",
+        "Organizations using custom blocking lists can revert to default Microsoft recommendations at any time."
+      ],
+      "tags": [
+        "Microsoft Teams",
+        "File Protection",
+        "Security",
+        "Enterprise"
+      ],
+      "recordType": "article",
+      "id": "ART-F1B4936FCB",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+          "publishedAt": "2026-12-29T09:16:32Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T09:16:32Z",
+      "lastUpdatedAt": "2026-12-29T10:44:16.702276Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--f1b4936fcb.json"
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "category": "breach",
+      "summary": "Citrix experienced a cloud breach in its Endpoint Management service resulting from an Axis vulnerability, prompting urgent recommendations for all cloud customers to rotate all stored credentials and API tokens.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Citrix",
+        "Cloud Software Group"
+      ],
+      "affectedIndustries": [
+        "Enterprise Software",
+        "Cloud Services"
+      ],
+      "keyTakeaways": [
+        "The intrusion leveraged the Axis 1.4 vulnerability (CVE-2026-90436) to access service credentials and backup data.",
+        "Cloud customers must manually rotate Active Directory credentials, certificates, APNs tokens, and Wi-Fi/VPN keys stored in the service."
+      ],
+      "tags": [
+        "Citrix",
+        "CloudBreach",
+        "CredentialRotation"
+      ],
+      "recordType": "article",
+      "id": "ART-25292A9E20",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+          "publishedAt": "2026-12-29T03:48:40Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:48:40Z",
+      "lastUpdatedAt": "2026-12-29T10:44:16.701863Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--25292a9e20.json"
+    },
+    {
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
       "category": "ransomware",
       "summary": "German industrial automation giant Phoenix Contact suffered a cyberattack that resulted in data theft and business disruptions. The company took IT systems offline and stated that the attack pattern indicates preparations for a ransomware attack.",
@@ -1620,99 +1776,6 @@
       "publishedAt": "2026-12-29T04:18:04Z",
       "lastUpdatedAt": "2026-12-29T08:09:34.381682Z",
       "path": "data/articles/2026/12/2026-12-29--the-hacker-news--456897b971.json"
-    },
-    {
-      "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
-      "category": "general",
-      "summary": "Straja is a new security application available for mobile platforms and browsers designed to detect phishing attempts, online fraud, and data breaches by scanning messages, URLs, and QR codes.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [
-        "Mobile Security",
-        "Consumer Security"
-      ],
-      "keyTakeaways": [
-        "Straja helps users evaluate suspicious messages, links, and QR codes for signs of online fraud.",
-        "The application includes data breach monitoring that checks email addresses against known exposures and offers remediation advice.",
-        "It provides regional scam alerts and an AI assistant to answer follow-up security questions."
-      ],
-      "tags": [
-        "fraud",
-        "phishing",
-        "mobile security",
-        "iOS",
-        "Android"
-      ],
-      "recordType": "article",
-      "id": "ART-B1BABCE0BE",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
-          "url": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
-          "publishedAt": "2026-12-29T06:00:41Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T06:00:41Z",
-      "lastUpdatedAt": "2026-12-29T07:03:44.675223Z",
-      "path": "data/articles/2026/12/2026-12-29--help-net-security--b1babce0be.json"
-    },
-    {
-      "title": "AI is changing cybersecurity from the codebase to the factory floor",
-      "category": "research",
-      "summary": "Recent studies and industry reports from Mend.io, NROC Security, ISC2, SANS Institute, CREST, DataTribe, DNSFilter, and Forescout explore how artificial intelligence is transforming cybersecurity across software development, penetration testing, industrial security, and AI governance in 2026.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Mend.io",
-        "NROC Security",
-        "ISC2",
-        "SANS Institute",
-        "CREST",
-        "DataTribe",
-        "DNSFilter",
-        "Forescout"
-      ],
-      "affectedIndustries": [
-        "Software Development",
-        "Industrial Control Systems",
-        "Cybersecurity"
-      ],
-      "keyTakeaways": [
-        "70% of security practitioners at large organizations report that AI writes or substantially modifies at least a quarter of production code.",
-        "Internet-reachable devices have become the fastest-growing initial attack vector into industrial networks, noted by 44% of surveyed professionals.",
-        "Companies are increasing budgets with a primary focus on AI security and governance, but 87% report a need for better ways to control how AI is used."
-      ],
-      "tags": [
-        "AI",
-        "cybersecurity",
-        "AppSec",
-        "industrial security",
-        "governance",
-        "penetration testing"
-      ],
-      "recordType": "article",
-      "id": "ART-FD9DDD51B1",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "AI is changing cybersecurity from the codebase to the factory floor",
-          "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
-          "publishedAt": "2026-12-29T06:30:18Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T06:30:18Z",
-      "lastUpdatedAt": "2026-12-29T07:03:44.674953Z",
-      "path": "data/articles/2026/12/2026-12-29--help-net-security--fd9ddd51b1.json"
     }
   ]
 }
