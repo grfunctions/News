@@ -1,0 +1,41 @@
+{
+  "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+  "category": "ransomware",
+  "summary": "German industrial automation giant Phoenix Contact suffered a cyberattack that resulted in data theft and business disruptions. The company took IT systems offline and stated that the attack pattern indicates preparations for a ransomware attack.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Phoenix Contact"
+  ],
+  "affectedIndustries": [
+    "Industrial Automation",
+    "Manufacturing"
+  ],
+  "keyTakeaways": [
+    "Phoenix Contact was hit by a cyberattack leading to data theft and system outages.",
+    "Attack patterns indicate preparations for a ransomware deployment.",
+    "External experts are assisting the investigation as the company works to restore services."
+  ],
+  "tags": [
+    "cyberattack",
+    "ransomware",
+    "data theft"
+  ],
+  "recordType": "article",
+  "id": "ART-FD70D8DD5E",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "publishedAt": "2026-12-29T08:22:46Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T08:22:46Z",
+  "lastUpdatedAt": "2026-12-29T09:43:34.295807Z",
+  "path": "data/articles/2026/12/2026-12-29--securityweek--fd70d8dd5e.json"
+}

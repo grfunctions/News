@@ -1,0 +1,42 @@
+{
+  "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+  "category": "breach",
+  "summary": "An attacker breached Citrix Endpoint Management cloud service via CVE-2026-90436, stealing sensitive customer data, API tokens, and credentials. Citrix urged all cloud customers to rotate API keys, Active Directory passwords, certificates, and VPN/Wi-Fi secrets.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Citrix",
+    "Cloud Software Group"
+  ],
+  "affectedIndustries": [
+    "Enterprise Software",
+    "Cloud Services"
+  ],
+  "keyTakeaways": [
+    "Citrix Endpoint Management cloud breach exposed customer databases and service configurations.",
+    "Attack originated via the unpatched Apache Axis vulnerability CVE-2026-90436.",
+    "All cloud customers must rotate credentials, API tokens, certificates, and directory bind passwords."
+  ],
+  "tags": [
+    "Citrix",
+    "DataBreach",
+    "ApacheAxis"
+  ],
+  "recordType": "article",
+  "id": "ART-342F779467",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "publishedAt": "2026-12-29T07:50:25Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T07:50:25Z",
+  "lastUpdatedAt": "2026-12-29T09:43:34.295528Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--342f779467.json"
+}

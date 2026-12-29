@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T08:09:34.382521Z",
+  "generatedAt": "2026-12-29T09:43:34.295973Z",
   "retentionDays": 30,
   "counts": {
-    "total": 103,
-    "cves": 45,
-    "articles": 58
+    "total": 109,
+    "cves": 49,
+    "articles": 60
   },
   "days": [
     "2026-12-29",
@@ -12,6 +12,345 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-FD70D8DD5E",
+      "recordType": "article",
+      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "severity": null,
+      "cvssScore": null,
+      "category": "ransomware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T08:22:46Z",
+      "lastUpdatedAt": "2026-12-29T09:43:34.295807Z",
+      "path": "data/articles/2026/12/2026-12-29--securityweek--fd70d8dd5e.json"
+    },
+    {
+      "id": "ART-342F779467",
+      "recordType": "article",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T07:50:25Z",
+      "lastUpdatedAt": "2026-12-29T09:43:34.295528Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--342f779467.json"
+    },
+    {
+      "id": "CVE-2026-152654",
+      "recordType": "cve",
+      "title": "SonicWall SMA1000 Series Authentication Bypass",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "BleepingComputer"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-29T09:43:34.294623Z",
+      "path": "data/cves/2026/CVE-2026-152654.json"
+    },
+    {
+      "id": "CVE-2026-42271",
+      "recordType": "cve",
+      "title": "LiteLLM Command Injection Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 8.7,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "The Hacker News",
+        "The Hacker News"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-29T09:43:31.102613Z",
+      "path": "data/cves/2026/CVE-2026-42271.json"
+    },
+    {
+      "id": "CVE-2026-42208",
+      "recordType": "cve",
+      "title": "LiteLLM SQL Injection Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "The Hacker News",
+        "The Hacker News"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-29T09:43:29.917855Z",
+      "path": "data/cves/2026/CVE-2026-42208.json"
+    },
+    {
+      "id": "CVE-2025-55182",
+      "recordType": "cve",
+      "title": "Next.js React2Shell Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "The Hacker News",
+        "The Hacker News"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-28T16:27:40Z",
+      "lastUpdatedAt": "2026-12-29T09:43:27.726707Z",
+      "path": "data/cves/2025/CVE-2025-55182.json"
+    },
+    {
+      "id": "CVE-2026-160618",
+      "recordType": "cve",
+      "title": "PaperCut MF Arbitrary File Write Vulnerability",
+      "severity": "MEDIUM",
+      "cvssScore": 5.9,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T09:43:26.151449Z",
+      "path": "data/cves/2026/CVE-2026-160618.json"
+    },
+    {
+      "id": "CVE-2026-150054",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Weak Release Station Tokens",
+      "severity": "MEDIUM",
+      "cvssScore": 6.3,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T09:43:24.943955Z",
+      "path": "data/cves/2026/CVE-2026-150054.json"
+    },
+    {
+      "id": "CVE-2026-160617",
+      "recordType": "cve",
+      "title": "PaperCut MF External API Incomplete Deny List Information Disclosure",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T09:43:18.031429Z",
+      "path": "data/cves/2026/CVE-2026-160617.json"
+    },
+    {
+      "id": "CVE-2026-160616",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Low-Privilege API Configuration Change and Permission Check Bypass",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T09:43:12.668185Z",
+      "path": "data/cves/2026/CVE-2026-160616.json"
+    },
+    {
+      "id": "CVE-2026-160621",
+      "recordType": "cve",
+      "title": "PaperCut MF Card Number Conversion Script Code Execution",
+      "severity": "HIGH",
+      "cvssScore": 7.5,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T09:43:04.167646Z",
+      "path": "data/cves/2026/CVE-2026-160621.json"
+    },
+    {
+      "id": "CVE-2026-160620",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Username Normalization Privilege Escalation",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T09:43:02.320413Z",
+      "path": "data/cves/2026/CVE-2026-160620.json"
+    },
+    {
+      "id": "CVE-2026-160619",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T09:42:59.531810Z",
+      "path": "data/cves/2026/CVE-2026-160619.json"
+    },
+    {
+      "id": "CVE-2026-90436",
+      "recordType": "cve",
+      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News",
+        "BleepingComputer"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T03:48:40Z",
+      "lastUpdatedAt": "2026-12-29T09:42:58.355008Z",
+      "path": "data/cves/2026/CVE-2026-90436.json"
+    },
+    {
+      "id": "CVE-2026-77359",
+      "recordType": "cve",
+      "title": "Jupyter MCP Server Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T07:50:25Z",
+      "lastUpdatedAt": "2026-12-29T09:42:52.426648Z",
+      "path": "data/cves/2026/CVE-2026-77359.json"
+    },
+    {
+      "id": "CVE-2026-95855",
+      "recordType": "cve",
+      "title": "CircleCI MCP Server Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T07:50:25Z",
+      "lastUpdatedAt": "2026-12-29T09:42:52.426520Z",
+      "path": "data/cves/2026/CVE-2026-95855.json"
+    },
+    {
+      "id": "CVE-2025-66414",
+      "recordType": "cve",
+      "title": "TypeScript SDK DNS Rebinding Protection Default Disabled",
+      "severity": "HIGH",
+      "cvssScore": 7.6,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T07:50:25Z",
+      "lastUpdatedAt": "2026-12-29T09:42:52.426405Z",
+      "path": "data/cves/2025/CVE-2025-66414.json"
+    },
+    {
+      "id": "CVE-2026-81735",
+      "recordType": "cve",
+      "title": "ByteDance UI-TARS Missing Authentication Arbitrary Command Execution",
+      "severity": "CRITICAL",
+      "cvssScore": 10.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T07:50:25Z",
+      "lastUpdatedAt": "2026-12-29T09:42:52.426075Z",
+      "path": "data/cves/2026/CVE-2026-81735.json"
+    },
     {
       "id": "ART-5E11EE035D",
       "recordType": "article",
@@ -174,150 +513,6 @@
       "publishedAt": "2026-12-29T03:01:25Z",
       "lastUpdatedAt": "2026-12-29T08:09:33.088227Z",
       "path": "data/cves/2026/CVE-2026-160955.json"
-    },
-    {
-      "id": "CVE-2026-160618",
-      "recordType": "cve",
-      "title": "PaperCut MF Arbitrary File Write Vulnerability",
-      "severity": "MEDIUM",
-      "cvssScore": 5.9,
-      "category": null,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T08:09:33.088143Z",
-      "path": "data/cves/2026/CVE-2026-160618.json"
-    },
-    {
-      "id": "CVE-2026-150054",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Weak Release Station Tokens",
-      "severity": "MEDIUM",
-      "cvssScore": 6.3,
-      "category": null,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T08:09:33.088058Z",
-      "path": "data/cves/2026/CVE-2026-150054.json"
-    },
-    {
-      "id": "CVE-2026-160617",
-      "recordType": "cve",
-      "title": "PaperCut MF Sensitive Settings Read Vulnerability",
-      "severity": "HIGH",
-      "cvssScore": 7.1,
-      "category": null,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T08:09:33.087972Z",
-      "path": "data/cves/2026/CVE-2026-160617.json"
-    },
-    {
-      "id": "CVE-2026-160616",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Low-Privilege API Configuration Change",
-      "severity": "HIGH",
-      "cvssScore": 7.1,
-      "category": null,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T08:09:33.087885Z",
-      "path": "data/cves/2026/CVE-2026-160616.json"
-    },
-    {
-      "id": "CVE-2026-160621",
-      "recordType": "cve",
-      "title": "PaperCut MF Card Number Conversion Script Code Execution",
-      "severity": "HIGH",
-      "cvssScore": 7.5,
-      "category": null,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T08:09:33.087791Z",
-      "path": "data/cves/2026/CVE-2026-160621.json"
-    },
-    {
-      "id": "CVE-2026-160620",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Username Normalization Privilege Escalation",
-      "severity": "CRITICAL",
-      "cvssScore": 9.2,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T08:09:33.087690Z",
-      "path": "data/cves/2026/CVE-2026-160620.json"
-    },
-    {
-      "id": "CVE-2026-160619",
-      "recordType": "cve",
-      "title": "PaperCut MF Java Deserialization RCE Vulnerability",
-      "severity": "CRITICAL",
-      "cvssScore": 9.2,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T08:09:33.087559Z",
-      "path": "data/cves/2026/CVE-2026-160619.json"
-    },
-    {
-      "id": "CVE-2026-90436",
-      "recordType": "cve",
-      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T08:09:33.087183Z",
-      "path": "data/cves/2026/CVE-2026-90436.json"
     },
     {
       "id": "ART-B1BABCE0BE",
@@ -500,24 +695,6 @@
       "path": "data/cves/2026/CVE-2026-155261.json"
     },
     {
-      "id": "CVE-2026-152654",
-      "recordType": "cve",
-      "title": "SonicWall SMA1000 Appliances Authentication Bypass",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-28T20:27:40.160791Z",
-      "path": "data/cves/2026/CVE-2026-152654.json"
-    },
-    {
       "id": "CVE-2026-139968",
       "recordType": "cve",
       "title": "Six Apart Movable Type Code Injection Vulnerability",
@@ -534,63 +711,6 @@
       "publishedAt": "2026-12-28T12:00:00Z",
       "lastUpdatedAt": "2026-12-28T20:27:40.160610Z",
       "path": "data/cves/2026/CVE-2026-139968.json"
-    },
-    {
-      "id": "CVE-2026-42271",
-      "recordType": "cve",
-      "title": "LiteLLM Command Injection Vulnerability",
-      "severity": "HIGH",
-      "cvssScore": 8.7,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "The Hacker News"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-28T16:27:40Z",
-      "lastUpdatedAt": "2026-12-28T20:27:40.159304Z",
-      "path": "data/cves/2026/CVE-2026-42271.json"
-    },
-    {
-      "id": "CVE-2026-42208",
-      "recordType": "cve",
-      "title": "LiteLLM SQL Injection Vulnerability",
-      "severity": "HIGH",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "The Hacker News"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-28T16:27:40Z",
-      "lastUpdatedAt": "2026-12-28T20:27:36.250763Z",
-      "path": "data/cves/2026/CVE-2026-42208.json"
-    },
-    {
-      "id": "CVE-2025-55182",
-      "recordType": "cve",
-      "title": "Next.js React2Shell Vulnerability",
-      "severity": "HIGH",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "The Hacker News"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-28T16:27:40Z",
-      "lastUpdatedAt": "2026-12-28T20:27:34.555951Z",
-      "path": "data/cves/2025/CVE-2025-55182.json"
     },
     {
       "id": "ART-38D99E058A",
