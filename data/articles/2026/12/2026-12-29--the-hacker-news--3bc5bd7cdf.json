@@ -1,0 +1,43 @@
+{
+  "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+  "category": "breach",
+  "summary": "Nonprofit anti-censorship VPN provider Lantern suffered a breach that exposed software signing keys for Android and Linux builds. While Google Play distributions were successfully migrated to a new key, direct downloads via GitHub and lantern.io continue to use the compromised release key due to update continuity concerns.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Lantern"
+  ],
+  "affectedIndustries": [
+    "Nonprofit",
+    "Telecommunications",
+    "Privacy Services"
+  ],
+  "keyTakeaways": [
+    "Lantern experienced a breach exposing Android app and Linux package signing keys.",
+    "Direct-download APK files continue to utilize the compromised key because app update mechanisms would break without client migrations.",
+    "Users are advised to download apps strictly from official channels and monitor repository keys."
+  ],
+  "tags": [
+    "Lantern",
+    "VPN",
+    "Supply Chain",
+    "Signing Keys"
+  ],
+  "recordType": "article",
+  "id": "ART-3BC5BD7CDF",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "publishedAt": "2026-12-29T04:07:44Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T04:07:44Z",
+  "lastUpdatedAt": "2026-12-29T08:09:34.381833Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--3bc5bd7cdf.json"
+}

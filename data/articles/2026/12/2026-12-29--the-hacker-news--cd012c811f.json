@@ -1,0 +1,45 @@
+{
+  "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+  "category": "advisory",
+  "summary": "The mailcow open-source mail server suite issued urgent warnings and released version 2026-12b to address attacks targeting a critical path traversal and file disclosure flaw in SOGo. The unauthenticated flaw allows attackers to read sensitive files within the SOGo container, potentially granting full access to all mailboxes on the server.",
+  "threatActors": [
+    "TeamAggroDEV"
+  ],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "mailcow",
+    "Alinto"
+  ],
+  "affectedIndustries": [
+    "Information Technology",
+    "Email Hosting"
+  ],
+  "keyTakeaways": [
+    "Active attacks are exploiting an unauthenticated file-read vulnerability in SOGo implementations within mailcow.",
+    "Mailcow released version 2026-12b and specific Nginx workarounds to mitigate the issue.",
+    "Improper Dovecot master credential configurations could enable attackers to compromise every mailbox on the server."
+  ],
+  "tags": [
+    "mailcow",
+    "SOGo",
+    "Webmail",
+    "Path Traversal"
+  ],
+  "recordType": "article",
+  "id": "ART-CD012C811F",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "publishedAt": "2026-12-29T03:01:25Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T03:01:25Z",
+  "lastUpdatedAt": "2026-12-29T08:09:34.382125Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--cd012c811f.json"
+}

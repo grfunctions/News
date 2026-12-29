@@ -1,0 +1,41 @@
+{
+  "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+  "category": "research",
+  "summary": "In an interview, Defused CEO Simo Kohonen discusses patterns and tells observed when monitoring AI agents attacking company decoys. He explains that while agentic attacks can seem sophisticated, they exhibit predictable user-agent syntax, timing sequences, and high event volumes that make them detectable and beatable.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Defused"
+  ],
+  "affectedIndustries": [
+    "Cybersecurity"
+  ],
+  "keyTakeaways": [
+    "AI agent attacks often leave predictable artifacts such as repeated user-agent syntaxes and specific timing cadences.",
+    "Decoys are valuable tools to provide early warning alarms and distract adversaries from broader networks.",
+    "Rapid containment is critical upon discovering an active AI agent within an internal environment."
+  ],
+  "tags": [
+    "AI cybersecurity",
+    "decoys",
+    "agentic AI",
+    "threat intelligence"
+  ],
+  "recordType": "article",
+  "id": "ART-5E11EE035D",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
+      "publishedAt": "2026-12-29T07:00:55Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T07:00:55Z",
+  "lastUpdatedAt": "2026-12-29T08:09:34.382388Z",
+  "path": "data/articles/2026/12/2026-12-29--help-net-security--5e11ee035d.json"
+}

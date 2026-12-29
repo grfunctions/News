@@ -1,0 +1,43 @@
+{
+  "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+  "category": "advisory",
+  "summary": "Halo disclosed active exploitation of a zero-day vulnerability dubbed Halo2Shell in unpatched self-hosted HaloPSA Professional Services Automation instances. The exploit chain allows unauthenticated threat actors to obtain administrator API keys, reset admin passwords, and achieve SYSTEM level command execution on Windows servers. Halo has released updates and detailed indicators of compromise to help organizations secure their servers.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Halo",
+    "Huntress"
+  ],
+  "affectedIndustries": [
+    "Information Technology",
+    "Professional Services"
+  ],
+  "keyTakeaways": [
+    "Halo2Shell affects unpatched self-hosted HaloPSA servers allowing privilege escalation and remote execution.",
+    "Attackers can obtain admin API keys and reset passwords via unauthenticated requests.",
+    "Users should update to versions 2.250.115 (stable) or 2.264.9 (beta) and review database permissions."
+  ],
+  "tags": [
+    "HaloPSA",
+    "Halo2Shell",
+    "Zero-Day",
+    "RCE"
+  ],
+  "recordType": "article",
+  "id": "ART-456897B971",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "publishedAt": "2026-12-29T04:18:04Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T04:18:04Z",
+  "lastUpdatedAt": "2026-12-29T08:09:34.381682Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--456897b971.json"
+}

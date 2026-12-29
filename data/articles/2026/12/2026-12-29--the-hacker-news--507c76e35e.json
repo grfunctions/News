@@ -1,0 +1,40 @@
+{
+  "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+  "category": "research",
+  "summary": "This article explores the evolution of artificial intelligence in cybersecurity, moving from task-based agents that execute isolated commands to goal-oriented autonomous bots capable of managing end-to-end incident response, vulnerability patching, and threat hunting missions.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [
+    "Information Technology",
+    "Cybersecurity"
+  ],
+  "keyTakeaways": [
+    "Task-based AI agents operate at human speed due to necessary manual orchestration between steps.",
+    "Goal-oriented AI systems can autonomously plan, coordinate, and execute comprehensive security missions while adhering to pre-defined guardrails.",
+    "Adopting autonomous agents allows security engineers to focus on high-level decision making and policy definition."
+  ],
+  "tags": [
+    "AI",
+    "Automation",
+    "Cyber Defense",
+    "Security Operations"
+  ],
+  "recordType": "article",
+  "id": "ART-507C76E35E",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "publishedAt": "2026-12-29T03:18:00Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T03:18:00Z",
+  "lastUpdatedAt": "2026-12-29T08:09:34.381936Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--507c76e35e.json"
+}

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-29T07:03:44.675346Z",
+  "generatedAt": "2026-12-29T08:09:34.382521Z",
   "entries": [
     {
       "id": "ART-E7B7152FC3",
@@ -202,24 +202,6 @@
       "publishedAt": "2026-12-28T17:00:39Z",
       "lastUpdatedAt": "2026-12-28T18:34:40.464403Z",
       "path": "data/articles/2026/12/2026-12-28--the-hacker-news--38d99e058a.json"
-    },
-    {
-      "id": "CVE-2026-145459",
-      "recordType": "cve",
-      "title": "Apple MobileBackup Arbitrary Code Execution",
-      "severity": "HIGH",
-      "cvssScore": 7.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-28T17:00:39Z",
-      "lastUpdatedAt": "2026-12-28T18:34:40.463740Z",
-      "path": "data/cves/2026/CVE-2026-145459.json"
     },
     {
       "id": "ART-F414ADCDDE",

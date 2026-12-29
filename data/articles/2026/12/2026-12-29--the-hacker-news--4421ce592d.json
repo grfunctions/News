@@ -1,0 +1,44 @@
+{
+  "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+  "category": "breach",
+  "summary": "Attackers compromised Ansible Galaxy, uploading malicious collections designed to execute code on registry servers and exfiltrate cloud environment variables, secrets, and users' GitHub OAuth tokens. RedHat temporarily took the platform offline to rotate credentials and investigate.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Red Hat",
+    "Ansible Galaxy",
+    "StepSecurity"
+  ],
+  "affectedIndustries": [
+    "Information Technology",
+    "Open Source Software"
+  ],
+  "keyTakeaways": [
+    "Ansible Galaxy was breached, leading to malicious collection uploads that queried registry databases for GitHub OAuth tokens.",
+    "Developers who signed into Galaxy using GitHub are advised to revoke authorization in their settings.",
+    "The attack executed via import worker documentation processes without infecting downstream user machines directly."
+  ],
+  "tags": [
+    "Ansible Galaxy",
+    "Supply Chain",
+    "GitHub OAuth",
+    "Red Hat"
+  ],
+  "recordType": "article",
+  "id": "ART-4421CE592D",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "publishedAt": "2026-12-29T03:17:05Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T03:17:05Z",
+  "lastUpdatedAt": "2026-12-29T08:09:34.382032Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--4421ce592d.json"
+}

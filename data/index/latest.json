@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T07:03:44.675346Z",
+  "generatedAt": "2026-12-29T08:09:34.382521Z",
   "retentionDays": 30,
   "counts": {
-    "total": 87,
-    "cves": 35,
-    "articles": 52
+    "total": 103,
+    "cves": 45,
+    "articles": 58
   },
   "days": [
     "2026-12-29",
@@ -12,6 +12,313 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-5E11EE035D",
+      "recordType": "article",
+      "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T07:00:55Z",
+      "lastUpdatedAt": "2026-12-29T08:09:34.382388Z",
+      "path": "data/articles/2026/12/2026-12-29--help-net-security--5e11ee035d.json"
+    },
+    {
+      "id": "ART-CD012C811F",
+      "recordType": "article",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "severity": null,
+      "cvssScore": null,
+      "category": "advisory",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:01:25Z",
+      "lastUpdatedAt": "2026-12-29T08:09:34.382125Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--cd012c811f.json"
+    },
+    {
+      "id": "ART-4421CE592D",
+      "recordType": "article",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:17:05Z",
+      "lastUpdatedAt": "2026-12-29T08:09:34.382032Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--4421ce592d.json"
+    },
+    {
+      "id": "ART-507C76E35E",
+      "recordType": "article",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:18:00Z",
+      "lastUpdatedAt": "2026-12-29T08:09:34.381936Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--507c76e35e.json"
+    },
+    {
+      "id": "ART-3BC5BD7CDF",
+      "recordType": "article",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T04:07:44Z",
+      "lastUpdatedAt": "2026-12-29T08:09:34.381833Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--3bc5bd7cdf.json"
+    },
+    {
+      "id": "ART-456897B971",
+      "recordType": "article",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "severity": null,
+      "cvssScore": null,
+      "category": "advisory",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T04:18:04Z",
+      "lastUpdatedAt": "2026-12-29T08:09:34.381682Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--456897b971.json"
+    },
+    {
+      "id": "CVE-2026-145459",
+      "recordType": "cve",
+      "title": "Apple MobileBackup Arbitrary Code Execution",
+      "severity": "HIGH",
+      "cvssScore": 7.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-28T17:00:39Z",
+      "lastUpdatedAt": "2026-12-29T08:09:34.380608Z",
+      "path": "data/cves/2026/CVE-2026-145459.json"
+    },
+    {
+      "id": "CVE-2026-8496",
+      "recordType": "cve",
+      "title": "SOGo Zero-Click Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:01:25Z",
+      "lastUpdatedAt": "2026-12-29T08:09:33.088343Z",
+      "path": "data/cves/2026/CVE-2026-8496.json"
+    },
+    {
+      "id": "CVE-2026-160955",
+      "recordType": "cve",
+      "title": "SOGo Path Traversal Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:01:25Z",
+      "lastUpdatedAt": "2026-12-29T08:09:33.088227Z",
+      "path": "data/cves/2026/CVE-2026-160955.json"
+    },
+    {
+      "id": "CVE-2026-160618",
+      "recordType": "cve",
+      "title": "PaperCut MF Arbitrary File Write Vulnerability",
+      "severity": "MEDIUM",
+      "cvssScore": 5.9,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T08:09:33.088143Z",
+      "path": "data/cves/2026/CVE-2026-160618.json"
+    },
+    {
+      "id": "CVE-2026-150054",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Weak Release Station Tokens",
+      "severity": "MEDIUM",
+      "cvssScore": 6.3,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T08:09:33.088058Z",
+      "path": "data/cves/2026/CVE-2026-150054.json"
+    },
+    {
+      "id": "CVE-2026-160617",
+      "recordType": "cve",
+      "title": "PaperCut MF Sensitive Settings Read Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T08:09:33.087972Z",
+      "path": "data/cves/2026/CVE-2026-160617.json"
+    },
+    {
+      "id": "CVE-2026-160616",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Low-Privilege API Configuration Change",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T08:09:33.087885Z",
+      "path": "data/cves/2026/CVE-2026-160616.json"
+    },
+    {
+      "id": "CVE-2026-160621",
+      "recordType": "cve",
+      "title": "PaperCut MF Card Number Conversion Script Code Execution",
+      "severity": "HIGH",
+      "cvssScore": 7.5,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T08:09:33.087791Z",
+      "path": "data/cves/2026/CVE-2026-160621.json"
+    },
+    {
+      "id": "CVE-2026-160620",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Username Normalization Privilege Escalation",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T08:09:33.087690Z",
+      "path": "data/cves/2026/CVE-2026-160620.json"
+    },
+    {
+      "id": "CVE-2026-160619",
+      "recordType": "cve",
+      "title": "PaperCut MF Java Deserialization RCE Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T08:09:33.087559Z",
+      "path": "data/cves/2026/CVE-2026-160619.json"
+    },
+    {
+      "id": "CVE-2026-90436",
+      "recordType": "cve",
+      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T03:48:40Z",
+      "lastUpdatedAt": "2026-12-29T08:09:33.087183Z",
+      "path": "data/cves/2026/CVE-2026-90436.json"
+    },
     {
       "id": "ART-B1BABCE0BE",
       "recordType": "article",
@@ -302,24 +609,6 @@
       "publishedAt": "2026-12-28T17:00:39Z",
       "lastUpdatedAt": "2026-12-28T18:34:40.464403Z",
       "path": "data/articles/2026/12/2026-12-28--the-hacker-news--38d99e058a.json"
-    },
-    {
-      "id": "CVE-2026-145459",
-      "recordType": "cve",
-      "title": "Apple MobileBackup Arbitrary Code Execution",
-      "severity": "HIGH",
-      "cvssScore": 7.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-28T17:00:39Z",
-      "lastUpdatedAt": "2026-12-28T18:34:40.463740Z",
-      "path": "data/cves/2026/CVE-2026-145459.json"
     },
     {
       "id": "ART-F414ADCDDE",
