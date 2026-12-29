@@ -1,13 +1,13 @@
 {
   "windowHours": 1,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T19:42:19.158183Z",
-  "windowStart": "2026-12-29T18:42:19.158183Z",
-  "windowEnd": "2026-12-29T19:42:19.158183Z",
+  "generatedAt": "2026-12-29T20:36:13.752726Z",
+  "windowStart": "2026-12-29T19:36:13.752726Z",
+  "windowEnd": "2026-12-29T20:36:13.752726Z",
   "counts": {
-    "total": 6,
+    "total": 7,
     "cves": 5,
-    "articles": 1
+    "articles": 2
   },
   "cves": [
     {
@@ -290,6 +290,46 @@
     }
   ],
   "articles": [
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "category": "breach",
+      "summary": "Citrix warned that attackers breached its Endpoint Management (CEM) cloud service on Christmas Eve using an Apache Axis vulnerability (CVE-2026-90436), stealing credentials, API keys, and sensitive customer data.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Citrix"
+      ],
+      "affectedIndustries": [
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Citrix Endpoint Management cloud service was breached on Christmas Eve.",
+        "Attackers stole API keys, credentials, and customer mobile management data.",
+        "Customers are urged to rotate API keys, access tokens, and certificates."
+      ],
+      "tags": [
+        "Citrix",
+        "Data Breach",
+        "Cloud Security"
+      ],
+      "recordType": "article",
+      "id": "ART-E19CCFCF9C",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Citrix discloses breach, urges customers to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+          "publishedAt": "2026-12-29T08:14:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T08:14:58Z",
+      "lastUpdatedAt": "2026-12-29T20:36:13.752339Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--e19ccfcf9c.json"
+    },
     {
       "title": "Hidden Claude Code data collector used on less than 10% of users",
       "category": "general",

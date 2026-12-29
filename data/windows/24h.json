@@ -1,9 +1,9 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T19:42:19.158183Z",
-  "windowStart": "2026-12-28T19:42:19.158183Z",
-  "windowEnd": "2026-12-29T19:42:19.158183Z",
+  "generatedAt": "2026-12-29T20:36:13.752726Z",
+  "windowStart": "2026-12-28T20:36:13.752726Z",
+  "windowEnd": "2026-12-29T20:36:13.752726Z",
   "counts": {
     "total": 67,
     "cves": 31,
@@ -2051,6 +2051,46 @@
   ],
   "articles": [
     {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "category": "breach",
+      "summary": "Citrix warned that attackers breached its Endpoint Management (CEM) cloud service on Christmas Eve using an Apache Axis vulnerability (CVE-2026-90436), stealing credentials, API keys, and sensitive customer data.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Citrix"
+      ],
+      "affectedIndustries": [
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Citrix Endpoint Management cloud service was breached on Christmas Eve.",
+        "Attackers stole API keys, credentials, and customer mobile management data.",
+        "Customers are urged to rotate API keys, access tokens, and certificates."
+      ],
+      "tags": [
+        "Citrix",
+        "Data Breach",
+        "Cloud Security"
+      ],
+      "recordType": "article",
+      "id": "ART-E19CCFCF9C",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Citrix discloses breach, urges customers to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+          "publishedAt": "2026-12-29T08:14:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T08:14:58Z",
+      "lastUpdatedAt": "2026-12-29T20:36:13.752339Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--e19ccfcf9c.json"
+    },
+    {
       "title": "Hidden Claude Code data collector used on less than 10% of users",
       "category": "general",
       "summary": "Anthropic confirmed the removal of a device-fingerprinting mechanism named Umber Finch from Claude Desktop and mobile apps, which was used in a fraud-prevention test. The data collector gathered extensive device, hardware, and network details without authorization from a subset of users, leading to privacy backlash.",
@@ -3556,50 +3596,6 @@
       "publishedAt": "2026-12-28T21:37:41Z",
       "lastUpdatedAt": "2026-12-28T22:28:55.771362Z",
       "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--fe0500f066.json"
-    },
-    {
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "category": "advisory",
-      "summary": "HaloPSA is urging self-hosted customers to take their instances offline and apply patches following active exploitation of a zero-day vulnerability dubbed Halo2Shell. The unauthenticated remote code execution flaw allows attackers to bypass authentication, create admin API keys, and elevate permissions to SYSTEM level. The vendor temporarily shut down its hosted platform globally to deploy web application firewall mitigations and patches.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Halo",
-        "HaloPSA"
-      ],
-      "affectedIndustries": [
-        "Information Technology",
-        "Managed Service Providers"
-      ],
-      "keyTakeaways": [
-        "Halo2Shell zero-day vulnerability allows unauthenticated RCE and SYSTEM level privileges.",
-        "Self-hosted HaloPSA customers are urged to take instances offline and apply standard patches.",
-        "Active exploitation attempts have been observed in the wild targeting unpatched endpoints."
-      ],
-      "tags": [
-        "HaloPSA",
-        "Halo2Shell",
-        "Zero-Day",
-        "RCE",
-        "MSP"
-      ],
-      "recordType": "article",
-      "id": "ART-88D1867898",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-          "publishedAt": "2026-12-28T19:59:35Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T19:59:35Z",
-      "lastUpdatedAt": "2026-12-28T20:27:40.161169Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--88d1867898.json"
     }
   ]
 }

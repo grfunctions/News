@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T19:42:19.158183Z",
+  "generatedAt": "2026-12-29T20:36:13.752726Z",
   "retentionDays": 30,
   "counts": {
-    "total": 138,
+    "total": 139,
     "cves": 59,
-    "articles": 79
+    "articles": 80
   },
   "days": [
     "2026-12-29",
@@ -12,6 +12,24 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-E19CCFCF9C",
+      "recordType": "article",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T08:14:58Z",
+      "lastUpdatedAt": "2026-12-29T20:36:13.752339Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--e19ccfcf9c.json"
+    },
     {
       "id": "ART-EAF74871C5",
       "recordType": "article",
