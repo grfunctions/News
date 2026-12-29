@@ -1,0 +1,43 @@
+{
+  "title": "Red Hat Investigating Ansible Galaxy Hack",
+  "category": "breach",
+  "summary": "Red Hat is investigating a security breach affecting Ansible Galaxy after threat actors exploited a zero-day vulnerability. The incident exposed API tokens, GitHub user tokens, database passwords, and AWS key pairs.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Red Hat",
+    "Ansible Galaxy"
+  ],
+  "affectedIndustries": [
+    "Software Development",
+    "Open Source"
+  ],
+  "keyTakeaways": [
+    "Ansible Galaxy went offline following a zero-day intrusion discovered by security firm Lava.",
+    "Attackers obtained Galaxy administrator credentials and various API tokens.",
+    "Users are urged to review collections downloaded since December 7 for potential compromises."
+  ],
+  "tags": [
+    "Red Hat",
+    "Ansible Galaxy",
+    "Zero-Day",
+    "Supply Chain"
+  ],
+  "recordType": "article",
+  "id": "ART-06BB7BD258",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "publishedAt": "2026-12-29T13:00:19Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T13:00:19Z",
+  "lastUpdatedAt": "2026-12-29T13:52:10.649472Z",
+  "path": "data/articles/2026/12/2026-12-29--securityweek--06bb7bd258.json"
+}

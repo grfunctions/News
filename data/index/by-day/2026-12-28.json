@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-29T12:43:19.225127Z",
+  "generatedAt": "2026-12-29T13:52:10.649798Z",
   "entries": [
     {
       "id": "ART-E7B7152FC3",
@@ -73,42 +73,6 @@
       "publishedAt": "2026-12-28T19:59:35Z",
       "lastUpdatedAt": "2026-12-28T20:27:40.161169Z",
       "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--88d1867898.json"
-    },
-    {
-      "id": "CVE-2026-155261",
-      "recordType": "cve",
-      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-28T20:27:40.160912Z",
-      "path": "data/cves/2026/CVE-2026-155261.json"
-    },
-    {
-      "id": "CVE-2026-139968",
-      "recordType": "cve",
-      "title": "Six Apart Movable Type Code Injection Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-28T20:27:40.160610Z",
-      "path": "data/cves/2026/CVE-2026-139968.json"
     },
     {
       "id": "ART-38D99E058A",

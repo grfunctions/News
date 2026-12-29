@@ -1,0 +1,43 @@
+{
+  "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+  "category": "breach",
+  "summary": "Halo disclosed limited active exploitation of a zero-day vulnerability known as 'Halo2Shell' affecting unpatched self-hosted HaloPSA servers. The flaw allows unauthenticated attackers to acquire administrator API keys, reset admin passwords, and execute commands on underlying Windows servers.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Halo",
+    "Huntress"
+  ],
+  "affectedIndustries": [
+    "Information Technology",
+    "Managed Services"
+  ],
+  "keyTakeaways": [
+    "Halo2Shell grants administrator access and command execution on self-hosted HaloPSA instances.",
+    "Hosted instances were quickly patched and brought back online by the vendor.",
+    "Self-hosted users are urged to update to version 2.250.115 (stable) or 2.264.9 (beta) and review audit logs and SQL permissions."
+  ],
+  "tags": [
+    "HaloPSA",
+    "Halo2Shell",
+    "Zero-Day",
+    "Active Exploitation"
+  ],
+  "recordType": "article",
+  "id": "ART-DE7AF41A05",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "publishedAt": "2026-12-29T12:46:39Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T12:46:39Z",
+  "lastUpdatedAt": "2026-12-29T13:52:10.648930Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--de7af41a05.json"
+}

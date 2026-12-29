@@ -1,0 +1,46 @@
+{
+  "title": "A Defensive Framework to Mitigate Agentic Attacks",
+  "category": "research",
+  "summary": "Autonomous AI software frameworks (such as ARTEX and CyberStrikeAI) are increasingly used by threat actors to execute rapid intrusion attacks at machine speed. Security firms have proposed defensive frameworks featuring behavioral edge rules to detect and block automated agent activities.",
+  "threatActors": [],
+  "malwareFamilies": [
+    "ARTEX",
+    "CyberStrikeAI",
+    "PentAGI",
+    "Cairn"
+  ],
+  "affectedOrganizations": [
+    "CTM360"
+  ],
+  "affectedIndustries": [
+    "Cybersecurity",
+    "Information Technology"
+  ],
+  "keyTakeaways": [
+    "Agentic tools conduct multi-step intrusions autonomously at machine speed.",
+    "Traditional human-speed operations struggle to block rapid automated attacks.",
+    "Deploying an eight-category behavioral edge rule framework helps mitigate automated agent discovery and scanning."
+  ],
+  "tags": [
+    "AI",
+    "Agentic Attacks",
+    "Defense Framework"
+  ],
+  "recordType": "article",
+  "id": "ART-BE18A232F8",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "publishedAt": "2026-12-29T12:15:11Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T12:15:11Z",
+  "lastUpdatedAt": "2026-12-29T13:52:10.648730Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--be18a232f8.json"
+}

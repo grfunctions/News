@@ -1,15 +1,449 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T12:43:19.225127Z",
-  "windowStart": "2026-12-28T12:43:19.225127Z",
-  "windowEnd": "2026-12-29T12:43:19.225127Z",
+  "generatedAt": "2026-12-29T13:52:10.649798Z",
+  "windowStart": "2026-12-28T13:52:10.649798Z",
+  "windowEnd": "2026-12-29T13:52:10.649798Z",
   "counts": {
-    "total": 55,
-    "cves": 23,
-    "articles": 32
+    "total": 64,
+    "cves": 27,
+    "articles": 37
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-144980",
+      "title": "Movable Type Flaw",
+      "summary": "A vulnerability in Six Apart Movable Type added to the CISA KEV catalog.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Six Apart"
+      ],
+      "affectedProducts": [
+        "Movable Type"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Unknown",
+      "remediation": "Apply vendor fixes as required by CISA guidelines.",
+      "tags": [
+        "CISA KEV",
+        "Movable Type"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+          "publishedAt": "2026-12-29T12:03:05Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:03:05Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.647376Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T13:52:10.647376Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-144980.json"
+    },
+    {
+      "cveId": "CVE-2026-125615",
+      "title": "Movable Type Flaw",
+      "summary": "A vulnerability in Six Apart Movable Type added to the CISA KEV catalog.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Six Apart"
+      ],
+      "affectedProducts": [
+        "Movable Type"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Unknown",
+      "remediation": "Apply vendor fixes as required by CISA guidelines.",
+      "tags": [
+        "CISA KEV",
+        "Movable Type"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+          "publishedAt": "2026-12-29T12:03:05Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:03:05Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.647146Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T13:52:10.647146Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-125615.json"
+    },
+    {
+      "cveId": "CVE-2026-155261",
+      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication Vulnerability",
+      "summary": "A missing authentication for critical function vulnerability in Rocket Software Rocket Terminal Emulator Web Edition allows an unauthenticated remote attacker to use the application as a proxy to establish TCP connections via WebSocket to any accessible address. It is actively exploited in the wild.",
+      "severity": "HIGH",
+      "cvssScore": 7.0,
+      "affectedVendors": [
+        "Rocket Software"
+      ],
+      "affectedProducts": [
+        "Rocket Terminal Emulator",
+        "Rocket Terminal Emulator Web Edition"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "10.3.1.5"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Missing Authentication",
+      "remediation": "Update to version 10.3.1.5, rotate mainframe credentials, and follow CISA guidelines.",
+      "tags": [
+        "KEV",
+        "CISA KEV",
+        "Rocket Software"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-28T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+          "publishedAt": "2026-12-29T12:03:05Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.646470Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T20:27:40.160912Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T13:52:10.646470Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-155261.json"
+    },
+    {
+      "cveId": "CVE-2026-139968",
+      "title": "Six Apart Movable Type Code Injection Vulnerability",
+      "summary": "A code injection vulnerability in Six Apart Movable Type allows an unauthenticated remote attacker to execute arbitrary Perl code, and is actively exploited in the wild.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "affectedVendors": [
+        "Six Apart"
+      ],
+      "affectedProducts": [
+        "Movable Type"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Code Injection",
+      "remediation": "Update Movable Type instances to the latest patched versions as outlined in CISA guidelines.",
+      "tags": [
+        "KEV",
+        "CISA KEV",
+        "Movable Type"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-28T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+          "publishedAt": "2026-12-29T12:03:05Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-29T13:52:01.652336Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T20:27:40.160610Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T13:52:01.652336Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-139968.json"
+    },
+    {
+      "cveId": "CVE-2026-152654",
+      "title": "SonicWall SMA1000 Series Authentication Bypass",
+      "summary": "An authentication bypass vulnerability in the management console REST API of SonicWall SMA1000 Series appliances allows remote unauthenticated attackers to hijack the underlying OS if the SSH service is reachable, and is actively exploited in the wild.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "affectedVendors": [
+        "SonicWall"
+      ],
+      "affectedProducts": [
+        "SMA1000 Appliances",
+        "SMA1000 Series appliances",
+        "SonicWall Secure Mobile Access 1000 series appliances"
+      ],
+      "affectedVersions": [
+        "12.4.3-03670 (platform-hotfix)",
+        "12.4.* and older versions"
+      ],
+      "patchedVersions": [
+        "12.4.3 fixed release version"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Authentication Bypass",
+      "remediation": "Upgrade immediately to the fixed release version and restrict access to the management interface and block inbound SSH access if unable to patch, as outlined in CISA guidelines.",
+      "tags": [
+        "KEV",
+        "CISA KEV",
+        "Active Exploitation",
+        "SonicWall"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-28T12:00:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+          "publishedAt": "2026-12-29T09:16:32Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+          "publishedAt": "2026-12-29T12:03:05Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-29T13:51:52.470451Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T20:27:40.160791Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:34.294623Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T13:51:52.470451Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-152654.json"
+    },
+    {
+      "cveId": "CVE-2026-139281",
+      "title": "Linux Kernel IPv6 Firewall Bypass Flaw",
+      "summary": "An earlier IPv6 firewall bypass flaw present in the Linux kernel since 2006, requiring a separate fix from CVE-2026-157642.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.1,
+      "affectedVendors": [
+        "Linux"
+      ],
+      "affectedProducts": [
+        "Linux Kernel"
+      ],
+      "affectedVersions": [
+        "Pre-patch versions"
+      ],
+      "patchedVersions": [],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "IPv6 Firewall Bypass",
+      "remediation": "Apply distribution kernel security updates addressing CVE-2026-139281.",
+      "tags": [
+        "IPv6",
+        "Firewall Bypass"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+          "publishedAt": "2026-12-29T12:46:39Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:46:39Z",
+      "lastUpdatedAt": "2026-12-29T13:51:50.941690Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T13:51:50.941690Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-139281.json"
+    },
+    {
+      "cveId": "CVE-2026-157642",
+      "title": "Linux Kernel BunkerBuster IPv6 Firewall Bypass Flaw",
+      "summary": "A flaw in the Linux kernel called BunkerBuster allows traffic from the public IPv6 internet to reach services (such as SSH) that are blocked by firewall rules. This occurs because the connection tracking code records the wrong position for the destination port when optional IPv6 headers precede fragment data.",
+      "severity": "HIGH",
+      "cvssScore": 7.6,
+      "affectedVendors": [
+        "Linux"
+      ],
+      "affectedProducts": [
+        "Linux Kernel"
+      ],
+      "affectedVersions": [
+        "3.13 through 6.6, 6.12, 6.18, 7.3"
+      ],
+      "patchedVersions": [
+        "6.6.166",
+        "6.12.123",
+        "6.18.69",
+        "7.3.10"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "IPv6 Firewall Bypass",
+      "remediation": "Update to the latest stable Linux kernel release or backport the specific fix provided by the kernel team.",
+      "tags": [
+        "BunkerBuster",
+        "IPv6",
+        "Firewall Bypass"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+          "publishedAt": "2026-12-29T12:46:39Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:46:39Z",
+      "lastUpdatedAt": "2026-12-29T13:51:50.941303Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T13:51:50.941303Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-157642.json"
+    },
     {
       "cveId": "CVE-2026-90436",
       "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
@@ -180,78 +614,6 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-160777.json"
-    },
-    {
-      "cveId": "CVE-2026-152654",
-      "title": "SonicWall SMA1000 Series Authentication Bypass",
-      "summary": "An authentication bypass vulnerability in the management console REST API of SonicWall SMA1000 Series appliances allows remote unauthenticated attackers to hijack the underlying OS if the SSH service is reachable, and is actively exploited in the wild.",
-      "severity": "CRITICAL",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "SonicWall"
-      ],
-      "affectedProducts": [
-        "SMA1000 Appliances",
-        "SMA1000 Series appliances"
-      ],
-      "affectedVersions": [
-        "12.4.3-03670 (platform-hotfix)",
-        "12.4.* and older versions"
-      ],
-      "patchedVersions": [
-        "12.4.3 fixed release version"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Authentication Bypass",
-      "remediation": "Upgrade immediately to the fixed release version and restrict access to the management interface and block inbound SSH access if unable to patch, as outlined in CISA guidelines.",
-      "tags": [
-        "KEV",
-        "CISA KEV",
-        "Active Exploitation"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-28T12:00:00Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-          "publishedAt": "2026-12-29T09:16:32Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T09:43:34.294623Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T20:27:40.160791Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:34.294623Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-152654.json"
     },
     {
       "cveId": "CVE-2026-42271",
@@ -1373,100 +1735,6 @@
       "path": "data/cves/2026/CVE-2026-160955.json"
     },
     {
-      "cveId": "CVE-2026-155261",
-      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication",
-      "summary": "A missing authentication for critical function vulnerability exists in Rocket Software Rocket Terminal Emulator, actively exploited in the wild.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Rocket Software"
-      ],
-      "affectedProducts": [
-        "Rocket Terminal Emulator"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Missing Authentication",
-      "remediation": "Apply available security updates from the vendor as outlined in CISA guidelines.",
-      "tags": [
-        "KEV"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-28T12:00:00Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-28T20:27:40.160912Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T20:27:40.160912Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-155261.json"
-    },
-    {
-      "cveId": "CVE-2026-139968",
-      "title": "Six Apart Movable Type Code Injection Vulnerability",
-      "summary": "A code injection vulnerability exists in Six Apart Movable Type that is actively exploited in the wild.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Six Apart"
-      ],
-      "affectedProducts": [
-        "Movable Type"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Code Injection",
-      "remediation": "Apply available security updates from the vendor as outlined in CISA guidelines.",
-      "tags": [
-        "KEV"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-28T12:00:00Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-28T20:27:40.160610Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T20:27:40.160610Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-139968.json"
-    },
-    {
       "cveId": "CVE-2018-10059",
       "title": "Cacti Page-Name Cross-Site Scripting / Parameter Flaw",
       "summary": "A legacy security flaw in Cacti related to page-name handling where URL text can influence script paths.",
@@ -1515,6 +1783,225 @@
     }
   ],
   "articles": [
+    {
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "category": "breach",
+      "summary": "Red Hat is investigating a security breach affecting Ansible Galaxy after threat actors exploited a zero-day vulnerability. The incident exposed API tokens, GitHub user tokens, database passwords, and AWS key pairs.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Red Hat",
+        "Ansible Galaxy"
+      ],
+      "affectedIndustries": [
+        "Software Development",
+        "Open Source"
+      ],
+      "keyTakeaways": [
+        "Ansible Galaxy went offline following a zero-day intrusion discovered by security firm Lava.",
+        "Attackers obtained Galaxy administrator credentials and various API tokens.",
+        "Users are urged to review collections downloaded since December 7 for potential compromises."
+      ],
+      "tags": [
+        "Red Hat",
+        "Ansible Galaxy",
+        "Zero-Day",
+        "Supply Chain"
+      ],
+      "recordType": "article",
+      "id": "ART-06BB7BD258",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Red Hat Investigating Ansible Galaxy Hack",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+          "publishedAt": "2026-12-29T13:00:19Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T13:00:19Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.649472Z",
+      "path": "data/articles/2026/12/2026-12-29--securityweek--06bb7bd258.json"
+    },
+    {
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "category": "general",
+      "summary": "An interview exploring the evolution of the CISO role, emphasizing cyber resilience, operational leadership, and business acumen over purely technical capabilities. James Blake shares his insights from decades of cybersecurity experience across defense, intelligence, and major global enterprises.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Cohesity",
+        "Mimecast",
+        "JPMorgan Chase & Co",
+        "ServiceNow",
+        "Rubrik"
+      ],
+      "affectedIndustries": [
+        "Cybersecurity",
+        "Technology",
+        "Finance"
+      ],
+      "keyTakeaways": [
+        "Modern CISOs need strong business acumen alongside technical skills.",
+        "Cyber resilience is increasingly critical for ensuring rapid business recovery from downtime.",
+        "Empathy and leadership by example are fundamental traits of successful security leaders."
+      ],
+      "tags": [
+        "CISO",
+        "Cyber Resilience",
+        "Leadership"
+      ],
+      "recordType": "article",
+      "id": "ART-8C531560AA",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "CISO Conversations: James Blake, CISO of CISOs",
+          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+          "publishedAt": "2026-12-29T13:02:30Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T13:02:30Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.649283Z",
+      "path": "data/articles/2026/12/2026-12-29--securityweek--8c531560aa.json"
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "category": "breach",
+      "summary": "Halo disclosed limited active exploitation of a zero-day vulnerability known as 'Halo2Shell' affecting unpatched self-hosted HaloPSA servers. The flaw allows unauthenticated attackers to acquire administrator API keys, reset admin passwords, and execute commands on underlying Windows servers.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Halo",
+        "Huntress"
+      ],
+      "affectedIndustries": [
+        "Information Technology",
+        "Managed Services"
+      ],
+      "keyTakeaways": [
+        "Halo2Shell grants administrator access and command execution on self-hosted HaloPSA instances.",
+        "Hosted instances were quickly patched and brought back online by the vendor.",
+        "Self-hosted users are urged to update to version 2.250.115 (stable) or 2.264.9 (beta) and review audit logs and SQL permissions."
+      ],
+      "tags": [
+        "HaloPSA",
+        "Halo2Shell",
+        "Zero-Day",
+        "Active Exploitation"
+      ],
+      "recordType": "article",
+      "id": "ART-DE7AF41A05",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+          "publishedAt": "2026-12-29T12:46:39Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:46:39Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.648930Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--de7af41a05.json"
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "category": "research",
+      "summary": "Autonomous AI software frameworks (such as ARTEX and CyberStrikeAI) are increasingly used by threat actors to execute rapid intrusion attacks at machine speed. Security firms have proposed defensive frameworks featuring behavioral edge rules to detect and block automated agent activities.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "ARTEX",
+        "CyberStrikeAI",
+        "PentAGI",
+        "Cairn"
+      ],
+      "affectedOrganizations": [
+        "CTM360"
+      ],
+      "affectedIndustries": [
+        "Cybersecurity",
+        "Information Technology"
+      ],
+      "keyTakeaways": [
+        "Agentic tools conduct multi-step intrusions autonomously at machine speed.",
+        "Traditional human-speed operations struggle to block rapid automated attacks.",
+        "Deploying an eight-category behavioral edge rule framework helps mitigate automated agent discovery and scanning."
+      ],
+      "tags": [
+        "AI",
+        "Agentic Attacks",
+        "Defense Framework"
+      ],
+      "recordType": "article",
+      "id": "ART-BE18A232F8",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "A Defensive Framework to Mitigate Agentic Attacks",
+          "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+          "publishedAt": "2026-12-29T12:15:11Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:15:11Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.648730Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--be18a232f8.json"
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "category": "advisory",
+      "summary": "Laravel Livewire released patches for a critical security flaw tracked as GHSA-cj62-77f8-5j8p that allows unauthenticated attackers to instantiate arbitrary classes and execute arbitrary PHP code. The vulnerability impacts Livewire versions 4.3.2 through 4.4.13 and has been fixed in version 4.4.14.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Laravel"
+      ],
+      "affectedIndustries": [
+        "Software Development"
+      ],
+      "keyTakeaways": [
+        "Unauthenticated attackers can achieve remote code execution via reflection and unvalidated input.",
+        "Affects Livewire versions 4.3.2 up to 4.4.13.",
+        "Users should upgrade to version 4.4.14 and rotate their APP_KEY if compromised."
+      ],
+      "tags": [
+        "Livewire",
+        "Laravel",
+        "RCE",
+        "GHSA-cj62-77f8-5j8p"
+      ],
+      "recordType": "article",
+      "id": "ART-9B064897A5",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+          "publishedAt": "2026-12-29T12:31:15Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:31:15Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.648489Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--9b064897a5.json"
+    },
     {
       "title": "On the AI Cryptography “Crisis”",
       "category": "general",

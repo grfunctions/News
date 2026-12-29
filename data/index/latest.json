@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T12:43:19.225127Z",
+  "generatedAt": "2026-12-29T13:52:10.649798Z",
   "retentionDays": 30,
   "counts": {
-    "total": 115,
-    "cves": 50,
-    "articles": 65
+    "total": 124,
+    "cves": 54,
+    "articles": 70
   },
   "days": [
     "2026-12-29",
@@ -12,6 +12,226 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-06BB7BD258",
+      "recordType": "article",
+      "title": "Red Hat Investigating Ansible Galaxy Hack",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T13:00:19Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.649472Z",
+      "path": "data/articles/2026/12/2026-12-29--securityweek--06bb7bd258.json"
+    },
+    {
+      "id": "ART-8C531560AA",
+      "recordType": "article",
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T13:02:30Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.649283Z",
+      "path": "data/articles/2026/12/2026-12-29--securityweek--8c531560aa.json"
+    },
+    {
+      "id": "ART-DE7AF41A05",
+      "recordType": "article",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:46:39Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.648930Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--de7af41a05.json"
+    },
+    {
+      "id": "ART-BE18A232F8",
+      "recordType": "article",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:15:11Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.648730Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--be18a232f8.json"
+    },
+    {
+      "id": "ART-9B064897A5",
+      "recordType": "article",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "severity": null,
+      "cvssScore": null,
+      "category": "advisory",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:31:15Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.648489Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--9b064897a5.json"
+    },
+    {
+      "id": "CVE-2026-144980",
+      "recordType": "cve",
+      "title": "Movable Type Flaw",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:03:05Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.647376Z",
+      "path": "data/cves/2026/CVE-2026-144980.json"
+    },
+    {
+      "id": "CVE-2026-125615",
+      "recordType": "cve",
+      "title": "Movable Type Flaw",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:03:05Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.647146Z",
+      "path": "data/cves/2026/CVE-2026-125615.json"
+    },
+    {
+      "id": "CVE-2026-155261",
+      "recordType": "cve",
+      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 7.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-29T13:52:10.646470Z",
+      "path": "data/cves/2026/CVE-2026-155261.json"
+    },
+    {
+      "id": "CVE-2026-139968",
+      "recordType": "cve",
+      "title": "Six Apart Movable Type Code Injection Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-29T13:52:01.652336Z",
+      "path": "data/cves/2026/CVE-2026-139968.json"
+    },
+    {
+      "id": "CVE-2026-152654",
+      "recordType": "cve",
+      "title": "SonicWall SMA1000 Series Authentication Bypass",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "BleepingComputer",
+        "The Hacker News"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-29T13:51:52.470451Z",
+      "path": "data/cves/2026/CVE-2026-152654.json"
+    },
+    {
+      "id": "CVE-2026-139281",
+      "recordType": "cve",
+      "title": "Linux Kernel IPv6 Firewall Bypass Flaw",
+      "severity": "CRITICAL",
+      "cvssScore": 9.1,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:46:39Z",
+      "lastUpdatedAt": "2026-12-29T13:51:50.941690Z",
+      "path": "data/cves/2026/CVE-2026-139281.json"
+    },
+    {
+      "id": "CVE-2026-157642",
+      "recordType": "cve",
+      "title": "Linux Kernel BunkerBuster IPv6 Firewall Bypass Flaw",
+      "severity": "HIGH",
+      "cvssScore": 7.6,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:46:39Z",
+      "lastUpdatedAt": "2026-12-29T13:51:50.941303Z",
+      "path": "data/cves/2026/CVE-2026-157642.json"
+    },
     {
       "id": "ART-83A02A9851",
       "recordType": "article",
@@ -176,25 +396,6 @@
       "publishedAt": "2026-12-29T07:50:25Z",
       "lastUpdatedAt": "2026-12-29T09:43:34.295528Z",
       "path": "data/articles/2026/12/2026-12-29--the-hacker-news--342f779467.json"
-    },
-    {
-      "id": "CVE-2026-152654",
-      "recordType": "cve",
-      "title": "SonicWall SMA1000 Series Authentication Bypass",
-      "severity": "CRITICAL",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories",
-        "BleepingComputer"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T09:43:34.294623Z",
-      "path": "data/cves/2026/CVE-2026-152654.json"
     },
     {
       "id": "CVE-2026-42271",
@@ -785,42 +986,6 @@
       "publishedAt": "2026-12-28T19:59:35Z",
       "lastUpdatedAt": "2026-12-28T20:27:40.161169Z",
       "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--88d1867898.json"
-    },
-    {
-      "id": "CVE-2026-155261",
-      "recordType": "cve",
-      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-28T20:27:40.160912Z",
-      "path": "data/cves/2026/CVE-2026-155261.json"
-    },
-    {
-      "id": "CVE-2026-139968",
-      "recordType": "cve",
-      "title": "Six Apart Movable Type Code Injection Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-28T20:27:40.160610Z",
-      "path": "data/cves/2026/CVE-2026-139968.json"
     },
     {
       "id": "ART-38D99E058A",

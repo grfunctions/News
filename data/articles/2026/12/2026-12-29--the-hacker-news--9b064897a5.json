@@ -1,0 +1,41 @@
+{
+  "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+  "category": "advisory",
+  "summary": "Laravel Livewire released patches for a critical security flaw tracked as GHSA-cj62-77f8-5j8p that allows unauthenticated attackers to instantiate arbitrary classes and execute arbitrary PHP code. The vulnerability impacts Livewire versions 4.3.2 through 4.4.13 and has been fixed in version 4.4.14.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Laravel"
+  ],
+  "affectedIndustries": [
+    "Software Development"
+  ],
+  "keyTakeaways": [
+    "Unauthenticated attackers can achieve remote code execution via reflection and unvalidated input.",
+    "Affects Livewire versions 4.3.2 up to 4.4.13.",
+    "Users should upgrade to version 4.4.14 and rotate their APP_KEY if compromised."
+  ],
+  "tags": [
+    "Livewire",
+    "Laravel",
+    "RCE",
+    "GHSA-cj62-77f8-5j8p"
+  ],
+  "recordType": "article",
+  "id": "ART-9B064897A5",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "publishedAt": "2026-12-29T12:31:15Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T12:31:15Z",
+  "lastUpdatedAt": "2026-12-29T13:52:10.648489Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--9b064897a5.json"
+}

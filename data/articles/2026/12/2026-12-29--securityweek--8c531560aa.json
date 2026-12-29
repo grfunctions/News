@@ -1,0 +1,46 @@
+{
+  "title": "CISO Conversations: James Blake, CISO of CISOs",
+  "category": "general",
+  "summary": "An interview exploring the evolution of the CISO role, emphasizing cyber resilience, operational leadership, and business acumen over purely technical capabilities. James Blake shares his insights from decades of cybersecurity experience across defense, intelligence, and major global enterprises.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Cohesity",
+    "Mimecast",
+    "JPMorgan Chase & Co",
+    "ServiceNow",
+    "Rubrik"
+  ],
+  "affectedIndustries": [
+    "Cybersecurity",
+    "Technology",
+    "Finance"
+  ],
+  "keyTakeaways": [
+    "Modern CISOs need strong business acumen alongside technical skills.",
+    "Cyber resilience is increasingly critical for ensuring rapid business recovery from downtime.",
+    "Empathy and leadership by example are fundamental traits of successful security leaders."
+  ],
+  "tags": [
+    "CISO",
+    "Cyber Resilience",
+    "Leadership"
+  ],
+  "recordType": "article",
+  "id": "ART-8C531560AA",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "CISO Conversations: James Blake, CISO of CISOs",
+      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+      "publishedAt": "2026-12-29T13:02:30Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T13:02:30Z",
+  "lastUpdatedAt": "2026-12-29T13:52:10.649283Z",
+  "path": "data/articles/2026/12/2026-12-29--securityweek--8c531560aa.json"
+}
