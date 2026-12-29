@@ -1,13 +1,13 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T16:41:12.902568Z",
-  "windowStart": "2026-12-28T16:41:12.902568Z",
-  "windowEnd": "2026-12-29T16:41:12.902568Z",
+  "generatedAt": "2026-12-29T17:36:53.351661Z",
+  "windowStart": "2026-12-28T17:36:53.351661Z",
+  "windowEnd": "2026-12-29T17:36:53.351661Z",
   "counts": {
-    "total": 63,
-    "cves": 27,
-    "articles": 36
+    "total": 59,
+    "cves": 26,
+    "articles": 33
   },
   "cves": [
     {
@@ -1750,56 +1750,140 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-160955.json"
-    },
+    }
+  ],
+  "articles": [
     {
-      "cveId": "CVE-2018-10059",
-      "title": "Cacti Page-Name Cross-Site Scripting / Parameter Flaw",
-      "summary": "A legacy security flaw in Cacti related to page-name handling where URL text can influence script paths.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Cacti"
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "category": "general",
+      "summary": "Anthropic removed an inactive device-fingerprinting mechanism named Umber Finch from its Claude Desktop and mobile apps following a privacy backlash. The module, which ran as part of a fraud-prevention test, collected extensive device and system hardware specifications from a subset of users.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "Umber Finch"
       ],
-      "affectedProducts": [
-        "Cacti"
+      "affectedOrganizations": [
+        "Anthropic"
       ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Path Traversal / Improper Input Handling",
-      "remediation": "Update Cacti and verify web server configurations.",
-      "tags": [],
-      "recordType": "cve",
+      "affectedIndustries": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "keyTakeaways": [
+        "Anthropic confirmed a data collection module named Umber Finch gathered device-fingerprinting data from a small percentage of users.",
+        "The feature was introduced to combat fake account registrations and service abuse.",
+        "Anthropic disabled the mechanism and is deleting all collected data, releasing updated versions to strip out the code."
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Privacy",
+        "Fingerprinting"
+      ],
+      "recordType": "article",
+      "id": "ART-2F3DFF4861",
       "sources": [
         {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-          "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-          "publishedAt": "2026-12-28T05:46:55Z"
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Hidden Claude Code data collector used on less than 10% of users",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+          "publishedAt": "2026-12-29T14:43:10Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-28T05:46:55Z",
-      "lastUpdatedAt": "2026-12-28T17:36:44.541687Z",
-      "changelog": [
+      "publishedAt": "2026-12-29T14:43:10Z",
+      "lastUpdatedAt": "2026-12-29T17:36:53.351295Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--2f3dff4861.json"
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "category": "breach",
+      "summary": "Google disclosed that a threat actor used compromised employee credentials to breach a cloud testing environment and steal source code from two Gemini 4 artificial intelligence models. Google confirmed there was no tampering or unauthorized access to customer data, while investigations continue with law enforcement.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Google",
+        "Alphabet"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "keyTakeaways": [
+        "Hackers stole source code for Gemini 4 Hydrogen and Gemini 4 Carbon models during a cloud testing environment breach.",
+        "The attack exploited an employee credential on December 24 and 25.",
+        "Google confirmed no customer or training data was accessed and models were not tampered with."
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Artificial Intelligence",
+        "Source Code Theft"
+      ],
+      "recordType": "article",
+      "id": "ART-61E898A4BA",
+      "sources": [
         {
-          "timestamp": "2026-12-28T17:36:44.541687Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+          "publishedAt": "2026-12-29T15:00:16Z"
         }
       ],
-      "path": "data/cves/2018/CVE-2018-10059.json"
-    }
-  ],
-  "articles": [
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T15:00:16Z",
+      "lastUpdatedAt": "2026-12-29T17:36:53.351138Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--61e898a4ba.json"
+    },
+    {
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "category": "breach",
+      "summary": "The State of Wyoming declared a state of emergency following multiple December cyberattacks that stole personal information from state employees and citizens. The incidents involved web server and application flaws, data center disruptions, and AI-assisted attacks targeting public sector infrastructure across more than 25 states. State officials are rebuilding applications on clean infrastructure and requiring comprehensive security evaluations.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "State of Wyoming",
+        "CGI",
+        "CrowdStrike"
+      ],
+      "affectedIndustries": [
+        "Government",
+        "Public Sector"
+      ],
+      "keyTakeaways": [
+        "Wyoming declared a state of emergency due to multiple cyberattacks compromising personal data.",
+        "Attacks involved server and application exploits, vendor compromises, and suspected AI assistance.",
+        "Over 30 state agencies underwent security remediation and system rebuilds."
+      ],
+      "tags": [
+        "State of Emergency",
+        "Government",
+        "Data Breach",
+        "Wyoming"
+      ],
+      "recordType": "article",
+      "id": "ART-2071950243",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Wyoming declares state of emergency after flood of cyberattacks",
+          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+          "publishedAt": "2026-12-29T16:32:43Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T16:32:43Z",
+      "lastUpdatedAt": "2026-12-29T17:36:53.350879Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--2071950243.json"
+    },
     {
       "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
       "category": "general",
@@ -3085,266 +3169,6 @@
       "publishedAt": "2026-12-28T17:00:39Z",
       "lastUpdatedAt": "2026-12-28T18:34:40.464403Z",
       "path": "data/articles/2026/12/2026-12-28--the-hacker-news--38d99e058a.json"
-    },
-    {
-      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
-      "category": "general",
-      "summary": "A year after Dark Reading's 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "Analyzed predictions made for the year 2026 in cybersecurity.",
-        "Evaluated which trends accelerated or stalled over the course of the year.",
-        "Examined the impact of artificial intelligence on fundamental cybersecurity practices."
-      ],
-      "tags": [
-        "Cybersecurity Trends",
-        "Threat Intelligence",
-        "AI"
-      ],
-      "recordType": "article",
-      "id": "ART-F414ADCDDE",
-      "sources": [
-        {
-          "sourceId": "dark-reading",
-          "sourceName": "Dark Reading",
-          "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
-          "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
-          "publishedAt": "2026-12-28T14:00:00Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T14:00:00Z",
-      "lastUpdatedAt": "2026-12-28T17:36:44.542577Z",
-      "path": "data/articles/2026/12/2026-12-28--dark-reading--f414adcdde.json"
-    },
-    {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "category": "policy",
-      "summary": "Google updated its Generative AI Prohibited Use Policy to prevent Gemini models from being used to break cryptography, joining similar moves by Anthropic and OpenAI amid growing security concerns over AI-assisted cryptanalysis and quantum threats.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Google",
-        "OpenAI",
-        "Anthropic",
-        "Meta"
-      ],
-      "affectedIndustries": [
-        "Artificial Intelligence",
-        "Cybersecurity"
-      ],
-      "keyTakeaways": [
-        "Google introduced safeguards in Gemini to prevent cryptographic weakening and cryptanalysis abuses.",
-        "Defenders can still use AI for post-quantum cryptography migration and code reviews.",
-        "Industry migration deadlines to post-quantum cryptography are rapidly accelerating."
-      ],
-      "tags": [
-        "AI",
-        "Cryptography",
-        "Google",
-        "PQC"
-      ],
-      "recordType": "article",
-      "id": "ART-49FDD605EC",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-          "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-          "publishedAt": "2026-12-28T15:47:05Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T15:47:05Z",
-      "lastUpdatedAt": "2026-12-28T17:36:44.542387Z",
-      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--49fdd605ec.json"
-    },
-    {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "category": "malware",
-      "summary": "A sophisticated supply chain attack dubbed CryRaster distributed the CryBound RAT by splitting its components across three npm packages, embedding an encrypted installer inside an SVG metadata block. Meanwhile, multiple projects faced CI secret leaks via compromised bot accounts.",
-      "threatActors": [
-        "LofyGang"
-      ],
-      "malwareFamilies": [
-        "CryBound",
-        "CryRaster"
-      ],
-      "affectedOrganizations": [
-        "npm",
-        "Adoptium"
-      ],
-      "affectedIndustries": [
-        "Software Development",
-        "Cryptocurrency"
-      ],
-      "keyTakeaways": [
-        "Malicious npm packages used staged publishing and hidden payloads within SVG files.",
-        "The CryBound RAT supports numerous remote commands, screenshot capture, and credential harvesting.",
-        "Separate incidents involved compromised bot accounts leaking CI secrets for Eclipse Temurin."
-      ],
-      "tags": [
-        "npm",
-        "RAT",
-        "Supply Chain",
-        "CI/CD"
-      ],
-      "recordType": "article",
-      "id": "ART-574C930342",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-          "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-          "publishedAt": "2026-12-28T16:04:50Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T16:04:50Z",
-      "lastUpdatedAt": "2026-12-28T17:36:44.542301Z",
-      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--574c930342.json"
-    },
-    {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "category": "malware",
-      "summary": "Threat actors uploaded nine malicious versions of the PyPI library adalflow to deploy a robust credential stealer targeting AI API keys, cloud credentials, and browser data. The payload achieves persistence via .pth files and systemd configurations.",
-      "threatActors": [],
-      "malwareFamilies": [
-        "credential stealer"
-      ],
-      "affectedOrganizations": [
-        "SylphAI",
-        "PyPI"
-      ],
-      "affectedIndustries": [
-        "Software Development",
-        "Open Source"
-      ],
-      "keyTakeaways": [
-        "Malicious library versions were pushed directly to PyPI under the adalflow package.",
-        "The stealer collects environment variables, developer secrets, crypto wallets, and browser data.",
-        "Persistence mechanisms allow the malware to survive package uninstallation."
-      ],
-      "tags": [
-        "PyPI",
-        "Supply Chain",
-        "Python",
-        "Stealer"
-      ],
-      "recordType": "article",
-      "id": "ART-4F0EA43B16",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-          "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-          "publishedAt": "2026-12-28T16:09:24Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T16:09:24Z",
-      "lastUpdatedAt": "2026-12-28T17:36:44.542196Z",
-      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--4f0ea43b16.json"
-    },
-    {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "category": "malware",
-      "summary": "An unknown threat actor targeted AI infrastructure like LiteLLM proxy deployments and MCP interfaces via techniques including SSRF, Python code injection, and SQL injection. The attacks aimed to steal credentials and compromise cloud accounts, leveraging zero-days or known vulnerabilities.",
-      "threatActors": [
-        "Mooncrack"
-      ],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "LiteLLM",
-        "Broadcom"
-      ],
-      "affectedIndustries": [
-        "Artificial Intelligence",
-        "Cloud Computing"
-      ],
-      "keyTakeaways": [
-        "AI gateways are increasingly targeted to achieve full cloud account takeover and credential theft.",
-        "Attackers utilized multiple vectors including SSRF, Python code injection, and SQL injection.",
-        "Operators should protect exposed API gateways and monitor key management endpoints."
-      ],
-      "tags": [
-        "AI",
-        "LiteLLM",
-        "SSRF",
-        "SQLi"
-      ],
-      "recordType": "article",
-      "id": "ART-25CD586DB4",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-          "publishedAt": "2026-12-28T16:27:40Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T16:27:40Z",
-      "lastUpdatedAt": "2026-12-28T17:36:44.542092Z",
-      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--25cd586db4.json"
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "category": "breach",
-      "summary": "Mistral AI notified customers of a security breach after unauthorized parties accessed Vibe sandboxes in early November 2026. The company urged affected customers to revoke or rotate credentials stored in their temporary environments, noting that source code and session data may have been exposed. The incident was contained within hours, but marks the second breach disclosed by the AI firm this year.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Mistral AI"
-      ],
-      "affectedIndustries": [
-        "Artificial Intelligence"
-      ],
-      "keyTakeaways": [
-        "Unauthorized access affected a limited number of Vibe sandboxes on November 3 and 4, 2026.",
-        "Mistral advised users to rotate secrets and review accounts for suspicious activity.",
-        "The attack was contained within hours and compromised sandboxes were decommissioned."
-      ],
-      "tags": [
-        "Mistral AI",
-        "Data Breach",
-        "Vibe Sandbox",
-        "Credentials"
-      ],
-      "recordType": "article",
-      "id": "ART-253A7835F2",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Mistral AI discloses breach, asks users to rotate credentials",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-          "publishedAt": "2026-12-28T15:45:22Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T15:45:22Z",
-      "lastUpdatedAt": "2026-12-28T16:43:21.602004Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--253a7835f2.json"
     }
   ]
 }

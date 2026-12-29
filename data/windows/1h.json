@@ -1,13 +1,13 @@
 {
   "windowHours": 1,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T16:41:12.902568Z",
-  "windowStart": "2026-12-29T15:41:12.902568Z",
-  "windowEnd": "2026-12-29T16:41:12.902568Z",
+  "generatedAt": "2026-12-29T17:36:53.351661Z",
+  "windowStart": "2026-12-29T16:36:53.351661Z",
+  "windowEnd": "2026-12-29T17:36:53.351661Z",
   "counts": {
-    "total": 1,
+    "total": 4,
     "cves": 1,
-    "articles": 0
+    "articles": 3
   },
   "cves": [
     {
@@ -81,5 +81,137 @@
       "path": "data/cves/2026/CVE-2026-160777.json"
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "category": "general",
+      "summary": "Anthropic removed an inactive device-fingerprinting mechanism named Umber Finch from its Claude Desktop and mobile apps following a privacy backlash. The module, which ran as part of a fraud-prevention test, collected extensive device and system hardware specifications from a subset of users.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "Umber Finch"
+      ],
+      "affectedOrganizations": [
+        "Anthropic"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "keyTakeaways": [
+        "Anthropic confirmed a data collection module named Umber Finch gathered device-fingerprinting data from a small percentage of users.",
+        "The feature was introduced to combat fake account registrations and service abuse.",
+        "Anthropic disabled the mechanism and is deleting all collected data, releasing updated versions to strip out the code."
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Privacy",
+        "Fingerprinting"
+      ],
+      "recordType": "article",
+      "id": "ART-2F3DFF4861",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Hidden Claude Code data collector used on less than 10% of users",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+          "publishedAt": "2026-12-29T14:43:10Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T14:43:10Z",
+      "lastUpdatedAt": "2026-12-29T17:36:53.351295Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--2f3dff4861.json"
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "category": "breach",
+      "summary": "Google disclosed that a threat actor used compromised employee credentials to breach a cloud testing environment and steal source code from two Gemini 4 artificial intelligence models. Google confirmed there was no tampering or unauthorized access to customer data, while investigations continue with law enforcement.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Google",
+        "Alphabet"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "keyTakeaways": [
+        "Hackers stole source code for Gemini 4 Hydrogen and Gemini 4 Carbon models during a cloud testing environment breach.",
+        "The attack exploited an employee credential on December 24 and 25.",
+        "Google confirmed no customer or training data was accessed and models were not tampered with."
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "Artificial Intelligence",
+        "Source Code Theft"
+      ],
+      "recordType": "article",
+      "id": "ART-61E898A4BA",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+          "publishedAt": "2026-12-29T15:00:16Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T15:00:16Z",
+      "lastUpdatedAt": "2026-12-29T17:36:53.351138Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--61e898a4ba.json"
+    },
+    {
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "category": "breach",
+      "summary": "The State of Wyoming declared a state of emergency following multiple December cyberattacks that stole personal information from state employees and citizens. The incidents involved web server and application flaws, data center disruptions, and AI-assisted attacks targeting public sector infrastructure across more than 25 states. State officials are rebuilding applications on clean infrastructure and requiring comprehensive security evaluations.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "State of Wyoming",
+        "CGI",
+        "CrowdStrike"
+      ],
+      "affectedIndustries": [
+        "Government",
+        "Public Sector"
+      ],
+      "keyTakeaways": [
+        "Wyoming declared a state of emergency due to multiple cyberattacks compromising personal data.",
+        "Attacks involved server and application exploits, vendor compromises, and suspected AI assistance.",
+        "Over 30 state agencies underwent security remediation and system rebuilds."
+      ],
+      "tags": [
+        "State of Emergency",
+        "Government",
+        "Data Breach",
+        "Wyoming"
+      ],
+      "recordType": "article",
+      "id": "ART-2071950243",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Wyoming declares state of emergency after flood of cyberattacks",
+          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+          "publishedAt": "2026-12-29T16:32:43Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T16:32:43Z",
+      "lastUpdatedAt": "2026-12-29T17:36:53.350879Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--2071950243.json"
+    }
+  ]
 }

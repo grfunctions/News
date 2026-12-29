@@ -1,0 +1,44 @@
+{
+  "title": "Hidden Claude Code data collector used on less than 10% of users",
+  "category": "general",
+  "summary": "Anthropic removed an inactive device-fingerprinting mechanism named Umber Finch from its Claude Desktop and mobile apps following a privacy backlash. The module, which ran as part of a fraud-prevention test, collected extensive device and system hardware specifications from a subset of users.",
+  "threatActors": [],
+  "malwareFamilies": [
+    "Umber Finch"
+  ],
+  "affectedOrganizations": [
+    "Anthropic"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Artificial Intelligence"
+  ],
+  "keyTakeaways": [
+    "Anthropic confirmed a data collection module named Umber Finch gathered device-fingerprinting data from a small percentage of users.",
+    "The feature was introduced to combat fake account registrations and service abuse.",
+    "Anthropic disabled the mechanism and is deleting all collected data, releasing updated versions to strip out the code."
+  ],
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "Privacy",
+    "Fingerprinting"
+  ],
+  "recordType": "article",
+  "id": "ART-2F3DFF4861",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "publishedAt": "2026-12-29T14:43:10Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T14:43:10Z",
+  "lastUpdatedAt": "2026-12-29T17:36:53.351295Z",
+  "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--2f3dff4861.json"
+}

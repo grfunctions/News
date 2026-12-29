@@ -1,0 +1,44 @@
+{
+  "title": "Wyoming declares state of emergency after flood of cyberattacks",
+  "category": "breach",
+  "summary": "The State of Wyoming declared a state of emergency following multiple December cyberattacks that stole personal information from state employees and citizens. The incidents involved web server and application flaws, data center disruptions, and AI-assisted attacks targeting public sector infrastructure across more than 25 states. State officials are rebuilding applications on clean infrastructure and requiring comprehensive security evaluations.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "State of Wyoming",
+    "CGI",
+    "CrowdStrike"
+  ],
+  "affectedIndustries": [
+    "Government",
+    "Public Sector"
+  ],
+  "keyTakeaways": [
+    "Wyoming declared a state of emergency due to multiple cyberattacks compromising personal data.",
+    "Attacks involved server and application exploits, vendor compromises, and suspected AI assistance.",
+    "Over 30 state agencies underwent security remediation and system rebuilds."
+  ],
+  "tags": [
+    "State of Emergency",
+    "Government",
+    "Data Breach",
+    "Wyoming"
+  ],
+  "recordType": "article",
+  "id": "ART-2071950243",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "publishedAt": "2026-12-29T16:32:43Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T16:32:43Z",
+  "lastUpdatedAt": "2026-12-29T17:36:53.350879Z",
+  "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--2071950243.json"
+}

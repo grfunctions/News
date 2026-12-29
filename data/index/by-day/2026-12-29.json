@@ -1,7 +1,61 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T16:41:12.902568Z",
+  "generatedAt": "2026-12-29T17:36:53.351661Z",
   "entries": [
+    {
+      "id": "ART-2F3DFF4861",
+      "recordType": "article",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T14:43:10Z",
+      "lastUpdatedAt": "2026-12-29T17:36:53.351295Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--2f3dff4861.json"
+    },
+    {
+      "id": "ART-61E898A4BA",
+      "recordType": "article",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T15:00:16Z",
+      "lastUpdatedAt": "2026-12-29T17:36:53.351138Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--61e898a4ba.json"
+    },
+    {
+      "id": "ART-2071950243",
+      "recordType": "article",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T16:32:43Z",
+      "lastUpdatedAt": "2026-12-29T17:36:53.350879Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--2071950243.json"
+    },
     {
       "id": "CVE-2026-160777",
       "recordType": "cve",
