@@ -1,0 +1,44 @@
+{
+  "title": "Red Hat takes Ansible Galaxy offline following security breach",
+  "category": "breach",
+  "summary": "Red Hat has taken its Ansible Galaxy public registry offline after attackers exploited a zero-day flaw in its import worker to compromise production infrastructure. The attackers stole Galaxy administrator credentials, API tokens, GitHub OAuth tokens, and database passwords.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Red Hat",
+    "Ansible Galaxy"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Software Development"
+  ],
+  "keyTakeaways": [
+    "Ansible Galaxy was taken offline following a security breach on December 7.",
+    "Attackers stole API tokens, GitHub tokens, database passwords, and AWS keys.",
+    "Users are advised to check downloaded collections for integrity and rotate credentials."
+  ],
+  "tags": [
+    "Ansible",
+    "Red Hat",
+    "Breach",
+    "Zero-Day",
+    "Registry"
+  ],
+  "recordType": "article",
+  "id": "ART-384C237EC4",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "publishedAt": "2026-12-29T12:28:42Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T12:28:42Z",
+  "lastUpdatedAt": "2026-12-29T12:43:19.224102Z",
+  "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--384c237ec4.json"
+}

@@ -1,310 +1,112 @@
 {
   "windowHours": 1,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T11:41:14.132623Z",
-  "windowStart": "2026-12-29T10:41:14.132623Z",
-  "windowEnd": "2026-12-29T11:41:14.132623Z",
+  "generatedAt": "2026-12-29T12:43:19.225127Z",
+  "windowStart": "2026-12-29T11:43:19.225127Z",
+  "windowEnd": "2026-12-29T12:43:19.225127Z",
   "counts": {
-    "total": 5,
-    "cves": 2,
-    "articles": 3
+    "total": 2,
+    "cves": 0,
+    "articles": 2
   },
-  "cves": [
-    {
-      "cveId": "CVE-2026-90436",
-      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
-      "summary": "An outdated software component (Apache Axis 1.4) in Citrix Endpoint Management cloud production environment and XenMobile Server allows an attacker to load a class named in an incoming request before authentication checks run, leading to remote code execution, unauthorized access, and subsequent access to customer secrets, databases, and backup data.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "affectedVendors": [
-        "Apache",
-        "Citrix",
-        "Cloud Software Group"
-      ],
-      "affectedProducts": [
-        "Axis",
-        "Endpoint Management",
-        "XenMobile Server",
-        "Citrix Endpoint Management (CEM) cloud service",
-        "Apache Axis",
-        "Axis 1.4",
-        "Citrix Endpoint Management (XenMobile Server)",
-        "Axis 1.x",
-        "Atlassian Confluence Data Center",
-        "N-able N-central"
-      ],
-      "affectedVersions": [
-        "1.x",
-        "XenMobile Server 10.15 before Rolling Patch 15",
-        "XenMobile Server 10.16 before Rolling Patch 10"
-      ],
-      "patchedVersions": [
-        "XenMobile Server 10.15 Rolling Patch 15 Hotfix",
-        "XenMobile Server 10.16 Rolling Patch 10 Hotfix"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": true,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Apply the latest rolling patch hotfixes for XenMobile Server and patches provided by Citrix, and rotate all access tokens, API keys, certificates, and credentials stored or configured through the service.",
-      "tags": [
-        "Apache Axis",
-        "Citrix",
-        "RCE",
-        "Cloud Breach",
-        "CisaKev",
-        "ActiveExploitation",
-        "ApacheAxis"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-          "publishedAt": "2026-12-29T03:48:40Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Citrix discloses breach, urges customers to rotate credentials",
-          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-          "publishedAt": "2026-12-29T08:14:58Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-          "publishedAt": "2026-12-29T10:50:00Z"
-        }
-      ],
-      "sourceCount": 4,
-      "wasDeduplicated": true,
-      "revision": 4,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T11:41:14.131184Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087183Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:42:58.355008Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T10:44:16.699908Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T11:41:14.131184Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-90436.json"
-    },
-    {
-      "cveId": "CVE-2026-160777",
-      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
-      "summary": "An unauthenticated remote code execution chain vulnerability, dubbed Halo2Shell, exists in HaloPSA. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, and reset the linked Administrator password.",
-      "severity": "CRITICAL",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Halo"
-      ],
-      "affectedProducts": [
-        "HaloPSA"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "2.250.115",
-        "2.264.9"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Upgrade to version 2.250.115 (Stable) or 2.264.9 (Beta) or apply available self-hosted patches and check for signs of compromise.",
-      "tags": [
-        "Halo2Shell",
-        "RCE"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-          "publishedAt": "2026-12-29T10:25:43Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T10:25:43Z",
-      "lastUpdatedAt": "2026-12-29T10:44:16.701408Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T10:44:16.701408Z",
-          "action": "created",
-          "summary": "Created from SecurityWeek.",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160777.json"
-    }
-  ],
+  "cves": [],
   "articles": [
     {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "title": "On the AI Cryptography “Crisis”",
       "category": "general",
-      "summary": "Microsoft warned that iOS 27's new Connectivity Assist feature bypasses Microsoft Defender for Endpoint Web Protection blocks by automatically switching to cellular data on weak Wi-Fi. Users must manually disable Connectivity Assist as a workaround.",
+      "summary": "This article discusses the limitations of AI in breaking cryptographic systems, noting that conventional software security and legacy implementation flaws (such as weak DKIM keys persisting for years) represent much greater and more prevalent real-world risks.",
       "threatActors": [],
       "malwareFamilies": [],
       "affectedOrganizations": [
-        "Microsoft",
-        "Apple"
-      ],
-      "affectedIndustries": [
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "iOS 27's Connectivity Assist feature can bypass network security blocks.",
-        "Microsoft recommends disabling Connectivity Assist on devices as a temporary workaround."
-      ],
-      "tags": [
-        "iOS 27",
-        "Microsoft Defender",
-        "Endpoint Protection"
-      ],
-      "recordType": "article",
-      "id": "ART-78317CAD05",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Microsoft Defender fails to block malicious sites on iPhones",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-          "publishedAt": "2026-12-29T10:56:50Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T10:56:50Z",
-      "lastUpdatedAt": "2026-12-29T11:41:14.132285Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--78317cad05.json"
-    },
-    {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "category": "general",
-      "summary": "Microsoft Teams reached general availability for a new capability allowing administrators to customize blocked file extensions under its Weaponizable File Protection feature to prevent malicious attachments in chats.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Microsoft"
+        "Amazon",
+        "Apple",
+        "Dell",
+        "eBay",
+        "HP",
+        "HSBC",
+        "LinkedIn",
+        "Match.com",
+        "PayPal",
+        "Twitter",
+        "Yahoo"
       ],
       "affectedIndustries": [
         "Technology",
-        "Enterprise IT"
+        "Financial Services",
+        "Telecommunications"
       ],
       "keyTakeaways": [
-        "Weaponizable File Protection in Microsoft Teams now allows administrators to define custom lists of blocked file extensions.",
-        "Admins can configure the block lists via the Teams admin center or PowerShell commands.",
-        "Organizations using custom blocking lists can revert to default Microsoft recommendations at any time."
+        "AI is unlikely to break modern well-implemented cryptographic systems in the near future.",
+        "Legacy weak cryptographic configurations, such as outdated DKIM keys, remain widespread but often go unexploited because they protect low-value targets.",
+        "Software security flaws and spoofing vulnerabilities are far more dangerous than theoretical cryptographic weaknesses."
       ],
       "tags": [
-        "Microsoft Teams",
-        "File Protection",
-        "Security",
-        "Enterprise"
+        "AI",
+        "cryptography",
+        "DKIM",
+        "email security"
       ],
       "recordType": "article",
-      "id": "ART-F1B4936FCB",
+      "id": "ART-83A02A9851",
+      "sources": [
+        {
+          "sourceId": "schneier-on-security",
+          "sourceName": "Schneier on Security",
+          "title": "On the AI Cryptography “Crisis”",
+          "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+          "publishedAt": "2026-12-29T12:04:53Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:04:53Z",
+      "lastUpdatedAt": "2026-12-29T12:43:19.224849Z",
+      "path": "data/articles/2026/12/2026-12-29--schneier-on-security--83a02a9851.json"
+    },
+    {
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "category": "breach",
+      "summary": "Red Hat has taken its Ansible Galaxy public registry offline after attackers exploited a zero-day flaw in its import worker to compromise production infrastructure. The attackers stole Galaxy administrator credentials, API tokens, GitHub OAuth tokens, and database passwords.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Red Hat",
+        "Ansible Galaxy"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Software Development"
+      ],
+      "keyTakeaways": [
+        "Ansible Galaxy was taken offline following a security breach on December 7.",
+        "Attackers stole API tokens, GitHub tokens, database passwords, and AWS keys.",
+        "Users are advised to check downloaded collections for integrity and rotate credentials."
+      ],
+      "tags": [
+        "Ansible",
+        "Red Hat",
+        "Breach",
+        "Zero-Day",
+        "Registry"
+      ],
+      "recordType": "article",
+      "id": "ART-384C237EC4",
       "sources": [
         {
           "sourceId": "bleepingcomputer",
           "sourceName": "BleepingComputer",
-          "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-          "publishedAt": "2026-12-29T09:16:32Z"
+          "title": "Red Hat takes Ansible Galaxy offline following security breach",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+          "publishedAt": "2026-12-29T12:28:42Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-29T09:16:32Z",
-      "lastUpdatedAt": "2026-12-29T10:44:16.702276Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--f1b4936fcb.json"
-    },
-    {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "category": "breach",
-      "summary": "Citrix experienced a cloud breach in its Endpoint Management service resulting from an Axis vulnerability, prompting urgent recommendations for all cloud customers to rotate all stored credentials and API tokens.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Citrix",
-        "Cloud Software Group"
-      ],
-      "affectedIndustries": [
-        "Enterprise Software",
-        "Cloud Services"
-      ],
-      "keyTakeaways": [
-        "The intrusion leveraged the Axis 1.4 vulnerability (CVE-2026-90436) to access service credentials and backup data.",
-        "Cloud customers must manually rotate Active Directory credentials, certificates, APNs tokens, and Wi-Fi/VPN keys stored in the service."
-      ],
-      "tags": [
-        "Citrix",
-        "CloudBreach",
-        "CredentialRotation"
-      ],
-      "recordType": "article",
-      "id": "ART-25292A9E20",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-          "publishedAt": "2026-12-29T03:48:40Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T10:44:16.701863Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--25292a9e20.json"
+      "publishedAt": "2026-12-29T12:28:42Z",
+      "lastUpdatedAt": "2026-12-29T12:43:19.224102Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--384c237ec4.json"
     }
   ]
 }

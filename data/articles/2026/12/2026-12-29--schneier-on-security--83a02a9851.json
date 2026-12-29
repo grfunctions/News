@@ -1,0 +1,53 @@
+{
+  "title": "On the AI Cryptography “Crisis”",
+  "category": "general",
+  "summary": "This article discusses the limitations of AI in breaking cryptographic systems, noting that conventional software security and legacy implementation flaws (such as weak DKIM keys persisting for years) represent much greater and more prevalent real-world risks.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Amazon",
+    "Apple",
+    "Dell",
+    "eBay",
+    "HP",
+    "HSBC",
+    "LinkedIn",
+    "Match.com",
+    "PayPal",
+    "Twitter",
+    "Yahoo"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Financial Services",
+    "Telecommunications"
+  ],
+  "keyTakeaways": [
+    "AI is unlikely to break modern well-implemented cryptographic systems in the near future.",
+    "Legacy weak cryptographic configurations, such as outdated DKIM keys, remain widespread but often go unexploited because they protect low-value targets.",
+    "Software security flaws and spoofing vulnerabilities are far more dangerous than theoretical cryptographic weaknesses."
+  ],
+  "tags": [
+    "AI",
+    "cryptography",
+    "DKIM",
+    "email security"
+  ],
+  "recordType": "article",
+  "id": "ART-83A02A9851",
+  "sources": [
+    {
+      "sourceId": "schneier-on-security",
+      "sourceName": "Schneier on Security",
+      "title": "On the AI Cryptography “Crisis”",
+      "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "publishedAt": "2026-12-29T12:04:53Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T12:04:53Z",
+  "lastUpdatedAt": "2026-12-29T12:43:19.224849Z",
+  "path": "data/articles/2026/12/2026-12-29--schneier-on-security--83a02a9851.json"
+}

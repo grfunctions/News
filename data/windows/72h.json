@@ -1,13 +1,13 @@
 {
   "windowHours": 72,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T11:41:14.132623Z",
-  "windowStart": "2026-12-26T11:41:14.132623Z",
-  "windowEnd": "2026-12-29T11:41:14.132623Z",
+  "generatedAt": "2026-12-29T12:43:19.225127Z",
+  "windowStart": "2026-12-26T12:43:19.225127Z",
+  "windowEnd": "2026-12-29T12:43:19.225127Z",
   "counts": {
-    "total": 113,
+    "total": 115,
     "cves": 50,
-    "articles": 63
+    "articles": 65
   },
   "cves": [
     {
@@ -2938,6 +2938,103 @@
     }
   ],
   "articles": [
+    {
+      "title": "On the AI Cryptography “Crisis”",
+      "category": "general",
+      "summary": "This article discusses the limitations of AI in breaking cryptographic systems, noting that conventional software security and legacy implementation flaws (such as weak DKIM keys persisting for years) represent much greater and more prevalent real-world risks.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Amazon",
+        "Apple",
+        "Dell",
+        "eBay",
+        "HP",
+        "HSBC",
+        "LinkedIn",
+        "Match.com",
+        "PayPal",
+        "Twitter",
+        "Yahoo"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Financial Services",
+        "Telecommunications"
+      ],
+      "keyTakeaways": [
+        "AI is unlikely to break modern well-implemented cryptographic systems in the near future.",
+        "Legacy weak cryptographic configurations, such as outdated DKIM keys, remain widespread but often go unexploited because they protect low-value targets.",
+        "Software security flaws and spoofing vulnerabilities are far more dangerous than theoretical cryptographic weaknesses."
+      ],
+      "tags": [
+        "AI",
+        "cryptography",
+        "DKIM",
+        "email security"
+      ],
+      "recordType": "article",
+      "id": "ART-83A02A9851",
+      "sources": [
+        {
+          "sourceId": "schneier-on-security",
+          "sourceName": "Schneier on Security",
+          "title": "On the AI Cryptography “Crisis”",
+          "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+          "publishedAt": "2026-12-29T12:04:53Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:04:53Z",
+      "lastUpdatedAt": "2026-12-29T12:43:19.224849Z",
+      "path": "data/articles/2026/12/2026-12-29--schneier-on-security--83a02a9851.json"
+    },
+    {
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "category": "breach",
+      "summary": "Red Hat has taken its Ansible Galaxy public registry offline after attackers exploited a zero-day flaw in its import worker to compromise production infrastructure. The attackers stole Galaxy administrator credentials, API tokens, GitHub OAuth tokens, and database passwords.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Red Hat",
+        "Ansible Galaxy"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Software Development"
+      ],
+      "keyTakeaways": [
+        "Ansible Galaxy was taken offline following a security breach on December 7.",
+        "Attackers stole API tokens, GitHub tokens, database passwords, and AWS keys.",
+        "Users are advised to check downloaded collections for integrity and rotate credentials."
+      ],
+      "tags": [
+        "Ansible",
+        "Red Hat",
+        "Breach",
+        "Zero-Day",
+        "Registry"
+      ],
+      "recordType": "article",
+      "id": "ART-384C237EC4",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Red Hat takes Ansible Galaxy offline following security breach",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+          "publishedAt": "2026-12-29T12:28:42Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:28:42Z",
+      "lastUpdatedAt": "2026-12-29T12:43:19.224102Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--384c237ec4.json"
+    },
     {
       "title": "Microsoft Defender fails to block malicious sites on iPhones",
       "category": "general",

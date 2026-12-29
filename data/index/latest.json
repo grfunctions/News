@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T11:41:14.132623Z",
+  "generatedAt": "2026-12-29T12:43:19.225127Z",
   "retentionDays": 30,
   "counts": {
-    "total": 113,
+    "total": 115,
     "cves": 50,
-    "articles": 63
+    "articles": 65
   },
   "days": [
     "2026-12-29",
@@ -12,6 +12,42 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-83A02A9851",
+      "recordType": "article",
+      "title": "On the AI Cryptography “Crisis”",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Schneier on Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:04:53Z",
+      "lastUpdatedAt": "2026-12-29T12:43:19.224849Z",
+      "path": "data/articles/2026/12/2026-12-29--schneier-on-security--83a02a9851.json"
+    },
+    {
+      "id": "ART-384C237EC4",
+      "recordType": "article",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:28:42Z",
+      "lastUpdatedAt": "2026-12-29T12:43:19.224102Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--384c237ec4.json"
+    },
     {
       "id": "ART-78317CAD05",
       "recordType": "article",
