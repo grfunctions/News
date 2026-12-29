@@ -1,133 +1,14 @@
 {
   "windowHours": 3,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T00:58:05.109195Z",
-  "windowStart": "2026-12-28T21:58:05.109195Z",
-  "windowEnd": "2026-12-29T00:58:05.109195Z",
+  "generatedAt": "2026-12-29T03:05:06.158294Z",
+  "windowStart": "2026-12-29T00:05:06.158294Z",
+  "windowEnd": "2026-12-29T03:05:06.158294Z",
   "counts": {
-    "total": 3,
+    "total": 0,
     "cves": 0,
-    "articles": 3
+    "articles": 0
   },
   "cves": [],
-  "articles": [
-    {
-      "title": "A Tour of Hacktivism in the United States",
-      "category": "general",
-      "summary": "This Dark Reading Confidential episode provides an overview of hacktivism within the United States. Threat landscape experts discuss what constitutes hacktivism and identify the organizations and individuals who need to pay attention to these trends.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "Explores the modern landscape of hacktivism in the US.",
-        "Clarifies definitions and distinctions of what is and is not hacktivism.",
-        "Analyzes who needs to care about hacktivists and their operations."
-      ],
-      "tags": [
-        "Hacktivism",
-        "Threat Intelligence",
-        "Podcast"
-      ],
-      "recordType": "article",
-      "id": "ART-E7B7152FC3",
-      "sources": [
-        {
-          "sourceId": "dark-reading",
-          "sourceName": "Dark Reading",
-          "title": "A Tour of Hacktivism in the United States",
-          "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
-          "publishedAt": "2026-12-28T14:30:00Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T14:30:00Z",
-      "lastUpdatedAt": "2026-12-28T23:30:17.826002Z",
-      "path": "data/articles/2026/12/2026-12-28--dark-reading--e7b7152fc3.json"
-    },
-    {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "category": "breach",
-      "summary": "Japan's Digital Agency disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of around 300,000 people including national ID numbers for about 9,000. Multiple online government services were taken offline as a result of the incident discovered on December 19.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Japan's Digital Agency"
-      ],
-      "affectedIndustries": [
-        "Government"
-      ],
-      "keyTakeaways": [
-        "Unauthorized access to My Number Portal exposed data for about 300,000 people.",
-        "Multiple government services, including passport applications and pension procedures, were suspended.",
-        "Authorities warned that leaked data could potentially be used in phishing and impersonation attacks."
-      ],
-      "tags": [
-        "Data Breach",
-        "Government",
-        "Japan",
-        "IT Outage"
-      ],
-      "recordType": "article",
-      "id": "ART-60CC62FE11",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Japan suspends some online services after My Number Portal breach",
-          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-          "publishedAt": "2026-12-28T22:51:08Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T22:51:08Z",
-      "lastUpdatedAt": "2026-12-28T23:30:17.825584Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--60cc62fe11.json"
-    },
-    {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "category": "breach",
-      "summary": "Blackboard took its Learning Management System (LMS) offline following a security breach impacting customer environments due to an SSO configuration issue. The company rotated compromised credentials and began restoring services while notifying affected institutions.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Blackboard"
-      ],
-      "affectedIndustries": [
-        "Education"
-      ],
-      "keyTakeaways": [
-        "Single sign-on configuration issue led to unauthorized access in limited customer LMS environments.",
-        "Services were taken down proactively on December 26 to investigate and harden systems.",
-        "Users are advised to enforce multi-factor authentication and check identity provider settings."
-      ],
-      "tags": [
-        "Blackboard",
-        "LMS",
-        "Data Breach",
-        "SSO"
-      ],
-      "recordType": "article",
-      "id": "ART-FE0500F066",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Blackboard confirms security breach behind global LMS outage",
-          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-          "publishedAt": "2026-12-28T21:37:41Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T21:37:41Z",
-      "lastUpdatedAt": "2026-12-28T22:28:55.771362Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--fe0500f066.json"
-    }
-  ]
+  "articles": []
 }
