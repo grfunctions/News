@@ -1,0 +1,40 @@
+{
+  "title": "Microsoft Defender fails to block malicious sites on iPhones",
+  "category": "general",
+  "summary": "Microsoft warned that iOS 27's new Connectivity Assist feature bypasses Microsoft Defender for Endpoint Web Protection blocks by automatically switching to cellular data on weak Wi-Fi. Users must manually disable Connectivity Assist as a workaround.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Microsoft",
+    "Apple"
+  ],
+  "affectedIndustries": [
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "iOS 27's Connectivity Assist feature can bypass network security blocks.",
+    "Microsoft recommends disabling Connectivity Assist on devices as a temporary workaround."
+  ],
+  "tags": [
+    "iOS 27",
+    "Microsoft Defender",
+    "Endpoint Protection"
+  ],
+  "recordType": "article",
+  "id": "ART-78317CAD05",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "publishedAt": "2026-12-29T10:56:50Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T10:56:50Z",
+  "lastUpdatedAt": "2026-12-29T11:41:14.132285Z",
+  "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--78317cad05.json"
+}

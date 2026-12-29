@@ -1,15 +1,133 @@
 {
   "windowHours": 3,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T10:44:16.702629Z",
-  "windowStart": "2026-12-29T07:44:16.702629Z",
-  "windowEnd": "2026-12-29T10:44:16.702629Z",
+  "generatedAt": "2026-12-29T11:41:14.132623Z",
+  "windowStart": "2026-12-29T08:41:14.132623Z",
+  "windowEnd": "2026-12-29T11:41:14.132623Z",
   "counts": {
-    "total": 30,
-    "cves": 20,
-    "articles": 10
+    "total": 22,
+    "cves": 17,
+    "articles": 5
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-90436",
+      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
+      "summary": "An outdated software component (Apache Axis 1.4) in Citrix Endpoint Management cloud production environment and XenMobile Server allows an attacker to load a class named in an incoming request before authentication checks run, leading to remote code execution, unauthorized access, and subsequent access to customer secrets, databases, and backup data.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "affectedVendors": [
+        "Apache",
+        "Citrix",
+        "Cloud Software Group"
+      ],
+      "affectedProducts": [
+        "Axis",
+        "Endpoint Management",
+        "XenMobile Server",
+        "Citrix Endpoint Management (CEM) cloud service",
+        "Apache Axis",
+        "Axis 1.4",
+        "Citrix Endpoint Management (XenMobile Server)",
+        "Axis 1.x",
+        "Atlassian Confluence Data Center",
+        "N-able N-central"
+      ],
+      "affectedVersions": [
+        "1.x",
+        "XenMobile Server 10.15 before Rolling Patch 15",
+        "XenMobile Server 10.16 before Rolling Patch 10"
+      ],
+      "patchedVersions": [
+        "XenMobile Server 10.15 Rolling Patch 15 Hotfix",
+        "XenMobile Server 10.16 Rolling Patch 10 Hotfix"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": true,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Apply the latest rolling patch hotfixes for XenMobile Server and patches provided by Citrix, and rotate all access tokens, API keys, certificates, and credentials stored or configured through the service.",
+      "tags": [
+        "Apache Axis",
+        "Citrix",
+        "RCE",
+        "Cloud Breach",
+        "CisaKev",
+        "ActiveExploitation",
+        "ApacheAxis"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+          "publishedAt": "2026-12-29T03:48:40Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Citrix discloses breach, urges customers to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+          "publishedAt": "2026-12-29T08:14:58Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "publishedAt": "2026-12-29T07:50:25Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+          "publishedAt": "2026-12-29T10:50:00Z"
+        }
+      ],
+      "sourceCount": 4,
+      "wasDeduplicated": true,
+      "revision": 4,
+      "publishedAt": "2026-12-29T03:48:40Z",
+      "lastUpdatedAt": "2026-12-29T11:41:14.131184Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087183Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:42:58.355008Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T10:44:16.699908Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T11:41:14.131184Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-90436.json"
+    },
     {
       "cveId": "CVE-2026-160777",
       "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
@@ -62,105 +180,6 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-160777.json"
-    },
-    {
-      "cveId": "CVE-2026-90436",
-      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
-      "summary": "An outdated software component (Apache Axis 1.4) in Citrix Endpoint Management cloud production environment and XenMobile Server allows an attacker to load a class named in an incoming request before authentication checks run, leading to remote code execution, unauthorized access, and subsequent access to customer secrets, databases, and backup data.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "affectedVendors": [
-        "Apache",
-        "Citrix",
-        "Cloud Software Group"
-      ],
-      "affectedProducts": [
-        "Axis",
-        "Endpoint Management",
-        "XenMobile Server",
-        "Citrix Endpoint Management (CEM) cloud service",
-        "Apache Axis",
-        "Axis 1.4",
-        "Citrix Endpoint Management (XenMobile Server)"
-      ],
-      "affectedVersions": [
-        "1.x",
-        "XenMobile Server 10.15 before Rolling Patch 15",
-        "XenMobile Server 10.16 before Rolling Patch 10"
-      ],
-      "patchedVersions": [
-        "XenMobile Server 10.15 Rolling Patch 15 Hotfix",
-        "XenMobile Server 10.16 Rolling Patch 10 Hotfix"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": true,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Apply the latest rolling patch hotfixes for XenMobile Server and patches provided by Citrix, and rotate all access tokens, API keys, certificates, and credentials stored or configured through the service.",
-      "tags": [
-        "Apache Axis",
-        "Citrix",
-        "RCE",
-        "Cloud Breach",
-        "CisaKev",
-        "ActiveExploitation"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-          "publishedAt": "2026-12-29T03:48:40Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Citrix discloses breach, urges customers to rotate credentials",
-          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-          "publishedAt": "2026-12-29T08:14:58Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        }
-      ],
-      "sourceCount": 3,
-      "wasDeduplicated": true,
-      "revision": 3,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T10:44:16.699908Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087183Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:42:58.355008Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T10:44:16.699908Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-90436.json"
     },
     {
       "cveId": "CVE-2026-152654",
@@ -1173,188 +1192,49 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-81735.json"
-    },
-    {
-      "cveId": "CVE-2026-145459",
-      "title": "Apple MobileBackup Arbitrary Code Execution",
-      "summary": "An issue impacts MobileBackup in Apple iOS and iPadOS and could allow arbitrary code execution when processing a maliciously crafted SQLite database.",
-      "severity": "HIGH",
-      "cvssScore": 7.0,
-      "affectedVendors": [
-        "Apple"
-      ],
-      "affectedProducts": [
-        "iOS",
-        "iPadOS",
-        "MobileBackup"
-      ],
-      "affectedVersions": [
-        "versions before iOS 27.3"
-      ],
-      "patchedVersions": [
-        "iOS 27.3"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Arbitrary Code Execution",
-      "remediation": "Update to the latest patched version of iOS and iPadOS.",
-      "tags": [
-        "zero-day",
-        "mobilebackup",
-        "sqlite",
-        "Apple",
-        "RCE"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-          "publishedAt": "2026-12-28T17:00:39Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-          "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-          "publishedAt": "2026-12-29T04:18:04Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-28T17:00:39Z",
-      "lastUpdatedAt": "2026-12-29T08:09:34.380608Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T18:34:40.463740Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T08:09:34.380608Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-145459.json"
-    },
-    {
-      "cveId": "CVE-2026-8496",
-      "title": "SOGo Zero-Click Vulnerability",
-      "summary": "A zero-click flaw in SOGo exploited earlier in the year.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Alinto"
-      ],
-      "affectedProducts": [
-        "SOGo"
-      ],
-      "affectedVersions": [
-        "Prior to 5.12.8"
-      ],
-      "patchedVersions": [
-        "5.12.8"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Zero-Click",
-      "remediation": "Upgrade SOGo to version 5.12.8 or later.",
-      "tags": [
-        "SOGo"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-          "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-          "publishedAt": "2026-12-29T03:01:25Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:01:25Z",
-      "lastUpdatedAt": "2026-12-29T08:09:33.088343Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.088343Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-8496.json"
-    },
-    {
-      "cveId": "CVE-2026-160955",
-      "title": "SOGo Path Traversal Vulnerability",
-      "summary": "A path traversal flaw exists in SOGo that requires a signed-in user.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Alinto"
-      ],
-      "affectedProducts": [
-        "SOGo"
-      ],
-      "affectedVersions": [
-        "5.12.13 and earlier"
-      ],
-      "patchedVersions": [],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Path Traversal",
-      "remediation": "Apply vendor patches or workarounds.",
-      "tags": [
-        "SOGo",
-        "Path Traversal"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-          "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-          "publishedAt": "2026-12-29T03:01:25Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:01:25Z",
-      "lastUpdatedAt": "2026-12-29T08:09:33.088227Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.088227Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160955.json"
     }
   ],
   "articles": [
+    {
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "category": "general",
+      "summary": "Microsoft warned that iOS 27's new Connectivity Assist feature bypasses Microsoft Defender for Endpoint Web Protection blocks by automatically switching to cellular data on weak Wi-Fi. Users must manually disable Connectivity Assist as a workaround.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Microsoft",
+        "Apple"
+      ],
+      "affectedIndustries": [
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "iOS 27's Connectivity Assist feature can bypass network security blocks.",
+        "Microsoft recommends disabling Connectivity Assist on devices as a temporary workaround."
+      ],
+      "tags": [
+        "iOS 27",
+        "Microsoft Defender",
+        "Endpoint Protection"
+      ],
+      "recordType": "article",
+      "id": "ART-78317CAD05",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Microsoft Defender fails to block malicious sites on iPhones",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+          "publishedAt": "2026-12-29T10:56:50Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T10:56:50Z",
+      "lastUpdatedAt": "2026-12-29T11:41:14.132285Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--78317cad05.json"
+    },
     {
       "title": "Microsoft Teams now lets admins block custom file extensions",
       "category": "general",
@@ -1520,262 +1400,6 @@
       "publishedAt": "2026-12-29T07:50:25Z",
       "lastUpdatedAt": "2026-12-29T09:43:34.295528Z",
       "path": "data/articles/2026/12/2026-12-29--the-hacker-news--342f779467.json"
-    },
-    {
-      "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
-      "category": "research",
-      "summary": "In an interview, Defused CEO Simo Kohonen discusses patterns and tells observed when monitoring AI agents attacking company decoys. He explains that while agentic attacks can seem sophisticated, they exhibit predictable user-agent syntax, timing sequences, and high event volumes that make them detectable and beatable.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Defused"
-      ],
-      "affectedIndustries": [
-        "Cybersecurity"
-      ],
-      "keyTakeaways": [
-        "AI agent attacks often leave predictable artifacts such as repeated user-agent syntaxes and specific timing cadences.",
-        "Decoys are valuable tools to provide early warning alarms and distract adversaries from broader networks.",
-        "Rapid containment is critical upon discovering an active AI agent within an internal environment."
-      ],
-      "tags": [
-        "AI cybersecurity",
-        "decoys",
-        "agentic AI",
-        "threat intelligence"
-      ],
-      "recordType": "article",
-      "id": "ART-5E11EE035D",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
-          "url": "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/",
-          "publishedAt": "2026-12-29T07:00:55Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T07:00:55Z",
-      "lastUpdatedAt": "2026-12-29T08:09:34.382388Z",
-      "path": "data/articles/2026/12/2026-12-29--help-net-security--5e11ee035d.json"
-    },
-    {
-      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-      "category": "advisory",
-      "summary": "The mailcow open-source mail server suite issued urgent warnings and released version 2026-12b to address attacks targeting a critical path traversal and file disclosure flaw in SOGo. The unauthenticated flaw allows attackers to read sensitive files within the SOGo container, potentially granting full access to all mailboxes on the server.",
-      "threatActors": [
-        "TeamAggroDEV"
-      ],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "mailcow",
-        "Alinto"
-      ],
-      "affectedIndustries": [
-        "Information Technology",
-        "Email Hosting"
-      ],
-      "keyTakeaways": [
-        "Active attacks are exploiting an unauthenticated file-read vulnerability in SOGo implementations within mailcow.",
-        "Mailcow released version 2026-12b and specific Nginx workarounds to mitigate the issue.",
-        "Improper Dovecot master credential configurations could enable attackers to compromise every mailbox on the server."
-      ],
-      "tags": [
-        "mailcow",
-        "SOGo",
-        "Webmail",
-        "Path Traversal"
-      ],
-      "recordType": "article",
-      "id": "ART-CD012C811F",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-          "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-          "publishedAt": "2026-12-29T03:01:25Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:01:25Z",
-      "lastUpdatedAt": "2026-12-29T08:09:34.382125Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--cd012c811f.json"
-    },
-    {
-      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-      "category": "breach",
-      "summary": "Attackers compromised Ansible Galaxy, uploading malicious collections designed to execute code on registry servers and exfiltrate cloud environment variables, secrets, and users' GitHub OAuth tokens. RedHat temporarily took the platform offline to rotate credentials and investigate.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Red Hat",
-        "Ansible Galaxy",
-        "StepSecurity"
-      ],
-      "affectedIndustries": [
-        "Information Technology",
-        "Open Source Software"
-      ],
-      "keyTakeaways": [
-        "Ansible Galaxy was breached, leading to malicious collection uploads that queried registry databases for GitHub OAuth tokens.",
-        "Developers who signed into Galaxy using GitHub are advised to revoke authorization in their settings.",
-        "The attack executed via import worker documentation processes without infecting downstream user machines directly."
-      ],
-      "tags": [
-        "Ansible Galaxy",
-        "Supply Chain",
-        "GitHub OAuth",
-        "Red Hat"
-      ],
-      "recordType": "article",
-      "id": "ART-4421CE592D",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-          "publishedAt": "2026-12-29T03:17:05Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:17:05Z",
-      "lastUpdatedAt": "2026-12-29T08:09:34.382032Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--4421ce592d.json"
-    },
-    {
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "category": "research",
-      "summary": "This article explores the evolution of artificial intelligence in cybersecurity, moving from task-based agents that execute isolated commands to goal-oriented autonomous bots capable of managing end-to-end incident response, vulnerability patching, and threat hunting missions.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [
-        "Information Technology",
-        "Cybersecurity"
-      ],
-      "keyTakeaways": [
-        "Task-based AI agents operate at human speed due to necessary manual orchestration between steps.",
-        "Goal-oriented AI systems can autonomously plan, coordinate, and execute comprehensive security missions while adhering to pre-defined guardrails.",
-        "Adopting autonomous agents allows security engineers to focus on high-level decision making and policy definition."
-      ],
-      "tags": [
-        "AI",
-        "Automation",
-        "Cyber Defense",
-        "Security Operations"
-      ],
-      "recordType": "article",
-      "id": "ART-507C76E35E",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-          "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-          "publishedAt": "2026-12-29T03:18:00Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:18:00Z",
-      "lastUpdatedAt": "2026-12-29T08:09:34.381936Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--507c76e35e.json"
-    },
-    {
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "category": "breach",
-      "summary": "Nonprofit anti-censorship VPN provider Lantern suffered a breach that exposed software signing keys for Android and Linux builds. While Google Play distributions were successfully migrated to a new key, direct downloads via GitHub and lantern.io continue to use the compromised release key due to update continuity concerns.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Lantern"
-      ],
-      "affectedIndustries": [
-        "Nonprofit",
-        "Telecommunications",
-        "Privacy Services"
-      ],
-      "keyTakeaways": [
-        "Lantern experienced a breach exposing Android app and Linux package signing keys.",
-        "Direct-download APK files continue to utilize the compromised key because app update mechanisms would break without client migrations.",
-        "Users are advised to download apps strictly from official channels and monitor repository keys."
-      ],
-      "tags": [
-        "Lantern",
-        "VPN",
-        "Supply Chain",
-        "Signing Keys"
-      ],
-      "recordType": "article",
-      "id": "ART-3BC5BD7CDF",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-          "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-          "publishedAt": "2026-12-29T04:07:44Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T04:07:44Z",
-      "lastUpdatedAt": "2026-12-29T08:09:34.381833Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--3bc5bd7cdf.json"
-    },
-    {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "category": "advisory",
-      "summary": "Halo disclosed active exploitation of a zero-day vulnerability dubbed Halo2Shell in unpatched self-hosted HaloPSA Professional Services Automation instances. The exploit chain allows unauthenticated threat actors to obtain administrator API keys, reset admin passwords, and achieve SYSTEM level command execution on Windows servers. Halo has released updates and detailed indicators of compromise to help organizations secure their servers.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Halo",
-        "Huntress"
-      ],
-      "affectedIndustries": [
-        "Information Technology",
-        "Professional Services"
-      ],
-      "keyTakeaways": [
-        "Halo2Shell affects unpatched self-hosted HaloPSA servers allowing privilege escalation and remote execution.",
-        "Attackers can obtain admin API keys and reset passwords via unauthenticated requests.",
-        "Users should update to versions 2.250.115 (stable) or 2.264.9 (beta) and review database permissions."
-      ],
-      "tags": [
-        "HaloPSA",
-        "Halo2Shell",
-        "Zero-Day",
-        "RCE"
-      ],
-      "recordType": "article",
-      "id": "ART-456897B971",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-          "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-          "publishedAt": "2026-12-29T04:18:04Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T04:18:04Z",
-      "lastUpdatedAt": "2026-12-29T08:09:34.381682Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--456897b971.json"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T10:44:16.702629Z",
+  "generatedAt": "2026-12-29T11:41:14.132623Z",
   "retentionDays": 30,
   "counts": {
-    "total": 112,
+    "total": 113,
     "cves": 50,
-    "articles": 62
+    "articles": 63
   },
   "days": [
     "2026-12-29",
@@ -12,6 +12,45 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-78317CAD05",
+      "recordType": "article",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T10:56:50Z",
+      "lastUpdatedAt": "2026-12-29T11:41:14.132285Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--78317cad05.json"
+    },
+    {
+      "id": "CVE-2026-90436",
+      "recordType": "cve",
+      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News",
+        "BleepingComputer",
+        "The Hacker News",
+        "SecurityWeek"
+      ],
+      "sourceCount": 4,
+      "revision": 4,
+      "publishedAt": "2026-12-29T03:48:40Z",
+      "lastUpdatedAt": "2026-12-29T11:41:14.131184Z",
+      "path": "data/cves/2026/CVE-2026-90436.json"
+    },
     {
       "id": "ART-F1B4936FCB",
       "recordType": "article",
@@ -65,26 +104,6 @@
       "publishedAt": "2026-12-29T10:25:43Z",
       "lastUpdatedAt": "2026-12-29T10:44:16.701408Z",
       "path": "data/cves/2026/CVE-2026-160777.json"
-    },
-    {
-      "id": "CVE-2026-90436",
-      "recordType": "cve",
-      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "The Hacker News",
-        "BleepingComputer",
-        "The Hacker News"
-      ],
-      "sourceCount": 3,
-      "revision": 3,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T10:44:16.699908Z",
-      "path": "data/cves/2026/CVE-2026-90436.json"
     },
     {
       "id": "ART-FD70D8DD5E",
