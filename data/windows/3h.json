@@ -1,13 +1,13 @@
 {
   "windowHours": 3,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T13:52:10.649798Z",
-  "windowStart": "2026-12-29T10:52:10.649798Z",
-  "windowEnd": "2026-12-29T13:52:10.649798Z",
+  "generatedAt": "2026-12-29T14:43:34.630645Z",
+  "windowStart": "2026-12-29T11:43:34.630645Z",
+  "windowEnd": "2026-12-29T14:43:34.630645Z",
   "counts": {
     "total": 16,
-    "cves": 8,
-    "articles": 8
+    "cves": 7,
+    "articles": 9
   },
   "cves": [
     {
@@ -443,127 +443,85 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-157642.json"
-    },
-    {
-      "cveId": "CVE-2026-90436",
-      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
-      "summary": "An outdated software component (Apache Axis 1.4) in Citrix Endpoint Management cloud production environment and XenMobile Server allows an attacker to load a class named in an incoming request before authentication checks run, leading to remote code execution, unauthorized access, and subsequent access to customer secrets, databases, and backup data.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "affectedVendors": [
-        "Apache",
-        "Citrix",
-        "Cloud Software Group"
-      ],
-      "affectedProducts": [
-        "Axis",
-        "Endpoint Management",
-        "XenMobile Server",
-        "Citrix Endpoint Management (CEM) cloud service",
-        "Apache Axis",
-        "Axis 1.4",
-        "Citrix Endpoint Management (XenMobile Server)",
-        "Axis 1.x",
-        "Atlassian Confluence Data Center",
-        "N-able N-central"
-      ],
-      "affectedVersions": [
-        "1.x",
-        "XenMobile Server 10.15 before Rolling Patch 15",
-        "XenMobile Server 10.16 before Rolling Patch 10"
-      ],
-      "patchedVersions": [
-        "XenMobile Server 10.15 Rolling Patch 15 Hotfix",
-        "XenMobile Server 10.16 Rolling Patch 10 Hotfix"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": true,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Apply the latest rolling patch hotfixes for XenMobile Server and patches provided by Citrix, and rotate all access tokens, API keys, certificates, and credentials stored or configured through the service.",
-      "tags": [
-        "Apache Axis",
-        "Citrix",
-        "RCE",
-        "Cloud Breach",
-        "CisaKev",
-        "ActiveExploitation",
-        "ApacheAxis"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-          "publishedAt": "2026-12-29T03:48:40Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Citrix discloses breach, urges customers to rotate credentials",
-          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-          "publishedAt": "2026-12-29T08:14:58Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-          "publishedAt": "2026-12-29T10:50:00Z"
-        }
-      ],
-      "sourceCount": 4,
-      "wasDeduplicated": true,
-      "revision": 4,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T11:41:14.131184Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087183Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:42:58.355008Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T10:44:16.699908Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T11:41:14.131184Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-90436.json"
     }
   ],
   "articles": [
+    {
+      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+      "category": "general",
+      "summary": "The real lesson of Y2K was not that nothing failed, but rather that early preparation and action kept potential failures contained. A similar discipline of early planning and execution is now required for the upcoming post-quantum cryptography transition.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Y2K success demonstrated the value of early preparation.",
+        "Crisis prevention often creates a paradox where readiness makes disasters invisible.",
+        "The post-quantum transition demands the same disciplined early action."
+      ],
+      "tags": [
+        "Y2K",
+        "Post-Quantum",
+        "Crisis Prevention",
+        "Risk Management",
+        "Cryptography"
+      ],
+      "recordType": "article",
+      "id": "ART-71C1B6D59C",
+      "sources": [
+        {
+          "sourceId": "dark-reading",
+          "sourceName": "Dark Reading",
+          "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+          "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+          "publishedAt": "2026-12-29T14:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T14:00:00Z",
+      "lastUpdatedAt": "2026-12-29T14:43:34.630370Z",
+      "path": "data/articles/2026/12/2026-12-29--dark-reading--71c1b6d59c.json"
+    },
+    {
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "category": "research",
+      "summary": "Rapid deployment of artificial intelligence has expanded enterprise attack surfaces by introducing insecure Model Context Protocol (MCP) servers, over-privileged agents, and other vulnerabilities that threat actors are actively seeking to weaponize.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Rapid AI deployment introduces new attack surface vulnerabilities.",
+        "Risks include insecure MCP servers and over-privileged AI agents.",
+        "Organizations must act early to correct these AI adoption risks."
+      ],
+      "tags": [
+        "AI",
+        "Artificial Intelligence",
+        "Attack Surface",
+        "MCP",
+        "Risk Management"
+      ],
+      "recordType": "article",
+      "id": "ART-A32C9F589B",
+      "sources": [
+        {
+          "sourceId": "dark-reading",
+          "sourceName": "Dark Reading",
+          "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+          "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+          "publishedAt": "2026-12-29T14:30:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T14:30:00Z",
+      "lastUpdatedAt": "2026-12-29T14:43:34.629969Z",
+      "path": "data/articles/2026/12/2026-12-29--dark-reading--a32c9f589b.json"
+    },
     {
       "title": "Red Hat Investigating Ansible Galaxy Hack",
       "category": "breach",
@@ -879,46 +837,6 @@
       "publishedAt": "2026-12-29T12:28:42Z",
       "lastUpdatedAt": "2026-12-29T12:43:19.224102Z",
       "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--384c237ec4.json"
-    },
-    {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "category": "general",
-      "summary": "Microsoft warned that iOS 27's new Connectivity Assist feature bypasses Microsoft Defender for Endpoint Web Protection blocks by automatically switching to cellular data on weak Wi-Fi. Users must manually disable Connectivity Assist as a workaround.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Microsoft",
-        "Apple"
-      ],
-      "affectedIndustries": [
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "iOS 27's Connectivity Assist feature can bypass network security blocks.",
-        "Microsoft recommends disabling Connectivity Assist on devices as a temporary workaround."
-      ],
-      "tags": [
-        "iOS 27",
-        "Microsoft Defender",
-        "Endpoint Protection"
-      ],
-      "recordType": "article",
-      "id": "ART-78317CAD05",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Microsoft Defender fails to block malicious sites on iPhones",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-          "publishedAt": "2026-12-29T10:56:50Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T10:56:50Z",
-      "lastUpdatedAt": "2026-12-29T11:41:14.132285Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--78317cad05.json"
     }
   ]
 }

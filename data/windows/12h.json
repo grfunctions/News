@@ -1,13 +1,13 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T13:52:10.649798Z",
-  "windowStart": "2026-12-29T01:52:10.649798Z",
-  "windowEnd": "2026-12-29T13:52:10.649798Z",
+  "generatedAt": "2026-12-29T14:43:34.630645Z",
+  "windowStart": "2026-12-29T02:43:34.630645Z",
+  "windowEnd": "2026-12-29T14:43:34.630645Z",
   "counts": {
-    "total": 49,
+    "total": 51,
     "cves": 26,
-    "articles": 23
+    "articles": 25
   },
   "cves": [
     {
@@ -1736,6 +1736,82 @@
     }
   ],
   "articles": [
+    {
+      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+      "category": "general",
+      "summary": "The real lesson of Y2K was not that nothing failed, but rather that early preparation and action kept potential failures contained. A similar discipline of early planning and execution is now required for the upcoming post-quantum cryptography transition.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Y2K success demonstrated the value of early preparation.",
+        "Crisis prevention often creates a paradox where readiness makes disasters invisible.",
+        "The post-quantum transition demands the same disciplined early action."
+      ],
+      "tags": [
+        "Y2K",
+        "Post-Quantum",
+        "Crisis Prevention",
+        "Risk Management",
+        "Cryptography"
+      ],
+      "recordType": "article",
+      "id": "ART-71C1B6D59C",
+      "sources": [
+        {
+          "sourceId": "dark-reading",
+          "sourceName": "Dark Reading",
+          "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+          "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+          "publishedAt": "2026-12-29T14:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T14:00:00Z",
+      "lastUpdatedAt": "2026-12-29T14:43:34.630370Z",
+      "path": "data/articles/2026/12/2026-12-29--dark-reading--71c1b6d59c.json"
+    },
+    {
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "category": "research",
+      "summary": "Rapid deployment of artificial intelligence has expanded enterprise attack surfaces by introducing insecure Model Context Protocol (MCP) servers, over-privileged agents, and other vulnerabilities that threat actors are actively seeking to weaponize.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Rapid AI deployment introduces new attack surface vulnerabilities.",
+        "Risks include insecure MCP servers and over-privileged AI agents.",
+        "Organizations must act early to correct these AI adoption risks."
+      ],
+      "tags": [
+        "AI",
+        "Artificial Intelligence",
+        "Attack Surface",
+        "MCP",
+        "Risk Management"
+      ],
+      "recordType": "article",
+      "id": "ART-A32C9F589B",
+      "sources": [
+        {
+          "sourceId": "dark-reading",
+          "sourceName": "Dark Reading",
+          "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+          "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+          "publishedAt": "2026-12-29T14:30:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T14:30:00Z",
+      "lastUpdatedAt": "2026-12-29T14:43:34.629969Z",
+      "path": "data/articles/2026/12/2026-12-29--dark-reading--a32c9f589b.json"
+    },
     {
       "title": "Red Hat Investigating Ansible Galaxy Hack",
       "category": "breach",

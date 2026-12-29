@@ -1,0 +1,38 @@
+{
+  "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+  "category": "research",
+  "summary": "Rapid deployment of artificial intelligence has expanded enterprise attack surfaces by introducing insecure Model Context Protocol (MCP) servers, over-privileged agents, and other vulnerabilities that threat actors are actively seeking to weaponize.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "Rapid AI deployment introduces new attack surface vulnerabilities.",
+    "Risks include insecure MCP servers and over-privileged AI agents.",
+    "Organizations must act early to correct these AI adoption risks."
+  ],
+  "tags": [
+    "AI",
+    "Artificial Intelligence",
+    "Attack Surface",
+    "MCP",
+    "Risk Management"
+  ],
+  "recordType": "article",
+  "id": "ART-A32C9F589B",
+  "sources": [
+    {
+      "sourceId": "dark-reading",
+      "sourceName": "Dark Reading",
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "publishedAt": "2026-12-29T14:30:00Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T14:30:00Z",
+  "lastUpdatedAt": "2026-12-29T14:43:34.629969Z",
+  "path": "data/articles/2026/12/2026-12-29--dark-reading--a32c9f589b.json"
+}

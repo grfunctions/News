@@ -1,0 +1,38 @@
+{
+  "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+  "category": "general",
+  "summary": "The real lesson of Y2K was not that nothing failed, but rather that early preparation and action kept potential failures contained. A similar discipline of early planning and execution is now required for the upcoming post-quantum cryptography transition.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "Y2K success demonstrated the value of early preparation.",
+    "Crisis prevention often creates a paradox where readiness makes disasters invisible.",
+    "The post-quantum transition demands the same disciplined early action."
+  ],
+  "tags": [
+    "Y2K",
+    "Post-Quantum",
+    "Crisis Prevention",
+    "Risk Management",
+    "Cryptography"
+  ],
+  "recordType": "article",
+  "id": "ART-71C1B6D59C",
+  "sources": [
+    {
+      "sourceId": "dark-reading",
+      "sourceName": "Dark Reading",
+      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+      "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+      "publishedAt": "2026-12-29T14:00:00Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T14:00:00Z",
+  "lastUpdatedAt": "2026-12-29T14:43:34.630370Z",
+  "path": "data/articles/2026/12/2026-12-29--dark-reading--71c1b6d59c.json"
+}

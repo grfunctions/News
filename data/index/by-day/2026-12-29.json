@@ -1,7 +1,43 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T13:52:10.649798Z",
+  "generatedAt": "2026-12-29T14:43:34.630645Z",
   "entries": [
+    {
+      "id": "ART-71C1B6D59C",
+      "recordType": "article",
+      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T14:00:00Z",
+      "lastUpdatedAt": "2026-12-29T14:43:34.630370Z",
+      "path": "data/articles/2026/12/2026-12-29--dark-reading--71c1b6d59c.json"
+    },
+    {
+      "id": "ART-A32C9F589B",
+      "recordType": "article",
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T14:30:00Z",
+      "lastUpdatedAt": "2026-12-29T14:43:34.629969Z",
+      "path": "data/articles/2026/12/2026-12-29--dark-reading--a32c9f589b.json"
+    },
     {
       "id": "ART-06BB7BD258",
       "recordType": "article",
