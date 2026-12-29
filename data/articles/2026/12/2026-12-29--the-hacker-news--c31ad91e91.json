@@ -1,0 +1,42 @@
+{
+  "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+  "category": "breach",
+  "summary": "Google disclosed that an unknown attacker exploited an employee credential vulnerability to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code on December 24 and 25, 2026. Google confirmed that access has been blocked and there are no signs of model tampering or customer data exposure.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Google"
+  ],
+  "affectedIndustries": [
+    "Artificial Intelligence",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "Attackers targeted AI model source code using compromised employee credentials.",
+    "Google confirmed no customer or training data was accessed.",
+    "Highlight the increasing espionage threat against AI developers."
+  ],
+  "tags": [
+    "Google",
+    "Gemini 4",
+    "Breach",
+    "AI"
+  ],
+  "recordType": "article",
+  "id": "ART-C31AD91E91",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "publishedAt": "2026-12-29T16:11:48Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T16:11:48Z",
+  "lastUpdatedAt": "2026-12-29T18:41:07.933790Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--c31ad91e91.json"
+}

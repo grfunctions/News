@@ -1,19 +1,19 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T17:36:53.351661Z",
-  "windowStart": "2026-12-28T17:36:53.351661Z",
-  "windowEnd": "2026-12-29T17:36:53.351661Z",
+  "generatedAt": "2026-12-29T18:41:07.935145Z",
+  "windowStart": "2026-12-28T18:41:07.935145Z",
+  "windowEnd": "2026-12-29T18:41:07.935145Z",
   "counts": {
-    "total": 59,
-    "cves": 26,
-    "articles": 33
+    "total": 62,
+    "cves": 27,
+    "articles": 35
   },
   "cves": [
     {
       "cveId": "CVE-2026-160777",
       "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
-      "summary": "An unauthenticated remote code execution chain vulnerability, dubbed Halo2Shell, exists in HaloPSA. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, and reset the linked Administrator password.",
+      "summary": "An unauthenticated remote code execution vulnerability chain, dubbed Halo2Shell, exists in HaloPSA. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, create administrator API keys, and reset linked Administrator passwords.",
       "severity": "CRITICAL",
       "cvssScore": 0.0,
       "affectedVendors": [
@@ -53,13 +53,20 @@
           "title": "CISO Conversations: James Blake, CISO of CISOs",
           "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
           "publishedAt": "2026-12-29T13:02:30Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+          "publishedAt": "2026-12-29T17:58:28Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "wasDeduplicated": true,
-      "revision": 2,
+      "revision": 3,
       "publishedAt": "2026-12-29T10:25:43Z",
-      "lastUpdatedAt": "2026-12-29T16:41:12.901857Z",
+      "lastUpdatedAt": "2026-12-29T18:41:07.933125Z",
       "changelog": [
         {
           "timestamp": "2026-12-29T10:44:16.701408Z",
@@ -76,9 +83,78 @@
           "sourcesAdded": [
             "SecurityWeek"
           ]
+        },
+        {
+          "timestamp": "2026-12-29T18:41:07.933125Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
         }
       ],
       "path": "data/cves/2026/CVE-2026-160777.json"
+    },
+    {
+      "cveId": "CVE-2026-137688",
+      "title": "QEMU vhost-net Use-After-Free Vulnerability",
+      "summary": "A use-after-free memory bug in vhost-net, QEMU's accelerated network path for virtual network cards, allows an attacker with admin rights inside a virtual machine to run code on the host machine itself.",
+      "severity": "HIGH",
+      "cvssScore": 8.2,
+      "affectedVendors": [
+        "QEMU",
+        "Proxmox",
+        "Debian",
+        "Ubuntu",
+        "Red Hat"
+      ],
+      "affectedProducts": [
+        "QEMU",
+        "Proxmox VE"
+      ],
+      "affectedVersions": [
+        "5.1.0 and later"
+      ],
+      "patchedVersions": [
+        "11.1.3-5",
+        "11.1.5",
+        "10.0.17"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Update QEMU packages and fully power-cycle/restart virtual machines on the host.",
+      "tags": [
+        "Use-After-Free",
+        "VM Escape"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+          "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+          "publishedAt": "2026-12-29T16:07:53Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T16:07:53Z",
+      "lastUpdatedAt": "2026-12-29T18:41:05.886995Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T18:41:05.886995Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-137688.json"
     },
     {
       "cveId": "CVE-2026-144980",
@@ -1754,6 +1830,137 @@
   ],
   "articles": [
     {
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "category": "breach",
+      "summary": "Google disclosed a security intrusion occurring on December 24 and 25 where a threat actor stole code for the Gemini 4 Hydrogen and Gemini 4 Carbon models from a standalone cloud environment. Google blamed an employee credential vulnerability but reported no evidence that customer data, user data, or model weights were accessed or that models were altered. The company is currently investigating the incident with law enforcement.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Google",
+        "Alphabet",
+        "Mistral AI"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "keyTakeaways": [
+        "Threat actor stole code for Gemini 4 Hydrogen and Gemini 4 Carbon models from a standalone cloud testing environment.",
+        "Google confirmed no customer data, training data, or unreleased next-generation models were accessed.",
+        "The breach highlights rising targeted efforts against AI model code and repositories."
+      ],
+      "tags": [
+        "Google",
+        "Gemini",
+        "AI",
+        "Data Breach",
+        "Credential Theft"
+      ],
+      "recordType": "article",
+      "id": "ART-D0E5F2F469",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+          "publishedAt": "2026-12-29T17:58:28Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T17:58:28Z",
+      "lastUpdatedAt": "2026-12-29T18:41:07.934807Z",
+      "path": "data/articles/2026/12/2026-12-29--securityweek--d0e5f2f469.json"
+    },
+    {
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "category": "general",
+      "summary": "Anthropic removed an intrusive device fingerprinting module named Umber Finch from Claude Desktop and disabled similar code in mobile apps following user backlash and public security disclosures. The company stated the code was part of a fraud prevention test run without malicious intent, and all collected data is being deleted.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "Umber Finch"
+      ],
+      "affectedOrganizations": [
+        "Anthropic"
+      ],
+      "affectedIndustries": [
+        "Artificial Intelligence",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Anthropic removed undocumented device fingerprinting code from Claude applications.",
+        "The module collected hardware identifiers and environment settings for fraud prevention.",
+        "User backlash highlighted a lack of transparency regarding telemetry."
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Privacy",
+        "Fingerprinting"
+      ],
+      "recordType": "article",
+      "id": "ART-DE87D45EDA",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+          "publishedAt": "2026-12-29T16:11:45Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T16:11:45Z",
+      "lastUpdatedAt": "2026-12-29T18:41:07.934402Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--de87d45eda.json"
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "category": "breach",
+      "summary": "Google disclosed that an unknown attacker exploited an employee credential vulnerability to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code on December 24 and 25, 2026. Google confirmed that access has been blocked and there are no signs of model tampering or customer data exposure.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Google"
+      ],
+      "affectedIndustries": [
+        "Artificial Intelligence",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Attackers targeted AI model source code using compromised employee credentials.",
+        "Google confirmed no customer or training data was accessed.",
+        "Highlight the increasing espionage threat against AI developers."
+      ],
+      "tags": [
+        "Google",
+        "Gemini 4",
+        "Breach",
+        "AI"
+      ],
+      "recordType": "article",
+      "id": "ART-C31AD91E91",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "publishedAt": "2026-12-29T16:11:48Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T16:11:48Z",
+      "lastUpdatedAt": "2026-12-29T18:41:07.933790Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--c31ad91e91.json"
+    },
+    {
       "title": "Hidden Claude Code data collector used on less than 10% of users",
       "category": "general",
       "summary": "Anthropic removed an inactive device-fingerprinting mechanism named Umber Finch from its Claude Desktop and mobile apps following a privacy backlash. The module, which ran as part of a fraud-prevention test, collected extensive device and system hardware specifications from a subset of users.",
@@ -3127,48 +3334,6 @@
       "publishedAt": "2026-12-28T19:59:35Z",
       "lastUpdatedAt": "2026-12-28T20:27:40.161169Z",
       "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--88d1867898.json"
-    },
-    {
-      "title": "W3C Resets All Account Passwords after Breach",
-      "category": "breach",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security incident where an unknown threat actor exploited a critical remote code execution vulnerability in the Nu HTML Checker to access account credentials, internal databases, emails, and source code between December 19 and 20, 2026.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "World Wide Web Consortium (W3C)"
-      ],
-      "affectedIndustries": [
-        "Non-Profit",
-        "Standards Organization"
-      ],
-      "keyTakeaways": [
-        "Attackers exploited a critical RCE in the Nu HTML Checker.",
-        "Stolen data included password hashes, internal databases, and board emails.",
-        "W3C reset all account passwords following the breach."
-      ],
-      "tags": [
-        "w3c",
-        "breach",
-        "rce",
-        "nu html checker"
-      ],
-      "recordType": "article",
-      "id": "ART-38D99E058A",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-          "publishedAt": "2026-12-28T17:00:39Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T17:00:39Z",
-      "lastUpdatedAt": "2026-12-28T18:34:40.464403Z",
-      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--38d99e058a.json"
     }
   ]
 }

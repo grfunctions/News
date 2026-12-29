@@ -1,0 +1,44 @@
+{
+  "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+  "category": "general",
+  "summary": "Anthropic removed an intrusive device fingerprinting module named Umber Finch from Claude Desktop and disabled similar code in mobile apps following user backlash and public security disclosures. The company stated the code was part of a fraud prevention test run without malicious intent, and all collected data is being deleted.",
+  "threatActors": [],
+  "malwareFamilies": [
+    "Umber Finch"
+  ],
+  "affectedOrganizations": [
+    "Anthropic"
+  ],
+  "affectedIndustries": [
+    "Artificial Intelligence",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "Anthropic removed undocumented device fingerprinting code from Claude applications.",
+    "The module collected hardware identifiers and environment settings for fraud prevention.",
+    "User backlash highlighted a lack of transparency regarding telemetry."
+  ],
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "Privacy",
+    "Fingerprinting"
+  ],
+  "recordType": "article",
+  "id": "ART-DE87D45EDA",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "publishedAt": "2026-12-29T16:11:45Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T16:11:45Z",
+  "lastUpdatedAt": "2026-12-29T18:41:07.934402Z",
+  "path": "data/articles/2026/12/2026-12-29--the-hacker-news--de87d45eda.json"
+}

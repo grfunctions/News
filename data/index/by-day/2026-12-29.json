@@ -1,7 +1,99 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T17:36:53.351661Z",
+  "generatedAt": "2026-12-29T18:41:07.935145Z",
   "entries": [
+    {
+      "id": "ART-D0E5F2F469",
+      "recordType": "article",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T17:58:28Z",
+      "lastUpdatedAt": "2026-12-29T18:41:07.934807Z",
+      "path": "data/articles/2026/12/2026-12-29--securityweek--d0e5f2f469.json"
+    },
+    {
+      "id": "ART-DE87D45EDA",
+      "recordType": "article",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T16:11:45Z",
+      "lastUpdatedAt": "2026-12-29T18:41:07.934402Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--de87d45eda.json"
+    },
+    {
+      "id": "ART-C31AD91E91",
+      "recordType": "article",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T16:11:48Z",
+      "lastUpdatedAt": "2026-12-29T18:41:07.933790Z",
+      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--c31ad91e91.json"
+    },
+    {
+      "id": "CVE-2026-160777",
+      "recordType": "cve",
+      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "SecurityWeek",
+        "SecurityWeek",
+        "SecurityWeek"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-29T10:25:43Z",
+      "lastUpdatedAt": "2026-12-29T18:41:07.933125Z",
+      "path": "data/cves/2026/CVE-2026-160777.json"
+    },
+    {
+      "id": "CVE-2026-137688",
+      "recordType": "cve",
+      "title": "QEMU vhost-net Use-After-Free Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 8.2,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T16:07:53Z",
+      "lastUpdatedAt": "2026-12-29T18:41:05.886995Z",
+      "path": "data/cves/2026/CVE-2026-137688.json"
+    },
     {
       "id": "ART-2F3DFF4861",
       "recordType": "article",
@@ -55,25 +147,6 @@
       "publishedAt": "2026-12-29T16:32:43Z",
       "lastUpdatedAt": "2026-12-29T17:36:53.350879Z",
       "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--2071950243.json"
-    },
-    {
-      "id": "CVE-2026-160777",
-      "recordType": "cve",
-      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
-      "severity": "CRITICAL",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "SecurityWeek",
-        "SecurityWeek"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-29T10:25:43Z",
-      "lastUpdatedAt": "2026-12-29T16:41:12.901857Z",
-      "path": "data/cves/2026/CVE-2026-160777.json"
     },
     {
       "id": "ART-71C1B6D59C",
