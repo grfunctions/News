@@ -1,0 +1,723 @@
+{
+  "runId": "2026-12-29T1940Z",
+  "trigger": "cron",
+  "status": "succeeded",
+  "startedAt": "2026-12-29T19:40:04.779014Z",
+  "finishedAt": "2026-12-29T19:42:19.158183Z",
+  "durationMs": 134422,
+  "hoursWindow": 24.0,
+  "configSnapshot": {
+    "fallbackModels": [
+      "gemini-3.5-flash-lite",
+      "gemini-helium",
+      "gemini-4-hydrogen"
+    ],
+    "keySlots": [
+      {
+        "slot": "KEY_1",
+        "configured": true
+      },
+      {
+        "slot": "KEY_2",
+        "configured": true
+      },
+      {
+        "slot": "KEY_3",
+        "configured": true
+      }
+    ],
+    "fallbackOrder": "key-first",
+    "rerunOnExhaustion": true,
+    "retentionDays": 30
+  },
+  "counts": {
+    "feedsAttempted": 8,
+    "feedsSucceeded": 8,
+    "articlesScanned": 40,
+    "cvesCreated": 4,
+    "cvesUpdated": 1,
+    "cvesSkippedUnchanged": 20,
+    "articlesSaved": 1,
+    "duplicatesMerged": 1,
+    "filesPruned": 0,
+    "totalAiAttempts": 23,
+    "rerunTriggered": false
+  },
+  "feedResults": [
+    {
+      "feedId": "the-hacker-news",
+      "feedName": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 50,
+      "matchedInWindow": 12,
+      "durationMs": 591
+    },
+    {
+      "feedId": "bleepingcomputer",
+      "feedName": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 15,
+      "matchedInWindow": 11,
+      "durationMs": 1094
+    },
+    {
+      "feedId": "securityweek",
+      "feedName": "SecurityWeek",
+      "url": "https://www.securityweek.com/feed/",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 10,
+      "matchedInWindow": 7,
+      "durationMs": 730
+    },
+    {
+      "feedId": "cisa-advisories",
+      "feedName": "CISA Advisories",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 30,
+      "matchedInWindow": 1,
+      "durationMs": 367
+    },
+    {
+      "feedId": "dark-reading",
+      "feedName": "Dark Reading",
+      "url": "https://www.darkreading.com/rss.xml",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 50,
+      "matchedInWindow": 2,
+      "durationMs": 1451
+    },
+    {
+      "feedId": "krebs-on-security",
+      "feedName": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/feed/",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 10,
+      "matchedInWindow": 0,
+      "durationMs": 162
+    },
+    {
+      "feedId": "help-net-security",
+      "feedName": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/feed/",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 10,
+      "matchedInWindow": 5,
+      "durationMs": 744
+    },
+    {
+      "feedId": "schneier-on-security",
+      "feedName": "Schneier on Security",
+      "url": "https://www.schneier.com/feed/atom/",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 10,
+      "matchedInWindow": 2,
+      "durationMs": 351
+    }
+  ],
+  "sourceAgents": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "articleInputCount": 12,
+      "cvesExtracted": 20,
+      "articlesExtracted": 5,
+      "status": "succeeded",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_2",
+      "usedRerun": false,
+      "attemptCount": 2,
+      "durationMs": 19159
+    },
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "articleInputCount": 11,
+      "cvesExtracted": 3,
+      "articlesExtracted": 8,
+      "status": "succeeded",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_2",
+      "usedRerun": false,
+      "attemptCount": 2,
+      "durationMs": 12719
+    },
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "articleInputCount": 7,
+      "cvesExtracted": 9,
+      "articlesExtracted": 4,
+      "status": "succeeded",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_2",
+      "usedRerun": false,
+      "attemptCount": 2,
+      "durationMs": 8310
+    },
+    {
+      "sourceId": "cisa-advisories",
+      "sourceName": "CISA Advisories",
+      "articleInputCount": 1,
+      "cvesExtracted": 4,
+      "articlesExtracted": 0,
+      "status": "succeeded",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_2",
+      "usedRerun": false,
+      "attemptCount": 2,
+      "durationMs": 9087
+    },
+    {
+      "sourceId": "dark-reading",
+      "sourceName": "Dark Reading",
+      "articleInputCount": 2,
+      "cvesExtracted": 0,
+      "articlesExtracted": 2,
+      "status": "succeeded",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_2",
+      "usedRerun": false,
+      "attemptCount": 2,
+      "durationMs": 6160
+    },
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "articleInputCount": 5,
+      "cvesExtracted": 0,
+      "articlesExtracted": 5,
+      "status": "succeeded",
+      "usedModel": "gemini-4-hydrogen",
+      "usedKeySlot": "KEY_3",
+      "usedRerun": false,
+      "attemptCount": 9,
+      "durationMs": 63720
+    },
+    {
+      "sourceId": "schneier-on-security",
+      "sourceName": "Schneier on Security",
+      "articleInputCount": 2,
+      "cvesExtracted": 0,
+      "articlesExtracted": 2,
+      "status": "succeeded",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_2",
+      "usedRerun": false,
+      "attemptCount": 2,
+      "durationMs": 2652
+    }
+  ],
+  "dedupActions": [
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-137688",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-157642",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-139281",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-152654",
+      "action": "skipped_existing",
+      "sourcesCount": 3,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-139968",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-155261",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-125615",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-144980",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-81735",
+      "action": "updated",
+      "sourcesCount": 2,
+      "note": "Updated canonical record from rev 1 to 2.",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_2",
+      "usedRerun": false
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2025-66414",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-95855",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-77359",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-90436",
+      "action": "skipped_existing",
+      "sourcesCount": 4,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160619",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160620",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160621",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160616",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160617",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-150054",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160618",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160777",
+      "action": "skipped_existing",
+      "sourcesCount": 3,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2020-15175",
+      "action": "created",
+      "sourcesCount": 1,
+      "note": "Created from CISA Advisories."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-52728",
+      "action": "created",
+      "sourcesCount": 1,
+      "note": "Created from CISA Advisories."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-149358",
+      "action": "created",
+      "sourcesCount": 1,
+      "note": "Created from CISA Advisories."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-161211",
+      "action": "created",
+      "sourcesCount": 1,
+      "note": "Created from CISA Advisories."
+    }
+  ],
+  "pruneSummary": {
+    "retentionDays": 30,
+    "cutoffIso": "2026-11-29T19:42:19.158183Z",
+    "cvesDeleted": 0,
+    "articlesDeleted": 0,
+    "manifestsDeleted": 0,
+    "runsDeleted": 0
+  },
+  "attempts": [
+    {
+      "id": "extract:the-hacker-news-1",
+      "agent": "extract:the-hacker-news",
+      "taskLabel": "Extract The Hacker News (12 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 123,
+      "timestamp": "2026-12-29T19:40:10.272575Z"
+    },
+    {
+      "id": "extract:the-hacker-news-2",
+      "agent": "extract:the-hacker-news",
+      "taskLabel": "Extract The Hacker News (12 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 19035,
+      "timestamp": "2026-12-29T19:40:10.396129Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-3",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (11 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 110,
+      "timestamp": "2026-12-29T19:40:29.432499Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-4",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (11 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 12608,
+      "timestamp": "2026-12-29T19:40:29.543047Z"
+    },
+    {
+      "id": "extract:securityweek-5",
+      "agent": "extract:securityweek",
+      "taskLabel": "Extract SecurityWeek (7 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 109,
+      "timestamp": "2026-12-29T19:40:42.151733Z"
+    },
+    {
+      "id": "extract:securityweek-6",
+      "agent": "extract:securityweek",
+      "taskLabel": "Extract SecurityWeek (7 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 8200,
+      "timestamp": "2026-12-29T19:40:42.261352Z"
+    },
+    {
+      "id": "extract:cisa-advisories-7",
+      "agent": "extract:cisa-advisories",
+      "taskLabel": "Extract CISA Advisories (1 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 80,
+      "timestamp": "2026-12-29T19:40:50.462381Z"
+    },
+    {
+      "id": "extract:cisa-advisories-8",
+      "agent": "extract:cisa-advisories",
+      "taskLabel": "Extract CISA Advisories (1 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 9006,
+      "timestamp": "2026-12-29T19:40:50.543355Z"
+    },
+    {
+      "id": "extract:dark-reading-9",
+      "agent": "extract:dark-reading",
+      "taskLabel": "Extract Dark Reading (2 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 86,
+      "timestamp": "2026-12-29T19:40:59.549932Z"
+    },
+    {
+      "id": "extract:dark-reading-10",
+      "agent": "extract:dark-reading",
+      "taskLabel": "Extract Dark Reading (2 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 6074,
+      "timestamp": "2026-12-29T19:40:59.636320Z"
+    },
+    {
+      "id": "extract:help-net-security-11",
+      "agent": "extract:help-net-security",
+      "taskLabel": "Extract Help Net Security (5 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 97,
+      "timestamp": "2026-12-29T19:41:05.710699Z"
+    },
+    {
+      "id": "extract:help-net-security-12",
+      "agent": "extract:help-net-security",
+      "taskLabel": "Extract Help Net Security (5 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 1430,
+      "timestamp": "2026-12-29T19:41:05.807939Z"
+    },
+    {
+      "id": "extract:help-net-security-13",
+      "agent": "extract:help-net-security",
+      "taskLabel": "Extract Help Net Security (5 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_3",
+      "pass": "initial",
+      "attemptIndex": 3,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 3788,
+      "timestamp": "2026-12-29T19:41:07.238619Z"
+    },
+    {
+      "id": "extract:help-net-security-14",
+      "agent": "extract:help-net-security",
+      "taskLabel": "Extract Help Net Security (5 articles)",
+      "model": "gemini-helium",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 4,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 96,
+      "timestamp": "2026-12-29T19:41:11.027431Z"
+    },
+    {
+      "id": "extract:help-net-security-15",
+      "agent": "extract:help-net-security",
+      "taskLabel": "Extract Help Net Security (5 articles)",
+      "model": "gemini-helium",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 5,
+      "status": "error",
+      "error": "The read operation timed out",
+      "durationMs": 20055,
+      "timestamp": "2026-12-29T19:41:11.124055Z"
+    },
+    {
+      "id": "extract:help-net-security-16",
+      "agent": "extract:help-net-security",
+      "taskLabel": "Extract Help Net Security (5 articles)",
+      "model": "gemini-helium",
+      "keySlot": "KEY_3",
+      "pass": "initial",
+      "attemptIndex": 6,
+      "status": "error",
+      "error": "The read operation timed out",
+      "durationMs": 20040,
+      "timestamp": "2026-12-29T19:41:31.179213Z"
+    },
+    {
+      "id": "extract:help-net-security-17",
+      "agent": "extract:help-net-security",
+      "taskLabel": "Extract Help Net Security (5 articles)",
+      "model": "gemini-4-hydrogen",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 7,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 131,
+      "timestamp": "2026-12-29T19:41:51.220068Z"
+    },
+    {
+      "id": "extract:help-net-security-18",
+      "agent": "extract:help-net-security",
+      "taskLabel": "Extract Help Net Security (5 articles)",
+      "model": "gemini-4-hydrogen",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 8,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-4-hydrogen is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 7694,
+      "timestamp": "2026-12-29T19:41:51.351979Z"
+    },
+    {
+      "id": "extract:help-net-security-19",
+      "agent": "extract:help-net-security",
+      "taskLabel": "Extract Help Net Security (5 articles)",
+      "model": "gemini-4-hydrogen",
+      "keySlot": "KEY_3",
+      "pass": "initial",
+      "attemptIndex": 9,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 10384,
+      "timestamp": "2026-12-29T19:41:59.046895Z"
+    },
+    {
+      "id": "extract:schneier-on-security-20",
+      "agent": "extract:schneier-on-security",
+      "taskLabel": "Extract Schneier on Security (2 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 96,
+      "timestamp": "2026-12-29T19:42:09.431206Z"
+    },
+    {
+      "id": "extract:schneier-on-security-21",
+      "agent": "extract:schneier-on-security",
+      "taskLabel": "Extract Schneier on Security (2 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 2556,
+      "timestamp": "2026-12-29T19:42:09.527396Z"
+    },
+    {
+      "id": "update:CVE-2026-81735-22",
+      "agent": "update:CVE-2026-81735",
+      "taskLabel": "Update existing CVE-2026-81735 with 1 new source(s)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 90,
+      "timestamp": "2026-12-29T19:42:12.084443Z"
+    },
+    {
+      "id": "update:CVE-2026-81735-23",
+      "agent": "update:CVE-2026-81735",
+      "taskLabel": "Update existing CVE-2026-81735 with 1 new source(s)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 6980,
+      "timestamp": "2026-12-29T19:42:12.174826Z"
+    }
+  ]
+}

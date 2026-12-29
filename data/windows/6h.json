@@ -1,15 +1,293 @@
 {
   "windowHours": 6,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T18:41:07.935145Z",
-  "windowStart": "2026-12-29T12:41:07.935145Z",
-  "windowEnd": "2026-12-29T18:41:07.935145Z",
+  "generatedAt": "2026-12-29T19:42:19.158183Z",
+  "windowStart": "2026-12-29T13:42:19.158183Z",
+  "windowEnd": "2026-12-29T19:42:19.158183Z",
   "counts": {
-    "total": 24,
-    "cves": 9,
-    "articles": 15
+    "total": 28,
+    "cves": 14,
+    "articles": 14
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-161211",
+      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability, enabling exploitation in real-world threat scenarios.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Validator"
+      ],
+      "affectedProducts": [
+        "Nu.Validator"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Improper Control of Generation of Code",
+      "remediation": "Apply vendor-supplied patches or updates according to CISA KEV guidelines and BOD 26-04.",
+      "tags": [
+        "CISA KEV",
+        "Active Exploitation"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-29T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-29T19:42:19.157429Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T19:42:19.157429Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-161211.json"
+    },
+    {
+      "cveId": "CVE-2026-149358",
+      "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "summary": "CAREL boss Supervisors utilize weak credentials, allowing attackers to potentially compromise affected systems due to inadequate authentication mechanisms.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "CAREL"
+      ],
+      "affectedProducts": [
+        "boss Supervisors"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Use of Weak Credentials",
+      "remediation": "Apply vendor-supplied patches or updates, and enforce strong credentials according to CISA KEV guidelines and BOD 26-04.",
+      "tags": [
+        "CISA KEV",
+        "Active Exploitation"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-29T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-29T19:42:19.157237Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T19:42:19.157237Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-149358.json"
+    },
+    {
+      "cveId": "CVE-2026-52728",
+      "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "summary": "The pluginsGLPI GenericObject component contains an improper control of generation of code vulnerability, which can be leveraged by malicious actors in active attacks.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Teclib"
+      ],
+      "affectedProducts": [
+        "pluginsGLPI GenericObject"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Improper Control of Generation of Code",
+      "remediation": "Apply vendor-supplied patches or updates according to CISA KEV guidelines and BOD 26-04.",
+      "tags": [
+        "CISA KEV",
+        "Active Exploitation"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-29T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-29T19:42:19.157037Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T19:42:19.157037Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-52728.json"
+    },
+    {
+      "cveId": "CVE-2020-15175",
+      "title": "Teclib GLPI Files or Directories Accessible Vulnerability",
+      "summary": "Teclib GLPI contains a vulnerability where files or directories are accessible to external parties, leading to potential unauthorized information exposure or exploitation.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Teclib"
+      ],
+      "affectedProducts": [
+        "GLPI"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Files or Directories Accessible to External Parties",
+      "remediation": "Apply vendor-supplied patches or updates according to CISA KEV guidelines and BOD 26-04.",
+      "tags": [
+        "CISA KEV",
+        "Active Exploitation"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-29T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-29T19:42:19.156793Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T19:42:19.156793Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2020/CVE-2020-15175.json"
+    },
+    {
+      "cveId": "CVE-2026-81735",
+      "title": "ByteDance UI-TARS Missing Authentication Arbitrary Command Execution",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence agent, is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. MCP servers in HTTP mode listen on every network interface and never ask for credentials, allowing attackers to obtain a shell or access to files.",
+      "severity": "CRITICAL",
+      "cvssScore": 10.0,
+      "affectedVendors": [
+        "ByteDance"
+      ],
+      "affectedProducts": [
+        "UI-TARS",
+        "UI-TARS-desktop",
+        "mcp-http-server",
+        "agent-infra/mcp-server-commands",
+        "agent-infra/mcp-server-filesystem"
+      ],
+      "affectedVersions": [
+        "mcp-http-server version 1.2.4",
+        "@agent-infra/mcp-server-commands version 1.2.29",
+        "@agent-infra/mcp-server-filesystem version 1.2.29",
+        "1.2.4"
+      ],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": true,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Remove the project if possible, check for unexpected child processes, pass --host 127.0.0.1 to set the host explicitly, switch affected MCP servers to stdio mode, isolate them, and rotate accessible SSH keys, cloud credentials, and authentication tokens.",
+      "tags": [
+        "ActiveExploitation",
+        "KEV",
+        "RCE",
+        "AI Agent",
+        "Active Exploitation",
+        "ByteDance"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "publishedAt": "2026-12-29T07:50:25Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+          "publishedAt": "2026-12-29T19:17:32Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-29T07:50:25Z",
+      "lastUpdatedAt": "2026-12-29T19:42:19.155480Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T09:42:52.426075Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T19:42:19.155480Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-81735.json"
+    },
     {
       "cveId": "CVE-2026-160777",
       "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
@@ -593,6 +871,51 @@
   ],
   "articles": [
     {
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "category": "general",
+      "summary": "Anthropic confirmed the removal of a device-fingerprinting mechanism named Umber Finch from Claude Desktop and mobile apps, which was used in a fraud-prevention test. The data collector gathered extensive device, hardware, and network details without authorization from a subset of users, leading to privacy backlash.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "Umber Finch"
+      ],
+      "affectedOrganizations": [
+        "Anthropic"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "keyTakeaways": [
+        "Anthropic removed a hidden device fingerprinting data collector called Umber Finch from Claude apps.",
+        "The module collected hardware, device, and network specs as part of an unannounced fraud prevention test.",
+        "Users are advised to update to the latest versions of Claude Code to completely eliminate the inactive code."
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Privacy",
+        "Fingerprinting",
+        "Data Collection"
+      ],
+      "recordType": "article",
+      "id": "ART-EAF74871C5",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+          "publishedAt": "2026-12-29T19:17:32Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T19:17:32Z",
+      "lastUpdatedAt": "2026-12-29T19:42:19.157772Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--eaf74871c5.json"
+    },
+    {
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
       "category": "breach",
       "summary": "Google disclosed a security intrusion occurring on December 24 and 25 where a threat actor stole code for the Gemini 4 Hydrogen and Gemini 4 Carbon models from a standalone cloud environment. Google blamed an employee credential vulnerability but reported no evidence that customer data, user data, or model weights were accessed or that models were altered. The company is currently investigating the incident with law enforcement.",
@@ -1148,103 +1471,6 @@
       "publishedAt": "2026-12-29T12:31:15Z",
       "lastUpdatedAt": "2026-12-29T13:52:10.648489Z",
       "path": "data/articles/2026/12/2026-12-29--the-hacker-news--9b064897a5.json"
-    },
-    {
-      "title": "On the AI Cryptography “Crisis”",
-      "category": "general",
-      "summary": "This article discusses the limitations of AI in breaking cryptographic systems, noting that conventional software security and legacy implementation flaws (such as weak DKIM keys persisting for years) represent much greater and more prevalent real-world risks.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Amazon",
-        "Apple",
-        "Dell",
-        "eBay",
-        "HP",
-        "HSBC",
-        "LinkedIn",
-        "Match.com",
-        "PayPal",
-        "Twitter",
-        "Yahoo"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Financial Services",
-        "Telecommunications"
-      ],
-      "keyTakeaways": [
-        "AI is unlikely to break modern well-implemented cryptographic systems in the near future.",
-        "Legacy weak cryptographic configurations, such as outdated DKIM keys, remain widespread but often go unexploited because they protect low-value targets.",
-        "Software security flaws and spoofing vulnerabilities are far more dangerous than theoretical cryptographic weaknesses."
-      ],
-      "tags": [
-        "AI",
-        "cryptography",
-        "DKIM",
-        "email security"
-      ],
-      "recordType": "article",
-      "id": "ART-83A02A9851",
-      "sources": [
-        {
-          "sourceId": "schneier-on-security",
-          "sourceName": "Schneier on Security",
-          "title": "On the AI Cryptography “Crisis”",
-          "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-          "publishedAt": "2026-12-29T12:04:53Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:04:53Z",
-      "lastUpdatedAt": "2026-12-29T12:43:19.224849Z",
-      "path": "data/articles/2026/12/2026-12-29--schneier-on-security--83a02a9851.json"
-    },
-    {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "category": "breach",
-      "summary": "Red Hat has taken its Ansible Galaxy public registry offline after attackers exploited a zero-day flaw in its import worker to compromise production infrastructure. The attackers stole Galaxy administrator credentials, API tokens, GitHub OAuth tokens, and database passwords.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Red Hat",
-        "Ansible Galaxy"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Software Development"
-      ],
-      "keyTakeaways": [
-        "Ansible Galaxy was taken offline following a security breach on December 7.",
-        "Attackers stole API tokens, GitHub tokens, database passwords, and AWS keys.",
-        "Users are advised to check downloaded collections for integrity and rotate credentials."
-      ],
-      "tags": [
-        "Ansible",
-        "Red Hat",
-        "Breach",
-        "Zero-Day",
-        "Registry"
-      ],
-      "recordType": "article",
-      "id": "ART-384C237EC4",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Red Hat takes Ansible Galaxy offline following security breach",
-          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-          "publishedAt": "2026-12-29T12:28:42Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:28:42Z",
-      "lastUpdatedAt": "2026-12-29T12:43:19.224102Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--384c237ec4.json"
     }
   ]
 }
