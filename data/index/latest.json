@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:36:13.752726Z",
+  "generatedAt": "2026-12-29T21:31:29.156597Z",
   "retentionDays": 30,
   "counts": {
     "total": 139,
@@ -12,6 +12,147 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "CVE-2026-160618",
+      "recordType": "cve",
+      "title": "PaperCut MF Arbitrary File Write Vulnerability",
+      "severity": "MEDIUM",
+      "cvssScore": 5.9,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "The Hacker News",
+        "BleepingComputer"
+      ],
+      "sourceCount": 4,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:29.155502Z",
+      "path": "data/cves/2026/CVE-2026-160618.json"
+    },
+    {
+      "id": "CVE-2026-150054",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Weak Release Station Tokens",
+      "severity": "MEDIUM",
+      "cvssScore": 6.3,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "BleepingComputer"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:27.110521Z",
+      "path": "data/cves/2026/CVE-2026-150054.json"
+    },
+    {
+      "id": "CVE-2026-160617",
+      "recordType": "cve",
+      "title": "PaperCut External API Incomplete Deny List Information Disclosure",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "BleepingComputer"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:25.936397Z",
+      "path": "data/cves/2026/CVE-2026-160617.json"
+    },
+    {
+      "id": "CVE-2026-160616",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Low-Privilege API Configuration Change and Permission Check Bypass",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "BleepingComputer"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:22.816231Z",
+      "path": "data/cves/2026/CVE-2026-160616.json"
+    },
+    {
+      "id": "CVE-2026-160621",
+      "recordType": "cve",
+      "title": "PaperCut MF Card Number Conversion Script Code Execution",
+      "severity": "HIGH",
+      "cvssScore": 7.5,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "BleepingComputer"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:20.474072Z",
+      "path": "data/cves/2026/CVE-2026-160621.json"
+    },
+    {
+      "id": "CVE-2026-160620",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Username Normalization Privilege Escalation",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "BleepingComputer"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:19.261695Z",
+      "path": "data/cves/2026/CVE-2026-160620.json"
+    },
+    {
+      "id": "CVE-2026-160619",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "BleepingComputer"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:17.429668Z",
+      "path": "data/cves/2026/CVE-2026-160619.json"
+    },
     {
       "id": "ART-E19CCFCF9C",
       "recordType": "article",
@@ -747,139 +888,6 @@
       "publishedAt": "2026-12-28T16:27:40Z",
       "lastUpdatedAt": "2026-12-29T09:43:27.726707Z",
       "path": "data/cves/2025/CVE-2025-55182.json"
-    },
-    {
-      "id": "CVE-2026-160618",
-      "recordType": "cve",
-      "title": "PaperCut MF Arbitrary File Write Vulnerability",
-      "severity": "MEDIUM",
-      "cvssScore": 5.9,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:26.151449Z",
-      "path": "data/cves/2026/CVE-2026-160618.json"
-    },
-    {
-      "id": "CVE-2026-150054",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Weak Release Station Tokens",
-      "severity": "MEDIUM",
-      "cvssScore": 6.3,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:24.943955Z",
-      "path": "data/cves/2026/CVE-2026-150054.json"
-    },
-    {
-      "id": "CVE-2026-160617",
-      "recordType": "cve",
-      "title": "PaperCut MF External API Incomplete Deny List Information Disclosure",
-      "severity": "HIGH",
-      "cvssScore": 7.1,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:18.031429Z",
-      "path": "data/cves/2026/CVE-2026-160617.json"
-    },
-    {
-      "id": "CVE-2026-160616",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Low-Privilege API Configuration Change and Permission Check Bypass",
-      "severity": "HIGH",
-      "cvssScore": 7.1,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:12.668185Z",
-      "path": "data/cves/2026/CVE-2026-160616.json"
-    },
-    {
-      "id": "CVE-2026-160621",
-      "recordType": "cve",
-      "title": "PaperCut MF Card Number Conversion Script Code Execution",
-      "severity": "HIGH",
-      "cvssScore": 7.5,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:04.167646Z",
-      "path": "data/cves/2026/CVE-2026-160621.json"
-    },
-    {
-      "id": "CVE-2026-160620",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Username Normalization Privilege Escalation",
-      "severity": "CRITICAL",
-      "cvssScore": 9.2,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:02.320413Z",
-      "path": "data/cves/2026/CVE-2026-160620.json"
-    },
-    {
-      "id": "CVE-2026-160619",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
-      "severity": "CRITICAL",
-      "cvssScore": 9.2,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:42:59.531810Z",
-      "path": "data/cves/2026/CVE-2026-160619.json"
     },
     {
       "id": "CVE-2026-77359",

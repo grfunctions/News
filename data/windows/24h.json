@@ -1,15 +1,643 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T20:36:13.752726Z",
-  "windowStart": "2026-12-28T20:36:13.752726Z",
-  "windowEnd": "2026-12-29T20:36:13.752726Z",
+  "generatedAt": "2026-12-29T21:31:29.156597Z",
+  "windowStart": "2026-12-28T21:31:29.156597Z",
+  "windowEnd": "2026-12-29T21:31:29.156597Z",
   "counts": {
     "total": 67,
     "cves": 31,
     "articles": 36
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-160618",
+      "title": "PaperCut MF Arbitrary File Write Vulnerability",
+      "summary": "PaperCut NG and MF fail to properly validate the destination folder supplied with scan jobs submitted through an external API, allowing attackers with privileged access to write files to any writable folder where scan-to-folder is configured.",
+      "severity": "MEDIUM",
+      "cvssScore": 5.9,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut MF",
+        "PaperCut NG"
+      ],
+      "affectedVersions": [
+        "24.x and earlier",
+        "25.x",
+        "26.x"
+      ],
+      "patchedVersions": [
+        "26.0.8",
+        "25.0.15"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Arbitrary File Write",
+      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
+      "tags": [
+        "PaperCut",
+        "zero-day"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "publishedAt": "2026-12-29T16:11:48Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        }
+      ],
+      "sourceCount": 4,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:29.155502Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.088143Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:26.151449Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:29.155502Z",
+          "action": "updated",
+          "summary": "Updated with 2 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News",
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160618.json"
+    },
+    {
+      "cveId": "CVE-2026-150054",
+      "title": "PaperCut NG/MF Weak Release Station Tokens",
+      "summary": "Weak Release Station tokens allow an unauthenticated attacker to view, redirect, or cancel held print jobs where the interface is reachable, and create internal accounts where internal user management is enabled. Remote unauthenticated attackers can obtain tokens if the interface is accessible from the internet, enabling authorization checks bypass.",
+      "severity": "MEDIUM",
+      "cvssScore": 6.3,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut NG",
+        "PaperCut MF"
+      ],
+      "affectedVersions": [
+        "24.x and earlier",
+        "25.x",
+        "26.x"
+      ],
+      "patchedVersions": [
+        "26.0.8",
+        "25.0.15"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Authentication Bypass",
+      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
+      "tags": [
+        "PaperCut",
+        "zero-day"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:27.110521Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.088058Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:24.943955Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:27.110521Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-150054.json"
+    },
+    {
+      "cveId": "CVE-2026-160617",
+      "title": "PaperCut External API Incomplete Deny List Information Disclosure",
+      "summary": "An external API issue in PaperCut NG and MF restricts read access to configuration values based on an incomplete deny list, allowing authenticated attackers with access to the API from an allowed address to retrieve sensitive settings values.",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut MF",
+        "PaperCut NG"
+      ],
+      "affectedVersions": [
+        "24.x and earlier",
+        "25.x",
+        "26.x"
+      ],
+      "patchedVersions": [
+        "26.0.8",
+        "25.0.15"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Information Disclosure",
+      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
+      "tags": [
+        "PaperCut",
+        "zero-day"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:25.936397Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087972Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:18.031429Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:25.936397Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160617.json"
+    },
+    {
+      "cveId": "CVE-2026-160616",
+      "title": "PaperCut NG/MF Low-Privilege API Configuration Change and Permission Check Bypass",
+      "summary": "An authenticated low-privilege user with API access can modify restricted configuration and integration settings due to a lack of permission checks enforcement in external APIs, removing security controls. This vulnerability has been targeted in the wild.",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut NG",
+        "PaperCut MF"
+      ],
+      "affectedVersions": [
+        "24.x and earlier",
+        "25.x",
+        "26.x"
+      ],
+      "patchedVersions": [
+        "25.0.15",
+        "26.0.8"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Access Control Bypass",
+      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
+      "tags": [
+        "PaperCut",
+        "zero-day"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:22.816231Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087885Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:12.668185Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:22.816231Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160616.json"
+    },
+    {
+      "cveId": "CVE-2026-160621",
+      "title": "PaperCut MF Card Number Conversion Script Code Execution",
+      "summary": "PaperCut MF and NG allow arbitrary code execution through card number conversion scripts on installations upgraded from versions prior to 22.1.1 that maintained a legacy setting where retained legacy configuration enables scripts to be executed.",
+      "severity": "HIGH",
+      "cvssScore": 7.5,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut MF",
+        "PaperCut NG"
+      ],
+      "affectedVersions": [
+        "26.x",
+        "25.x",
+        "24.x and earlier",
+        "Upgraded from versions earlier than 22.1.1"
+      ],
+      "patchedVersions": [
+        "26.0.8",
+        "25.0.15"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
+      "tags": [
+        "PaperCut",
+        "zero-day"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:20.474072Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087791Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:04.167646Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:20.474072Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160621.json"
+    },
+    {
+      "cveId": "CVE-2026-160620",
+      "title": "PaperCut NG/MF Username Normalization Privilege Escalation",
+      "summary": "PaperCut NG and MF determine user access rights using a normalized username form rather than the authenticated account, enabling an attacker to register a username that normalizes to an administrator's and gain admin privileges due to improper Unicode handling.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut NG",
+        "PaperCut MF"
+      ],
+      "affectedVersions": [
+        "24.x and earlier",
+        "25.x",
+        "26.x"
+      ],
+      "patchedVersions": [
+        "26.0.8",
+        "25.0.15"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Privilege Escalation",
+      "remediation": "Upgrade to PaperCut 26.0.8 or 25.0.15.",
+      "tags": [
+        "PaperCut",
+        "Privilege Escalation",
+        "zero-day"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:19.261695Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087690Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:02.320413Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:19.261695Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160620.json"
+    },
+    {
+      "cveId": "CVE-2026-160619",
+      "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
+      "summary": "PaperCut NG and MF contain a critical vulnerability involving Java deserialization in device integrations and sensitive file locations, allowing an unauthenticated attacker with network access and a crafted file to execute code with Application Server privileges. This flaw forms part of a chain of vulnerabilities exploited in active zero-day attacks.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut NG",
+        "PaperCut MF"
+      ],
+      "affectedVersions": [
+        "24.x and earlier",
+        "25.x",
+        "26.x"
+      ],
+      "patchedVersions": [
+        "26.0.8",
+        "25.0.15"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Upgrade PaperCut NG and MF to versions 26.0.8 or 25.0.15 as soon as possible.",
+      "tags": [
+        "PaperCut",
+        "RCE",
+        "Deserialization",
+        "zero-day"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-29T21:31:17.429668Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087559Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:42:59.531810Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:17.429668Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160619.json"
+    },
     {
       "cveId": "CVE-2026-161211",
       "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
@@ -1230,512 +1858,6 @@
         }
       ],
       "path": "data/cves/2025/CVE-2025-55182.json"
-    },
-    {
-      "cveId": "CVE-2026-160618",
-      "title": "PaperCut MF Arbitrary File Write Vulnerability",
-      "summary": "PaperCut MF fails to properly validate the destination folder supplied with scan jobs submitted through an external API, allowing attackers with privileged access to write files to any writable folder where scan-to-folder is configured.",
-      "severity": "MEDIUM",
-      "cvssScore": 5.9,
-      "affectedVendors": [
-        "PaperCut"
-      ],
-      "affectedProducts": [
-        "PaperCut MF"
-      ],
-      "affectedVersions": [
-        "26.x",
-        "25.x"
-      ],
-      "patchedVersions": [
-        "26.0.8",
-        "25.0.15"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Arbitrary File Write",
-      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
-      "tags": [
-        "PaperCut",
-        "zero-day"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-          "publishedAt": "2026-12-29T03:36:54Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-          "publishedAt": "2026-12-29T08:42:00Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:26.151449Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.088143Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:26.151449Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160618.json"
-    },
-    {
-      "cveId": "CVE-2026-150054",
-      "title": "PaperCut NG/MF Weak Release Station Tokens",
-      "summary": "Weak Release Station tokens allow an unauthenticated attacker to view, redirect, or cancel held print jobs where the interface is reachable, and create internal accounts where internal user management is enabled. Remote unauthenticated attackers can obtain tokens if the interface is accessible from the internet, enabling authorization checks bypass.",
-      "severity": "MEDIUM",
-      "cvssScore": 6.3,
-      "affectedVendors": [
-        "PaperCut"
-      ],
-      "affectedProducts": [
-        "PaperCut NG",
-        "PaperCut MF"
-      ],
-      "affectedVersions": [
-        "26.x",
-        "25.x"
-      ],
-      "patchedVersions": [
-        "26.0.8",
-        "25.0.15"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Authentication Bypass",
-      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
-      "tags": [
-        "PaperCut",
-        "zero-day"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-          "publishedAt": "2026-12-29T03:36:54Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-          "publishedAt": "2026-12-29T08:42:00Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:24.943955Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.088058Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:24.943955Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-150054.json"
-    },
-    {
-      "cveId": "CVE-2026-160617",
-      "title": "PaperCut MF External API Incomplete Deny List Information Disclosure",
-      "summary": "An external API issue in PaperCut MF restricts read access to configuration values based on an incomplete deny list, allowing authenticated attackers with access to the API from an allowed address to retrieve sensitive settings values.",
-      "severity": "HIGH",
-      "cvssScore": 7.1,
-      "affectedVendors": [
-        "PaperCut"
-      ],
-      "affectedProducts": [
-        "PaperCut MF"
-      ],
-      "affectedVersions": [
-        "26.x",
-        "25.x"
-      ],
-      "patchedVersions": [
-        "26.0.8",
-        "25.0.15"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Information Disclosure",
-      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
-      "tags": [
-        "PaperCut",
-        "zero-day"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-          "publishedAt": "2026-12-29T03:36:54Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-          "publishedAt": "2026-12-29T08:42:00Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:18.031429Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087972Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:18.031429Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160617.json"
-    },
-    {
-      "cveId": "CVE-2026-160616",
-      "title": "PaperCut NG/MF Low-Privilege API Configuration Change and Permission Check Bypass",
-      "summary": "An authenticated low-privilege user with API access can modify restricted configuration and integration settings due to a lack of permission checks enforcement in external APIs, removing security controls. This vulnerability has been targeted in the wild.",
-      "severity": "HIGH",
-      "cvssScore": 7.1,
-      "affectedVendors": [
-        "PaperCut"
-      ],
-      "affectedProducts": [
-        "PaperCut NG",
-        "PaperCut MF"
-      ],
-      "affectedVersions": [
-        "26.x",
-        "25.x"
-      ],
-      "patchedVersions": [
-        "26.0.8",
-        "25.0.15"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Access Control Bypass",
-      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
-      "tags": [
-        "PaperCut",
-        "zero-day"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-          "publishedAt": "2026-12-29T03:36:54Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-          "publishedAt": "2026-12-29T08:42:00Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:12.668185Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087885Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:12.668185Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160616.json"
-    },
-    {
-      "cveId": "CVE-2026-160621",
-      "title": "PaperCut MF Card Number Conversion Script Code Execution",
-      "summary": "PaperCut MF and NG allow code execution through card number conversion scripts on installations upgraded from versions prior to 22.1.1 that maintained a legacy setting where retained legacy configuration enables scripts to be executed.",
-      "severity": "HIGH",
-      "cvssScore": 7.5,
-      "affectedVendors": [
-        "PaperCut"
-      ],
-      "affectedProducts": [
-        "PaperCut MF",
-        "PaperCut NG"
-      ],
-      "affectedVersions": [
-        "26.x",
-        "25.x",
-        "Upgraded from versions earlier than 22.1.1"
-      ],
-      "patchedVersions": [
-        "26.0.8",
-        "25.0.15"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
-      "tags": [
-        "PaperCut",
-        "zero-day"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-          "publishedAt": "2026-12-29T03:36:54Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-          "publishedAt": "2026-12-29T08:42:00Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:04.167646Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087791Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:04.167646Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160621.json"
-    },
-    {
-      "cveId": "CVE-2026-160620",
-      "title": "PaperCut NG/MF Username Normalization Privilege Escalation",
-      "summary": "PaperCut NG and MF determine user access rights using a normalized username form rather than the authenticated account, enabling an attacker to register a username that normalizes to an administrator's and gain admin privileges due to improper Unicode handling.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.2,
-      "affectedVendors": [
-        "PaperCut"
-      ],
-      "affectedProducts": [
-        "PaperCut NG",
-        "PaperCut MF"
-      ],
-      "affectedVersions": [
-        "26.x",
-        "25.x"
-      ],
-      "patchedVersions": [
-        "26.0.8",
-        "25.0.15"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Privilege Escalation",
-      "remediation": "Upgrade to PaperCut 26.0.8 or 25.0.15.",
-      "tags": [
-        "PaperCut",
-        "Privilege Escalation",
-        "zero-day"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-          "publishedAt": "2026-12-29T03:36:54Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-          "publishedAt": "2026-12-29T08:42:00Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:43:02.320413Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087690Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:02.320413Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160620.json"
-    },
-    {
-      "cveId": "CVE-2026-160619",
-      "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
-      "summary": "PaperCut NG and MF contain a critical vulnerability involving Java deserialization in device integrations and sensitive file locations, allowing an unauthenticated attacker with network access and a crafted file to execute code with Application Server privileges.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.2,
-      "affectedVendors": [
-        "PaperCut"
-      ],
-      "affectedProducts": [
-        "PaperCut NG",
-        "PaperCut MF"
-      ],
-      "affectedVersions": [
-        "26.x",
-        "25.x"
-      ],
-      "patchedVersions": [
-        "26.0.8",
-        "25.0.15"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Upgrade PaperCut NG and MF to versions 26.0.8 or 25.0.15 as soon as possible.",
-      "tags": [
-        "PaperCut",
-        "RCE",
-        "Deserialization",
-        "zero-day"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-          "publishedAt": "2026-12-29T03:36:54Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-          "publishedAt": "2026-12-29T08:42:00Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T09:42:59.531810Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087559Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:42:59.531810Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160619.json"
     },
     {
       "cveId": "CVE-2026-77359",
