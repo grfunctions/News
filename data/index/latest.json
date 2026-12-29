@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:43:34.630645Z",
+  "generatedAt": "2026-12-29T16:41:12.902568Z",
   "retentionDays": 30,
   "counts": {
     "total": 126,
@@ -12,6 +12,25 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "CVE-2026-160777",
+      "recordType": "cve",
+      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "SecurityWeek",
+        "SecurityWeek"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T10:25:43Z",
+      "lastUpdatedAt": "2026-12-29T16:41:12.901857Z",
+      "path": "data/cves/2026/CVE-2026-160777.json"
+    },
     {
       "id": "ART-71C1B6D59C",
       "recordType": "article",
@@ -378,24 +397,6 @@
       "publishedAt": "2026-12-29T03:48:40Z",
       "lastUpdatedAt": "2026-12-29T10:44:16.701863Z",
       "path": "data/articles/2026/12/2026-12-29--the-hacker-news--25292a9e20.json"
-    },
-    {
-      "id": "CVE-2026-160777",
-      "recordType": "cve",
-      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
-      "severity": "CRITICAL",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "SecurityWeek"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T10:25:43Z",
-      "lastUpdatedAt": "2026-12-29T10:44:16.701408Z",
-      "path": "data/cves/2026/CVE-2026-160777.json"
     },
     {
       "id": "ART-FD70D8DD5E",

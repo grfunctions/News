@@ -1,0 +1,828 @@
+{
+  "runId": "2026-12-29T1637Z",
+  "trigger": "cron",
+  "status": "partial",
+  "startedAt": "2026-12-29T16:37:48.415765Z",
+  "finishedAt": "2026-12-29T16:41:12.902568Z",
+  "durationMs": 204512,
+  "hoursWindow": 24.0,
+  "configSnapshot": {
+    "fallbackModels": [
+      "gemini-3.5-flash-lite",
+      "gemini-helium",
+      "gemini-4-hydrogen"
+    ],
+    "keySlots": [
+      {
+        "slot": "KEY_1",
+        "configured": true
+      },
+      {
+        "slot": "KEY_2",
+        "configured": true
+      },
+      {
+        "slot": "KEY_3",
+        "configured": true
+      }
+    ],
+    "fallbackOrder": "key-first",
+    "rerunOnExhaustion": true,
+    "retentionDays": 30
+  },
+  "counts": {
+    "feedsAttempted": 8,
+    "feedsSucceeded": 7,
+    "articlesScanned": 37,
+    "cvesCreated": 0,
+    "cvesUpdated": 1,
+    "cvesSkippedUnchanged": 21,
+    "articlesSaved": 0,
+    "duplicatesMerged": 1,
+    "filesPruned": 0,
+    "totalAiAttempts": 33,
+    "rerunTriggered": true
+  },
+  "feedResults": [
+    {
+      "feedId": "the-hacker-news",
+      "feedName": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 50,
+      "matchedInWindow": 12,
+      "durationMs": 521
+    },
+    {
+      "feedId": "bleepingcomputer",
+      "feedName": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 15,
+      "matchedInWindow": 10,
+      "durationMs": 1149
+    },
+    {
+      "feedId": "securityweek",
+      "feedName": "SecurityWeek",
+      "url": "https://www.securityweek.com/feed/",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 10,
+      "matchedInWindow": 6,
+      "durationMs": 203
+    },
+    {
+      "feedId": "cisa-advisories",
+      "feedName": "CISA Advisories",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 30,
+      "matchedInWindow": 0,
+      "durationMs": 155
+    },
+    {
+      "feedId": "dark-reading",
+      "feedName": "Dark Reading",
+      "url": "https://www.darkreading.com/rss.xml",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 50,
+      "matchedInWindow": 2,
+      "durationMs": 405
+    },
+    {
+      "feedId": "krebs-on-security",
+      "feedName": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/feed/",
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: Forbidden",
+      "totalItemsInFeed": 0,
+      "matchedInWindow": 0,
+      "durationMs": 195
+    },
+    {
+      "feedId": "help-net-security",
+      "feedName": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/feed/",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 10,
+      "matchedInWindow": 5,
+      "durationMs": 7310
+    },
+    {
+      "feedId": "schneier-on-security",
+      "feedName": "Schneier on Security",
+      "url": "https://www.schneier.com/feed/atom/",
+      "status": "ok",
+      "httpCode": 200,
+      "totalItemsInFeed": 10,
+      "matchedInWindow": 2,
+      "durationMs": 95
+    }
+  ],
+  "sourceAgents": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "articleInputCount": 12,
+      "cvesExtracted": 21,
+      "articlesExtracted": 7,
+      "status": "succeeded",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_3",
+      "usedRerun": false,
+      "attemptCount": 3,
+      "durationMs": 20346
+    },
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "articleInputCount": 10,
+      "cvesExtracted": 0,
+      "articlesExtracted": 0,
+      "status": "failed",
+      "attemptCount": 18,
+      "error": "Extract BleepingComputer (10 articles) exhausted all 3x3 attempts + rerun: HTTP 503: {\"error\":{\"message\":\"gemini-4-hydrogen is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 103695
+    },
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "articleInputCount": 6,
+      "cvesExtracted": 9,
+      "articlesExtracted": 3,
+      "status": "succeeded",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_3",
+      "usedRerun": false,
+      "attemptCount": 3,
+      "durationMs": 13297
+    },
+    {
+      "sourceId": "dark-reading",
+      "sourceName": "Dark Reading",
+      "articleInputCount": 2,
+      "cvesExtracted": 0,
+      "articlesExtracted": 2,
+      "status": "succeeded",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_2",
+      "usedRerun": false,
+      "attemptCount": 2,
+      "durationMs": 8566
+    },
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "articleInputCount": 5,
+      "cvesExtracted": 0,
+      "articlesExtracted": 5,
+      "status": "succeeded",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_2",
+      "usedRerun": false,
+      "attemptCount": 2,
+      "durationMs": 14995
+    },
+    {
+      "sourceId": "schneier-on-security",
+      "sourceName": "Schneier on Security",
+      "articleInputCount": 2,
+      "cvesExtracted": 0,
+      "articlesExtracted": 2,
+      "status": "succeeded",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_3",
+      "usedRerun": false,
+      "attemptCount": 3,
+      "durationMs": 32324
+    }
+  ],
+  "dedupActions": [
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-157642",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-139281",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-152654",
+      "action": "skipped_existing",
+      "sourcesCount": 3,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-139968",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-155261",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-125615",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-144980",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-81735",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2025-66414",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-95855",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-77359",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-90436",
+      "action": "skipped_existing",
+      "sourcesCount": 4,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160619",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160620",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160621",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160616",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160617",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-150054",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160618",
+      "action": "skipped_existing",
+      "sourcesCount": 2,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160955",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-8496",
+      "action": "skipped_existing",
+      "sourcesCount": 1,
+      "note": "All incoming source URLs already merged in canonical record."
+    },
+    {
+      "recordType": "cve",
+      "id": "CVE-2026-160777",
+      "action": "updated",
+      "sourcesCount": 2,
+      "note": "Updated canonical record from rev 1 to 2.",
+      "usedModel": "gemini-3.5-flash-lite",
+      "usedKeySlot": "KEY_2",
+      "usedRerun": false
+    }
+  ],
+  "pruneSummary": {
+    "retentionDays": 30,
+    "cutoffIso": "2026-11-29T16:41:12.902568Z",
+    "cvesDeleted": 0,
+    "articlesDeleted": 0,
+    "manifestsDeleted": 0,
+    "runsDeleted": 0
+  },
+  "attempts": [
+    {
+      "id": "extract:the-hacker-news-1",
+      "agent": "extract:the-hacker-news",
+      "taskLabel": "Extract The Hacker News (12 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 74,
+      "timestamp": "2026-12-29T16:37:58.453235Z"
+    },
+    {
+      "id": "extract:the-hacker-news-2",
+      "agent": "extract:the-hacker-news",
+      "taskLabel": "Extract The Hacker News (12 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 927,
+      "timestamp": "2026-12-29T16:37:58.527847Z"
+    },
+    {
+      "id": "extract:the-hacker-news-3",
+      "agent": "extract:the-hacker-news",
+      "taskLabel": "Extract The Hacker News (12 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_3",
+      "pass": "initial",
+      "attemptIndex": 3,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 19343,
+      "timestamp": "2026-12-29T16:37:59.455115Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-4",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 80,
+      "timestamp": "2026-12-29T16:38:18.799381Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-5",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 8176,
+      "timestamp": "2026-12-29T16:38:18.880251Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-6",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_3",
+      "pass": "initial",
+      "attemptIndex": 3,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 1657,
+      "timestamp": "2026-12-29T16:38:27.056572Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-7",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-helium",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 4,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 70,
+      "timestamp": "2026-12-29T16:38:28.714068Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-8",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-helium",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 5,
+      "status": "error",
+      "error": "The read operation timed out",
+      "durationMs": 20042,
+      "timestamp": "2026-12-29T16:38:28.784323Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-9",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-helium",
+      "keySlot": "KEY_3",
+      "pass": "initial",
+      "attemptIndex": 6,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-helium is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 1374,
+      "timestamp": "2026-12-29T16:38:48.826915Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-10",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-4-hydrogen",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 7,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 76,
+      "timestamp": "2026-12-29T16:38:50.201541Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-11",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-4-hydrogen",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 8,
+      "status": "error",
+      "error": "The read operation timed out",
+      "durationMs": 20047,
+      "timestamp": "2026-12-29T16:38:50.278533Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-12",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-4-hydrogen",
+      "keySlot": "KEY_3",
+      "pass": "initial",
+      "attemptIndex": 9,
+      "status": "error",
+      "error": "The read operation timed out",
+      "durationMs": 20043,
+      "timestamp": "2026-12-29T16:39:10.326254Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-13",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "rerun",
+      "attemptIndex": 10,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 88,
+      "timestamp": "2026-12-29T16:39:31.869805Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-14",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "rerun",
+      "attemptIndex": 11,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 1565,
+      "timestamp": "2026-12-29T16:39:31.958077Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-15",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_3",
+      "pass": "rerun",
+      "attemptIndex": 12,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 1225,
+      "timestamp": "2026-12-29T16:39:33.523509Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-16",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-helium",
+      "keySlot": "KEY_1",
+      "pass": "rerun",
+      "attemptIndex": 13,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 110,
+      "timestamp": "2026-12-29T16:39:34.748720Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-17",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-helium",
+      "keySlot": "KEY_2",
+      "pass": "rerun",
+      "attemptIndex": 14,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-helium is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 3877,
+      "timestamp": "2026-12-29T16:39:34.859582Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-18",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-helium",
+      "keySlot": "KEY_3",
+      "pass": "rerun",
+      "attemptIndex": 15,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-helium is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 18287,
+      "timestamp": "2026-12-29T16:39:38.736641Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-19",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-4-hydrogen",
+      "keySlot": "KEY_1",
+      "pass": "rerun",
+      "attemptIndex": 16,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 77,
+      "timestamp": "2026-12-29T16:39:57.024120Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-20",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-4-hydrogen",
+      "keySlot": "KEY_2",
+      "pass": "rerun",
+      "attemptIndex": 17,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-4-hydrogen is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 4456,
+      "timestamp": "2026-12-29T16:39:57.102077Z"
+    },
+    {
+      "id": "extract:bleepingcomputer-21",
+      "agent": "extract:bleepingcomputer",
+      "taskLabel": "Extract BleepingComputer (10 articles)",
+      "model": "gemini-4-hydrogen",
+      "keySlot": "KEY_3",
+      "pass": "rerun",
+      "attemptIndex": 18,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-4-hydrogen is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 935,
+      "timestamp": "2026-12-29T16:40:01.559050Z"
+    },
+    {
+      "id": "extract:securityweek-22",
+      "agent": "extract:securityweek",
+      "taskLabel": "Extract SecurityWeek (6 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 65,
+      "timestamp": "2026-12-29T16:40:02.494907Z"
+    },
+    {
+      "id": "extract:securityweek-23",
+      "agent": "extract:securityweek",
+      "taskLabel": "Extract SecurityWeek (6 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "error",
+      "httpCode": 503,
+      "error": "HTTP 503: {\"error\":{\"message\":\"gemini-3.5-flash-lite is currently experiencing high demand, spikes in demand are usually temporary. Please try again later.\",\"code\":\"service_unavailable\"}}",
+      "durationMs": 3389,
+      "timestamp": "2026-12-29T16:40:02.559989Z"
+    },
+    {
+      "id": "extract:securityweek-24",
+      "agent": "extract:securityweek",
+      "taskLabel": "Extract SecurityWeek (6 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_3",
+      "pass": "initial",
+      "attemptIndex": 3,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 9842,
+      "timestamp": "2026-12-29T16:40:05.949571Z"
+    },
+    {
+      "id": "extract:dark-reading-25",
+      "agent": "extract:dark-reading",
+      "taskLabel": "Extract Dark Reading (2 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 55,
+      "timestamp": "2026-12-29T16:40:15.792378Z"
+    },
+    {
+      "id": "extract:dark-reading-26",
+      "agent": "extract:dark-reading",
+      "taskLabel": "Extract Dark Reading (2 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 8510,
+      "timestamp": "2026-12-29T16:40:15.848109Z"
+    },
+    {
+      "id": "extract:help-net-security-27",
+      "agent": "extract:help-net-security",
+      "taskLabel": "Extract Help Net Security (5 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 73,
+      "timestamp": "2026-12-29T16:40:24.358678Z"
+    },
+    {
+      "id": "extract:help-net-security-28",
+      "agent": "extract:help-net-security",
+      "taskLabel": "Extract Help Net Security (5 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 14921,
+      "timestamp": "2026-12-29T16:40:24.432082Z"
+    },
+    {
+      "id": "extract:schneier-on-security-29",
+      "agent": "extract:schneier-on-security",
+      "taskLabel": "Extract Schneier on Security (2 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 64,
+      "timestamp": "2026-12-29T16:40:39.354115Z"
+    },
+    {
+      "id": "extract:schneier-on-security-30",
+      "agent": "extract:schneier-on-security",
+      "taskLabel": "Extract Schneier on Security (2 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "error",
+      "error": "The read operation timed out",
+      "durationMs": 20026,
+      "timestamp": "2026-12-29T16:40:39.418606Z"
+    },
+    {
+      "id": "extract:schneier-on-security-31",
+      "agent": "extract:schneier-on-security",
+      "taskLabel": "Extract Schneier on Security (2 articles)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_3",
+      "pass": "initial",
+      "attemptIndex": 3,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 12233,
+      "timestamp": "2026-12-29T16:40:59.445254Z"
+    },
+    {
+      "id": "update:CVE-2026-160777-32",
+      "agent": "update:CVE-2026-160777",
+      "taskLabel": "Update existing CVE-2026-160777 with 1 new source(s)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_1",
+      "pass": "initial",
+      "attemptIndex": 1,
+      "status": "error",
+      "httpCode": 403,
+      "error": "HTTP 403: [{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Permission denied on the service.\",\n    \"status\": \"PERMISSION_DENIED\",\n    \"details\": [\n      {\n        \"@type\": \"type.googleapis.com/google.rpc.ErrorInfo\",\n        \"reason\": \"ACCESS_DENIED\",\n        \"domain\": \"googleapis",
+      "durationMs": 53,
+      "timestamp": "2026-12-29T16:41:11.679237Z"
+    },
+    {
+      "id": "update:CVE-2026-160777-33",
+      "agent": "update:CVE-2026-160777",
+      "taskLabel": "Update existing CVE-2026-160777 with 1 new source(s)",
+      "model": "gemini-3.5-flash-lite",
+      "keySlot": "KEY_2",
+      "pass": "initial",
+      "attemptIndex": 2,
+      "status": "succeeded",
+      "httpCode": 200,
+      "durationMs": 1169,
+      "timestamp": "2026-12-29T16:41:11.732714Z"
+    }
+  ]
+}

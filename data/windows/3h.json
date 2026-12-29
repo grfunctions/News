@@ -1,15 +1,85 @@
 {
   "windowHours": 3,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T14:43:34.630645Z",
-  "windowStart": "2026-12-29T11:43:34.630645Z",
-  "windowEnd": "2026-12-29T14:43:34.630645Z",
+  "generatedAt": "2026-12-29T16:41:12.902568Z",
+  "windowStart": "2026-12-29T13:41:12.902568Z",
+  "windowEnd": "2026-12-29T16:41:12.902568Z",
   "counts": {
-    "total": 16,
-    "cves": 7,
-    "articles": 9
+    "total": 15,
+    "cves": 8,
+    "articles": 7
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-160777",
+      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
+      "summary": "An unauthenticated remote code execution chain vulnerability, dubbed Halo2Shell, exists in HaloPSA. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, and reset the linked Administrator password.",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Halo",
+        "HaloPSA"
+      ],
+      "affectedProducts": [
+        "HaloPSA"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "2.250.115",
+        "2.264.9"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Upgrade to version 2.250.115 (Stable) or 2.264.9 (Beta) or apply available self-hosted patches and check for signs of compromise.",
+      "tags": [
+        "Halo2Shell",
+        "RCE",
+        "Zero-Day"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+          "publishedAt": "2026-12-29T10:25:43Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "CISO Conversations: James Blake, CISO of CISOs",
+          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+          "publishedAt": "2026-12-29T13:02:30Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-29T10:25:43Z",
+      "lastUpdatedAt": "2026-12-29T16:41:12.901857Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T10:44:16.701408Z",
+          "action": "created",
+          "summary": "Created from SecurityWeek.",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T16:41:12.901857Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160777.json"
+    },
     {
       "cveId": "CVE-2026-144980",
       "title": "Movable Type Flaw",
@@ -740,103 +810,6 @@
       "publishedAt": "2026-12-29T12:31:15Z",
       "lastUpdatedAt": "2026-12-29T13:52:10.648489Z",
       "path": "data/articles/2026/12/2026-12-29--the-hacker-news--9b064897a5.json"
-    },
-    {
-      "title": "On the AI Cryptography “Crisis”",
-      "category": "general",
-      "summary": "This article discusses the limitations of AI in breaking cryptographic systems, noting that conventional software security and legacy implementation flaws (such as weak DKIM keys persisting for years) represent much greater and more prevalent real-world risks.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Amazon",
-        "Apple",
-        "Dell",
-        "eBay",
-        "HP",
-        "HSBC",
-        "LinkedIn",
-        "Match.com",
-        "PayPal",
-        "Twitter",
-        "Yahoo"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Financial Services",
-        "Telecommunications"
-      ],
-      "keyTakeaways": [
-        "AI is unlikely to break modern well-implemented cryptographic systems in the near future.",
-        "Legacy weak cryptographic configurations, such as outdated DKIM keys, remain widespread but often go unexploited because they protect low-value targets.",
-        "Software security flaws and spoofing vulnerabilities are far more dangerous than theoretical cryptographic weaknesses."
-      ],
-      "tags": [
-        "AI",
-        "cryptography",
-        "DKIM",
-        "email security"
-      ],
-      "recordType": "article",
-      "id": "ART-83A02A9851",
-      "sources": [
-        {
-          "sourceId": "schneier-on-security",
-          "sourceName": "Schneier on Security",
-          "title": "On the AI Cryptography “Crisis”",
-          "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-          "publishedAt": "2026-12-29T12:04:53Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:04:53Z",
-      "lastUpdatedAt": "2026-12-29T12:43:19.224849Z",
-      "path": "data/articles/2026/12/2026-12-29--schneier-on-security--83a02a9851.json"
-    },
-    {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "category": "breach",
-      "summary": "Red Hat has taken its Ansible Galaxy public registry offline after attackers exploited a zero-day flaw in its import worker to compromise production infrastructure. The attackers stole Galaxy administrator credentials, API tokens, GitHub OAuth tokens, and database passwords.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Red Hat",
-        "Ansible Galaxy"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Software Development"
-      ],
-      "keyTakeaways": [
-        "Ansible Galaxy was taken offline following a security breach on December 7.",
-        "Attackers stole API tokens, GitHub tokens, database passwords, and AWS keys.",
-        "Users are advised to check downloaded collections for integrity and rotate credentials."
-      ],
-      "tags": [
-        "Ansible",
-        "Red Hat",
-        "Breach",
-        "Zero-Day",
-        "Registry"
-      ],
-      "recordType": "article",
-      "id": "ART-384C237EC4",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Red Hat takes Ansible Galaxy offline following security breach",
-          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-          "publishedAt": "2026-12-29T12:28:42Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:28:42Z",
-      "lastUpdatedAt": "2026-12-29T12:43:19.224102Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--384c237ec4.json"
     }
   ]
 }
