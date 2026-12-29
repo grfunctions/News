@@ -1,0 +1,41 @@
+{
+  "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+  "category": "general",
+  "summary": "Straja is a new security application available for mobile platforms and browsers designed to detect phishing attempts, online fraud, and data breaches by scanning messages, URLs, and QR codes.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [
+    "Mobile Security",
+    "Consumer Security"
+  ],
+  "keyTakeaways": [
+    "Straja helps users evaluate suspicious messages, links, and QR codes for signs of online fraud.",
+    "The application includes data breach monitoring that checks email addresses against known exposures and offers remediation advice.",
+    "It provides regional scam alerts and an AI assistant to answer follow-up security questions."
+  ],
+  "tags": [
+    "fraud",
+    "phishing",
+    "mobile security",
+    "iOS",
+    "Android"
+  ],
+  "recordType": "article",
+  "id": "ART-B1BABCE0BE",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
+      "publishedAt": "2026-12-29T06:00:41Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T06:00:41Z",
+  "lastUpdatedAt": "2026-12-29T07:03:44.675223Z",
+  "path": "data/articles/2026/12/2026-12-29--help-net-security--b1babce0be.json"
+}

@@ -1,13 +1,13 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T05:45:29.704839Z",
-  "windowStart": "2026-12-28T17:45:29.704839Z",
-  "windowEnd": "2026-12-29T05:45:29.704839Z",
+  "generatedAt": "2026-12-29T07:03:44.675346Z",
+  "windowStart": "2026-12-28T19:03:44.675346Z",
+  "windowEnd": "2026-12-29T07:03:44.675346Z",
   "counts": {
     "total": 15,
-    "cves": 7,
-    "articles": 8
+    "cves": 6,
+    "articles": 9
   },
   "cves": [
     {
@@ -346,66 +346,102 @@
         }
       ],
       "path": "data/cves/2025/CVE-2025-55182.json"
-    },
+    }
+  ],
+  "articles": [
     {
-      "cveId": "CVE-2026-145459",
-      "title": "Apple MobileBackup Arbitrary Code Execution",
-      "summary": "An issue impacts MobileBackup in Apple iOS and iPadOS and could allow arbitrary code execution when processing a maliciously crafted SQLite database.",
-      "severity": "HIGH",
-      "cvssScore": 7.0,
-      "affectedVendors": [
-        "Apple"
+      "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+      "category": "general",
+      "summary": "Straja is a new security application available for mobile platforms and browsers designed to detect phishing attempts, online fraud, and data breaches by scanning messages, URLs, and QR codes.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [
+        "Mobile Security",
+        "Consumer Security"
       ],
-      "affectedProducts": [
-        "iOS",
-        "iPadOS",
-        "MobileBackup"
+      "keyTakeaways": [
+        "Straja helps users evaluate suspicious messages, links, and QR codes for signs of online fraud.",
+        "The application includes data breach monitoring that checks email addresses against known exposures and offers remediation advice.",
+        "It provides regional scam alerts and an AI assistant to answer follow-up security questions."
       ],
-      "affectedVersions": [
-        "versions before iOS 27.3"
-      ],
-      "patchedVersions": [
-        "iOS 27.3"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Arbitrary Code Execution",
-      "remediation": "Update to the latest patched version of iOS and iPadOS.",
       "tags": [
-        "zero-day",
-        "mobilebackup",
-        "sqlite"
+        "fraud",
+        "phishing",
+        "mobile security",
+        "iOS",
+        "Android"
       ],
-      "recordType": "cve",
+      "recordType": "article",
+      "id": "ART-B1BABCE0BE",
       "sources": [
         {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-          "publishedAt": "2026-12-28T17:00:39Z"
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+          "url": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
+          "publishedAt": "2026-12-29T06:00:41Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-28T17:00:39Z",
-      "lastUpdatedAt": "2026-12-28T18:34:40.463740Z",
-      "changelog": [
+      "publishedAt": "2026-12-29T06:00:41Z",
+      "lastUpdatedAt": "2026-12-29T07:03:44.675223Z",
+      "path": "data/articles/2026/12/2026-12-29--help-net-security--b1babce0be.json"
+    },
+    {
+      "title": "AI is changing cybersecurity from the codebase to the factory floor",
+      "category": "research",
+      "summary": "Recent studies and industry reports from Mend.io, NROC Security, ISC2, SANS Institute, CREST, DataTribe, DNSFilter, and Forescout explore how artificial intelligence is transforming cybersecurity across software development, penetration testing, industrial security, and AI governance in 2026.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Mend.io",
+        "NROC Security",
+        "ISC2",
+        "SANS Institute",
+        "CREST",
+        "DataTribe",
+        "DNSFilter",
+        "Forescout"
+      ],
+      "affectedIndustries": [
+        "Software Development",
+        "Industrial Control Systems",
+        "Cybersecurity"
+      ],
+      "keyTakeaways": [
+        "70% of security practitioners at large organizations report that AI writes or substantially modifies at least a quarter of production code.",
+        "Internet-reachable devices have become the fastest-growing initial attack vector into industrial networks, noted by 44% of surveyed professionals.",
+        "Companies are increasing budgets with a primary focus on AI security and governance, but 87% report a need for better ways to control how AI is used."
+      ],
+      "tags": [
+        "AI",
+        "cybersecurity",
+        "AppSec",
+        "industrial security",
+        "governance",
+        "penetration testing"
+      ],
+      "recordType": "article",
+      "id": "ART-FD9DDD51B1",
+      "sources": [
         {
-          "timestamp": "2026-12-28T18:34:40.463740Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "AI is changing cybersecurity from the codebase to the factory floor",
+          "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+          "publishedAt": "2026-12-29T06:30:18Z"
         }
       ],
-      "path": "data/cves/2026/CVE-2026-145459.json"
-    }
-  ],
-  "articles": [
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T06:30:18Z",
+      "lastUpdatedAt": "2026-12-29T07:03:44.674953Z",
+      "path": "data/articles/2026/12/2026-12-29--help-net-security--fd9ddd51b1.json"
+    },
     {
       "title": "Backdoor in Debian Linux",
       "category": "research",
@@ -702,48 +738,6 @@
       "publishedAt": "2026-12-28T19:59:35Z",
       "lastUpdatedAt": "2026-12-28T20:27:40.161169Z",
       "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--88d1867898.json"
-    },
-    {
-      "title": "W3C Resets All Account Passwords after Breach",
-      "category": "breach",
-      "summary": "The World Wide Web Consortium (W3C) disclosed a security incident where an unknown threat actor exploited a critical remote code execution vulnerability in the Nu HTML Checker to access account credentials, internal databases, emails, and source code between December 19 and 20, 2026.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "World Wide Web Consortium (W3C)"
-      ],
-      "affectedIndustries": [
-        "Non-Profit",
-        "Standards Organization"
-      ],
-      "keyTakeaways": [
-        "Attackers exploited a critical RCE in the Nu HTML Checker.",
-        "Stolen data included password hashes, internal databases, and board emails.",
-        "W3C reset all account passwords following the breach."
-      ],
-      "tags": [
-        "w3c",
-        "breach",
-        "rce",
-        "nu html checker"
-      ],
-      "recordType": "article",
-      "id": "ART-38D99E058A",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-          "publishedAt": "2026-12-28T17:00:39Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T17:00:39Z",
-      "lastUpdatedAt": "2026-12-28T18:34:40.464403Z",
-      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--38d99e058a.json"
     }
   ]
 }

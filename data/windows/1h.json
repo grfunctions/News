@@ -1,150 +1,108 @@
 {
   "windowHours": 1,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T05:45:29.704839Z",
-  "windowStart": "2026-12-29T04:45:29.704839Z",
-  "windowEnd": "2026-12-29T05:45:29.704839Z",
+  "generatedAt": "2026-12-29T07:03:44.675346Z",
+  "windowStart": "2026-12-29T06:03:44.675346Z",
+  "windowEnd": "2026-12-29T07:03:44.675346Z",
   "counts": {
-    "total": 3,
+    "total": 2,
     "cves": 0,
-    "articles": 3
+    "articles": 2
   },
   "cves": [],
   "articles": [
     {
-      "title": "Backdoor in Debian Linux",
+      "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+      "category": "general",
+      "summary": "Straja is a new security application available for mobile platforms and browsers designed to detect phishing attempts, online fraud, and data breaches by scanning messages, URLs, and QR codes.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [
+        "Mobile Security",
+        "Consumer Security"
+      ],
+      "keyTakeaways": [
+        "Straja helps users evaluate suspicious messages, links, and QR codes for signs of online fraud.",
+        "The application includes data breach monitoring that checks email addresses against known exposures and offers remediation advice.",
+        "It provides regional scam alerts and an AI assistant to answer follow-up security questions."
+      ],
+      "tags": [
+        "fraud",
+        "phishing",
+        "mobile security",
+        "iOS",
+        "Android"
+      ],
+      "recordType": "article",
+      "id": "ART-B1BABCE0BE",
+      "sources": [
+        {
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+          "url": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
+          "publishedAt": "2026-12-29T06:00:41Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T06:00:41Z",
+      "lastUpdatedAt": "2026-12-29T07:03:44.675223Z",
+      "path": "data/articles/2026/12/2026-12-29--help-net-security--b1babce0be.json"
+    },
+    {
+      "title": "AI is changing cybersecurity from the codebase to the factory floor",
       "category": "research",
-      "summary": "Google discovered a backdoor in Debian Linux affecting the anacron package versions 2.3-46 through 2.3-53. The backdoor allowed an attacker to execute a specific 4KB payload as root and remained hidden for approximately one year before discovery.",
+      "summary": "Recent studies and industry reports from Mend.io, NROC Security, ISC2, SANS Institute, CREST, DataTribe, DNSFilter, and Forescout explore how artificial intelligence is transforming cybersecurity across software development, penetration testing, industrial security, and AI governance in 2026.",
       "threatActors": [],
       "malwareFamilies": [],
       "affectedOrganizations": [
-        "Debian"
+        "Mend.io",
+        "NROC Security",
+        "ISC2",
+        "SANS Institute",
+        "CREST",
+        "DataTribe",
+        "DNSFilter",
+        "Forescout"
       ],
       "affectedIndustries": [
         "Software Development",
-        "Open Source"
+        "Industrial Control Systems",
+        "Cybersecurity"
       ],
       "keyTakeaways": [
-        "A backdoor was discovered in anacron packages in Debian Linux testing/unstable branches.",
-        "The vulnerability allowed root execution of a payload matching a specific sha256 hash.",
-        "The backdoor was concealed inside a bug fix commit and remained undetected for a year."
+        "70% of security practitioners at large organizations report that AI writes or substantially modifies at least a quarter of production code.",
+        "Internet-reachable devices have become the fastest-growing initial attack vector into industrial networks, noted by 44% of surveyed professionals.",
+        "Companies are increasing budgets with a primary focus on AI security and governance, but 87% report a need for better ways to control how AI is used."
       ],
       "tags": [
-        "backdoors",
-        "Linux",
-        "Debian"
-      ],
-      "recordType": "article",
-      "id": "ART-61B03A4E46",
-      "sources": [
-        {
-          "sourceId": "schneier-on-security",
-          "sourceName": "Schneier on Security",
-          "title": "Backdoor in Debian Linux",
-          "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-          "publishedAt": "2026-12-29T03:13:57Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:13:57Z",
-      "lastUpdatedAt": "2026-12-29T05:45:29.704677Z",
-      "path": "data/articles/2026/12/2026-12-29--schneier-on-security--61b03a4e46.json"
-    },
-    {
-      "title": "Most public safety workers worry about colleagues snooping in sensitive records",
-      "category": "research",
-      "summary": "A survey of 472 U.S. public safety workers by Mark43 indicates that deliberate insider misuse of sensitive records is a greater concern than ransomware. About a third of respondents also admitted to using unauthorized external AI tools to summarize case files or transcribe recordings, creating significant data governance risks.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Mark43",
-        "Lafayette Parish Sheriff's Office",
-        "Thomasville Police Department",
-        "Denton County"
-      ],
-      "affectedIndustries": [
-        "Public Safety",
-        "Law Enforcement",
-        "Emergency Services"
-      ],
-      "keyTakeaways": [
-        "Public safety workers consider insider misuse a greater risk than ransomware.",
-        "Widespread use of unauthorized external AI tools poses compliance and privacy threats.",
-        "A significant portion of public safety agencies lack adequate operational outage backup plans."
-      ],
-      "tags": [
-        "Insider Threat",
-        "Public Safety",
         "AI",
-        "Ransomware",
-        "Report"
+        "cybersecurity",
+        "AppSec",
+        "industrial security",
+        "governance",
+        "penetration testing"
       ],
       "recordType": "article",
-      "id": "ART-6E27291C0D",
+      "id": "ART-FD9DDD51B1",
       "sources": [
         {
           "sourceId": "help-net-security",
           "sourceName": "Help Net Security",
-          "title": "Most public safety workers worry about colleagues snooping in sensitive records",
-          "url": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
-          "publishedAt": "2026-12-29T05:00:33Z"
+          "title": "AI is changing cybersecurity from the codebase to the factory floor",
+          "url": "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/",
+          "publishedAt": "2026-12-29T06:30:18Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-29T05:00:33Z",
-      "lastUpdatedAt": "2026-12-29T05:45:29.704418Z",
-      "path": "data/articles/2026/12/2026-12-29--help-net-security--6e27291c0d.json"
-    },
-    {
-      "title": "Automation overtakes humans in responding to high-impact security incidents",
-      "category": "research",
-      "summary": "A new Anomali report surveying 302 U.S. cybersecurity leaders reveals that organizations utilizing automated systems under human oversight during high-impact security incidents grew from 9% to 40% over a year. Meanwhile, humans holding primary decision authority dropped from nearly three quarters to 47%. The survey also highlighted concerns over unexplainable automated decisions and the legal risks faced by executives.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Anomali"
-      ],
-      "affectedIndustries": [
-        "Banking",
-        "Healthcare",
-        "Government",
-        "Energy",
-        "Fintech",
-        "Aviation"
-      ],
-      "keyTakeaways": [
-        "Automation in security incident response has surged significantly.",
-        "Concerns regarding unexplainable AI decisions and executive legal liability are growing.",
-        "Guardrails like human approval and audit trails are heavily prioritized by security leaders."
-      ],
-      "tags": [
-        "AI",
-        "Automation",
-        "Cybersecurity",
-        "Report",
-        "Survey"
-      ],
-      "recordType": "article",
-      "id": "ART-47FAB5A7F7",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "Automation overtakes humans in responding to high-impact security incidents",
-          "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
-          "publishedAt": "2026-12-29T05:30:17Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T05:30:17Z",
-      "lastUpdatedAt": "2026-12-29T05:45:29.704090Z",
-      "path": "data/articles/2026/12/2026-12-29--help-net-security--47fab5a7f7.json"
+      "publishedAt": "2026-12-29T06:30:18Z",
+      "lastUpdatedAt": "2026-12-29T07:03:44.674953Z",
+      "path": "data/articles/2026/12/2026-12-29--help-net-security--fd9ddd51b1.json"
     }
   ]
 }

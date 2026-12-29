@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T05:45:29.704839Z",
+  "generatedAt": "2026-12-29T07:03:44.675346Z",
   "retentionDays": 30,
   "counts": {
-    "total": 85,
+    "total": 87,
     "cves": 35,
-    "articles": 50
+    "articles": 52
   },
   "days": [
     "2026-12-29",
@@ -12,6 +12,42 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-B1BABCE0BE",
+      "recordType": "article",
+      "title": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T06:00:41Z",
+      "lastUpdatedAt": "2026-12-29T07:03:44.675223Z",
+      "path": "data/articles/2026/12/2026-12-29--help-net-security--b1babce0be.json"
+    },
+    {
+      "id": "ART-FD9DDD51B1",
+      "recordType": "article",
+      "title": "AI is changing cybersecurity from the codebase to the factory floor",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T06:30:18Z",
+      "lastUpdatedAt": "2026-12-29T07:03:44.674953Z",
+      "path": "data/articles/2026/12/2026-12-29--help-net-security--fd9ddd51b1.json"
+    },
     {
       "id": "ART-61B03A4E46",
       "recordType": "article",
