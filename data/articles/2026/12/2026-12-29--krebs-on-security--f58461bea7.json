@@ -1,0 +1,59 @@
+{
+  "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+  "category": "general",
+  "summary": "KrebsOnSecurity celebrates its 17th anniversary with a retrospective of major cybersecurity events in 2026. The year saw massive IoT botnets like Kimwolf and Popa driven by residential proxy abuses, supply-chain attacks by TeamPCP, significant data breaches including IDScan.net and Oracle PeopleSoft, and law enforcement actions against prominent cybercrime groups like ShinyHunters, The Gentlemen, and Qilin.",
+  "threatActors": [
+    "TeamPCP",
+    "ShinyHunters",
+    "The Gentlemen",
+    "Qilin"
+  ],
+  "malwareFamilies": [
+    "Kimwolf",
+    "Popa"
+  ],
+  "affectedOrganizations": [
+    "CISA",
+    "IDScan.net",
+    "Instructure",
+    "LG Electronics USA",
+    "Oracle",
+    "FBI"
+  ],
+  "affectedIndustries": [
+    "IoT",
+    "Education",
+    "Government",
+    "Technology",
+    "Cryptocurrency"
+  ],
+  "keyTakeaways": [
+    "Residential proxy networks have increasingly been co-opted by malware and exploited for both massive IoT DDoS botnets and AI data-scraping infrastructure.",
+    "Law enforcement achieved major successes in 2026 by identifying and arresting key leaders behind groups like TeamPCP, ShinyHunters, and the Kimwolf botnet.",
+    "Massive supply-chain breaches and data thefts, such as the IDScan.net and PeopleSoft incidents, impacted hundreds of millions of records across the US and Canada."
+  ],
+  "tags": [
+    "botnets",
+    "proxyware",
+    "ransomware",
+    "data-breach",
+    "supply-chain"
+  ],
+  "recordType": "article",
+  "id": "ART-F58461BEA7",
+  "sources": [
+    {
+      "sourceId": "krebs-on-security",
+      "sourceName": "Krebs on Security",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "publishedAt": "2026-12-29T23:17:21Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T23:17:21Z",
+  "lastUpdatedAt": "2026-12-30T02:22:37.865567Z",
+  "path": "data/articles/2026/12/2026-12-29--krebs-on-security--f58461bea7.json"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Hidden Claude Code data collector used on less than 10% of users",
+  "category": "general",
+  "summary": "Anthropic removed a device-fingerprinting mechanism named Umber Finch from Claude Desktop after privacy backlash and promised to delete all collected data. The company stated the component was part of a fraud-prevention experiment running between December 15 and 27.",
+  "threatActors": [],
+  "malwareFamilies": [
+    "Umber Finch"
+  ],
+  "affectedOrganizations": [
+    "Anthropic"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Artificial Intelligence"
+  ],
+  "keyTakeaways": [
+    "Anthropic removed the Umber Finch fingerprinting tool following backlash.",
+    "The module collected device specs and hardware IDs as part of an anti-fraud test.",
+    "Users are urged to update to the latest Claude version to clear inactive code."
+  ],
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "Privacy",
+    "Data Collection"
+  ],
+  "recordType": "article",
+  "id": "ART-4366BADECF",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "publishedAt": "2026-12-29T20:36:45Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-29T20:36:45Z",
+  "lastUpdatedAt": "2026-12-30T02:22:37.864997Z",
+  "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--4366badecf.json"
+}

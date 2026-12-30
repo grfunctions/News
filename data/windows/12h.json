@@ -1,15 +1,108 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2026-12-29T21:31:29.156597Z",
-  "windowStart": "2026-12-29T09:31:29.156597Z",
-  "windowEnd": "2026-12-29T21:31:29.156597Z",
+  "generatedAt": "2026-12-30T02:22:37.865843Z",
+  "windowStart": "2026-12-29T14:22:37.865843Z",
+  "windowEnd": "2026-12-30T02:22:37.865843Z",
   "counts": {
-    "total": 50,
-    "cves": 28,
-    "articles": 22
+    "total": 27,
+    "cves": 14,
+    "articles": 13
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-81735",
+      "title": "ByteDance UI-TARS Missing Authentication Arbitrary Command Execution",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence agent, is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. MCP servers in HTTP mode listen on every network interface and never ask for credentials, allowing attackers to obtain a shell or access to files.",
+      "severity": "CRITICAL",
+      "cvssScore": 10.0,
+      "affectedVendors": [
+        "ByteDance"
+      ],
+      "affectedProducts": [
+        "UI-TARS",
+        "UI-TARS-desktop",
+        "mcp-http-server",
+        "agent-infra/mcp-server-commands",
+        "agent-infra/mcp-server-filesystem"
+      ],
+      "affectedVersions": [
+        "mcp-http-server version 1.2.4",
+        "@agent-infra/mcp-server-commands version 1.2.29",
+        "@agent-infra/mcp-server-filesystem version 1.2.29",
+        "1.2.4 and earlier"
+      ],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": true,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Remove the project if possible, check for unexpected child processes, pass --host 127.0.0.1 to set the host explicitly, switch affected MCP servers to stdio mode, isolate them, and rotate accessible SSH keys, cloud credentials, and authentication tokens.",
+      "tags": [
+        "ActiveExploitation",
+        "KEV",
+        "RCE",
+        "AI Agent",
+        "ByteDance",
+        "Zero-Day"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "publishedAt": "2026-12-29T07:50:25Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+          "publishedAt": "2026-12-29T19:17:32Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T07:50:25Z",
+      "lastUpdatedAt": "2026-12-30T02:22:37.863092Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T09:42:52.426075Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T19:42:19.155480Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T02:22:37.863092Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-81735.json"
+    },
     {
       "cveId": "CVE-2026-160618",
       "title": "PaperCut MF Arbitrary File Write Vulnerability",
@@ -839,84 +932,6 @@
       "path": "data/cves/2020/CVE-2020-15175.json"
     },
     {
-      "cveId": "CVE-2026-81735",
-      "title": "ByteDance UI-TARS Missing Authentication Arbitrary Command Execution",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence agent, is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. MCP servers in HTTP mode listen on every network interface and never ask for credentials, allowing attackers to obtain a shell or access to files.",
-      "severity": "CRITICAL",
-      "cvssScore": 10.0,
-      "affectedVendors": [
-        "ByteDance"
-      ],
-      "affectedProducts": [
-        "UI-TARS",
-        "UI-TARS-desktop",
-        "mcp-http-server",
-        "agent-infra/mcp-server-commands",
-        "agent-infra/mcp-server-filesystem"
-      ],
-      "affectedVersions": [
-        "mcp-http-server version 1.2.4",
-        "@agent-infra/mcp-server-commands version 1.2.29",
-        "@agent-infra/mcp-server-filesystem version 1.2.29",
-        "1.2.4"
-      ],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": true,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Remove the project if possible, check for unexpected child processes, pass --host 127.0.0.1 to set the host explicitly, switch affected MCP servers to stdio mode, isolate them, and rotate accessible SSH keys, cloud credentials, and authentication tokens.",
-      "tags": [
-        "ActiveExploitation",
-        "KEV",
-        "RCE",
-        "AI Agent",
-        "Active Exploitation",
-        "ByteDance"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-          "publishedAt": "2026-12-29T19:17:32Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T07:50:25Z",
-      "lastUpdatedAt": "2026-12-29T19:42:19.155480Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T09:42:52.426075Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T19:42:19.155480Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-81735.json"
-    },
-    {
       "cveId": "CVE-2026-160777",
       "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
       "summary": "An unauthenticated remote code execution vulnerability chain, dubbed Halo2Shell, exists in HaloPSA. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, create administrator API keys, and reset linked Administrator passwords.",
@@ -1061,938 +1076,150 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-137688.json"
-    },
-    {
-      "cveId": "CVE-2026-144980",
-      "title": "Movable Type Flaw",
-      "summary": "A vulnerability in Six Apart Movable Type added to the CISA KEV catalog.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Six Apart"
-      ],
-      "affectedProducts": [
-        "Movable Type"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Unknown",
-      "remediation": "Apply vendor fixes as required by CISA guidelines.",
-      "tags": [
-        "CISA KEV",
-        "Movable Type"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "publishedAt": "2026-12-29T12:03:05Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:03:05Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.647376Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T13:52:10.647376Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-144980.json"
-    },
-    {
-      "cveId": "CVE-2026-125615",
-      "title": "Movable Type Flaw",
-      "summary": "A vulnerability in Six Apart Movable Type added to the CISA KEV catalog.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Six Apart"
-      ],
-      "affectedProducts": [
-        "Movable Type"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Unknown",
-      "remediation": "Apply vendor fixes as required by CISA guidelines.",
-      "tags": [
-        "CISA KEV",
-        "Movable Type"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "publishedAt": "2026-12-29T12:03:05Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:03:05Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.647146Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T13:52:10.647146Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-125615.json"
-    },
-    {
-      "cveId": "CVE-2026-155261",
-      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication Vulnerability",
-      "summary": "A missing authentication for critical function vulnerability in Rocket Software Rocket Terminal Emulator Web Edition allows an unauthenticated remote attacker to use the application as a proxy to establish TCP connections via WebSocket to any accessible address. It is actively exploited in the wild.",
-      "severity": "HIGH",
-      "cvssScore": 7.0,
-      "affectedVendors": [
-        "Rocket Software"
-      ],
-      "affectedProducts": [
-        "Rocket Terminal Emulator",
-        "Rocket Terminal Emulator Web Edition"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "10.3.1.5"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Missing Authentication",
-      "remediation": "Update to version 10.3.1.5, rotate mainframe credentials, and follow CISA guidelines.",
-      "tags": [
-        "KEV",
-        "CISA KEV",
-        "Rocket Software"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-28T12:00:00Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "publishedAt": "2026-12-29T12:03:05Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.646470Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T20:27:40.160912Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T13:52:10.646470Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-155261.json"
-    },
-    {
-      "cveId": "CVE-2026-139968",
-      "title": "Six Apart Movable Type Code Injection Vulnerability",
-      "summary": "A code injection vulnerability in Six Apart Movable Type allows an unauthenticated remote attacker to execute arbitrary Perl code, and is actively exploited in the wild.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.3,
-      "affectedVendors": [
-        "Six Apart"
-      ],
-      "affectedProducts": [
-        "Movable Type"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Code Injection",
-      "remediation": "Update Movable Type instances to the latest patched versions as outlined in CISA guidelines.",
-      "tags": [
-        "KEV",
-        "CISA KEV",
-        "Movable Type"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-28T12:00:00Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "publishedAt": "2026-12-29T12:03:05Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T13:52:01.652336Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T20:27:40.160610Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T13:52:01.652336Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-139968.json"
-    },
-    {
-      "cveId": "CVE-2026-152654",
-      "title": "SonicWall SMA1000 Series Authentication Bypass",
-      "summary": "An authentication bypass vulnerability in the management console REST API of SonicWall SMA1000 Series appliances allows remote unauthenticated attackers to hijack the underlying OS if the SSH service is reachable, and is actively exploited in the wild.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "affectedVendors": [
-        "SonicWall"
-      ],
-      "affectedProducts": [
-        "SMA1000 Appliances",
-        "SMA1000 Series appliances",
-        "SonicWall Secure Mobile Access 1000 series appliances"
-      ],
-      "affectedVersions": [
-        "12.4.3-03670 (platform-hotfix)",
-        "12.4.* and older versions"
-      ],
-      "patchedVersions": [
-        "12.4.3 fixed release version"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Authentication Bypass",
-      "remediation": "Upgrade immediately to the fixed release version and restrict access to the management interface and block inbound SSH access if unable to patch, as outlined in CISA guidelines.",
-      "tags": [
-        "KEV",
-        "CISA KEV",
-        "Active Exploitation",
-        "SonicWall"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-28T12:00:00Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-          "publishedAt": "2026-12-29T09:16:32Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "publishedAt": "2026-12-29T12:03:05Z"
-        }
-      ],
-      "sourceCount": 3,
-      "wasDeduplicated": true,
-      "revision": 3,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T13:51:52.470451Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T20:27:40.160791Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:34.294623Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T13:51:52.470451Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-152654.json"
-    },
-    {
-      "cveId": "CVE-2026-139281",
-      "title": "Linux Kernel IPv6 Firewall Bypass Flaw",
-      "summary": "An earlier IPv6 firewall bypass flaw present in the Linux kernel since 2006, requiring a separate fix from CVE-2026-157642.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.1,
-      "affectedVendors": [
-        "Linux"
-      ],
-      "affectedProducts": [
-        "Linux Kernel"
-      ],
-      "affectedVersions": [
-        "Pre-patch versions"
-      ],
-      "patchedVersions": [],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "IPv6 Firewall Bypass",
-      "remediation": "Apply distribution kernel security updates addressing CVE-2026-139281.",
-      "tags": [
-        "IPv6",
-        "Firewall Bypass"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-          "publishedAt": "2026-12-29T12:46:39Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:46:39Z",
-      "lastUpdatedAt": "2026-12-29T13:51:50.941690Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T13:51:50.941690Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-139281.json"
-    },
-    {
-      "cveId": "CVE-2026-157642",
-      "title": "Linux Kernel BunkerBuster IPv6 Firewall Bypass Flaw",
-      "summary": "A flaw in the Linux kernel called BunkerBuster allows traffic from the public IPv6 internet to reach services (such as SSH) that are blocked by firewall rules. This occurs because the connection tracking code records the wrong position for the destination port when optional IPv6 headers precede fragment data.",
-      "severity": "HIGH",
-      "cvssScore": 7.6,
-      "affectedVendors": [
-        "Linux"
-      ],
-      "affectedProducts": [
-        "Linux Kernel"
-      ],
-      "affectedVersions": [
-        "3.13 through 6.6, 6.12, 6.18, 7.3"
-      ],
-      "patchedVersions": [
-        "6.6.166",
-        "6.12.123",
-        "6.18.69",
-        "7.3.10"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "IPv6 Firewall Bypass",
-      "remediation": "Update to the latest stable Linux kernel release or backport the specific fix provided by the kernel team.",
-      "tags": [
-        "BunkerBuster",
-        "IPv6",
-        "Firewall Bypass"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-          "publishedAt": "2026-12-29T12:46:39Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:46:39Z",
-      "lastUpdatedAt": "2026-12-29T13:51:50.941303Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T13:51:50.941303Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-157642.json"
-    },
-    {
-      "cveId": "CVE-2026-90436",
-      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
-      "summary": "An outdated software component (Apache Axis 1.4) in Citrix Endpoint Management cloud production environment and XenMobile Server allows an attacker to load a class named in an incoming request before authentication checks run, leading to remote code execution, unauthorized access, and subsequent access to customer secrets, databases, and backup data.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "affectedVendors": [
-        "Apache",
-        "Citrix",
-        "Cloud Software Group"
-      ],
-      "affectedProducts": [
-        "Axis",
-        "Endpoint Management",
-        "XenMobile Server",
-        "Citrix Endpoint Management (CEM) cloud service",
-        "Apache Axis",
-        "Axis 1.4",
-        "Citrix Endpoint Management (XenMobile Server)",
-        "Axis 1.x",
-        "Atlassian Confluence Data Center",
-        "N-able N-central"
-      ],
-      "affectedVersions": [
-        "1.x",
-        "XenMobile Server 10.15 before Rolling Patch 15",
-        "XenMobile Server 10.16 before Rolling Patch 10"
-      ],
-      "patchedVersions": [
-        "XenMobile Server 10.15 Rolling Patch 15 Hotfix",
-        "XenMobile Server 10.16 Rolling Patch 10 Hotfix"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": true,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Apply the latest rolling patch hotfixes for XenMobile Server and patches provided by Citrix, and rotate all access tokens, API keys, certificates, and credentials stored or configured through the service.",
-      "tags": [
-        "Apache Axis",
-        "Citrix",
-        "RCE",
-        "Cloud Breach",
-        "CisaKev",
-        "ActiveExploitation",
-        "ApacheAxis"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-          "publishedAt": "2026-12-29T03:48:40Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Citrix discloses breach, urges customers to rotate credentials",
-          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-          "publishedAt": "2026-12-29T08:14:58Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-          "publishedAt": "2026-12-29T10:50:00Z"
-        }
-      ],
-      "sourceCount": 4,
-      "wasDeduplicated": true,
-      "revision": 4,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T11:41:14.131184Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087183Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:42:58.355008Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T10:44:16.699908Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T11:41:14.131184Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-90436.json"
-    },
-    {
-      "cveId": "CVE-2026-42271",
-      "title": "LiteLLM Command Injection Vulnerability",
-      "summary": "A command injection vulnerability in LiteLLM via an unauthenticated POST request to the mcp-rest test connection endpoint or the Model Context Protocol endpoint, allowing users to execute arbitrary commands on the host.",
-      "severity": "HIGH",
-      "cvssScore": 8.7,
-      "affectedVendors": [
-        "LiteLLM"
-      ],
-      "affectedProducts": [
-        "LiteLLM"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Command Injection",
-      "remediation": "Update to the latest version of LiteLLM, apply available security patches, or restrict network exposure.",
-      "tags": [
-        "RCE",
-        "LiteLLM",
-        "ActiveExploitation"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-          "publishedAt": "2026-12-28T16:27:40Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-          "publishedAt": "2026-12-28T17:00:39Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        }
-      ],
-      "sourceCount": 3,
-      "wasDeduplicated": true,
-      "revision": 3,
-      "publishedAt": "2026-12-28T16:27:40Z",
-      "lastUpdatedAt": "2026-12-29T09:43:31.102613Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T17:36:44.541592Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-28T20:27:40.159304Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:31.102613Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-42271.json"
-    },
-    {
-      "cveId": "CVE-2026-42208",
-      "title": "LiteLLM SQL Injection Vulnerability",
-      "summary": "An SQL injection flaw in internet-accessible LiteLLM gateways allows attackers to extract encrypted AI provider credentials from the LiteLLM_CredentialsTable table.",
-      "severity": "HIGH",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "LiteLLM"
-      ],
-      "affectedProducts": [
-        "LiteLLM",
-        "LiteLLM proxy",
-        "LiteLLM Gateway"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "SQL Injection",
-      "remediation": "Apply available security updates and software patches provided by LiteLLM.",
-      "tags": [
-        "SQLi",
-        "LiteLLM",
-        "ActiveExploitation"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-          "publishedAt": "2026-12-28T16:27:40Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-          "publishedAt": "2026-12-28T17:00:39Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        }
-      ],
-      "sourceCount": 3,
-      "wasDeduplicated": true,
-      "revision": 3,
-      "publishedAt": "2026-12-28T16:27:40Z",
-      "lastUpdatedAt": "2026-12-29T09:43:29.917855Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T17:36:44.541459Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-28T20:27:36.250763Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:29.917855Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-42208.json"
-    },
-    {
-      "cveId": "CVE-2025-55182",
-      "title": "Next.js React2Shell Vulnerability",
-      "summary": "A vulnerability in Next.js front-end applications allows threat actors to compromise enterprise applications, move into Kubernetes clusters, and extract sensitive information such as master keys and environment variables.",
-      "severity": "HIGH",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vercel"
-      ],
-      "affectedProducts": [
-        "Next.js"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Apply available security patches from the vendor.",
-      "tags": [
-        "React2Shell",
-        "Next.js",
-        "ActiveExploitation"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-          "publishedAt": "2026-12-28T16:27:40Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-          "publishedAt": "2026-12-28T17:00:39Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        }
-      ],
-      "sourceCount": 3,
-      "wasDeduplicated": true,
-      "revision": 3,
-      "publishedAt": "2026-12-28T16:27:40Z",
-      "lastUpdatedAt": "2026-12-29T09:43:27.726707Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T17:36:44.541105Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-28T20:27:34.555951Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:27.726707Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2025/CVE-2025-55182.json"
-    },
-    {
-      "cveId": "CVE-2026-77359",
-      "title": "Jupyter MCP Server Vulnerability",
-      "summary": "Vulnerability identified in jupyter-mcp-server allowing potential command execution or unauthorized interaction.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.3,
-      "affectedVendors": [
-        "Jupyter"
-      ],
-      "affectedProducts": [
-        "jupyter-mcp-server"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Apply vendor-supplied patches or updates.",
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T07:50:25Z",
-      "lastUpdatedAt": "2026-12-29T09:42:52.426648Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T09:42:52.426648Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-77359.json"
-    },
-    {
-      "cveId": "CVE-2026-95855",
-      "title": "CircleCI MCP Server Vulnerability",
-      "summary": "Vulnerability identified in CircleCI's @circleci/mcp-server-circleci similar to host validation and authentication issues in MCP servers.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.0,
-      "affectedVendors": [
-        "CircleCI"
-      ],
-      "affectedProducts": [
-        "@circleci/mcp-server-circleci"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Apply vendor-supplied patches or workarounds.",
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T07:50:25Z",
-      "lastUpdatedAt": "2026-12-29T09:42:52.426520Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T09:42:52.426520Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-95855.json"
-    },
-    {
-      "cveId": "CVE-2025-66414",
-      "title": "TypeScript SDK DNS Rebinding Protection Default Disabled",
-      "summary": "Official Model Context Protocol (MCP) TypeScript software development kit (SDK) does not enable DNS rebinding protection by default for HTTP-based servers, leaving servers vulnerable if developers do not manually turn it on.",
-      "severity": "HIGH",
-      "cvssScore": 7.6,
-      "affectedVendors": [
-        "Model Context Protocol"
-      ],
-      "affectedProducts": [
-        "TypeScript SDK"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "DNS Rebinding",
-      "remediation": "Enable DNS rebinding protection explicitly in the configuration.",
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T07:50:25Z",
-      "lastUpdatedAt": "2026-12-29T09:42:52.426405Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T09:42:52.426405Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2025/CVE-2025-66414.json"
     }
   ],
   "articles": [
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "category": "general",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary with a retrospective of major cybersecurity events in 2026. The year saw massive IoT botnets like Kimwolf and Popa driven by residential proxy abuses, supply-chain attacks by TeamPCP, significant data breaches including IDScan.net and Oracle PeopleSoft, and law enforcement actions against prominent cybercrime groups like ShinyHunters, The Gentlemen, and Qilin.",
+      "threatActors": [
+        "TeamPCP",
+        "ShinyHunters",
+        "The Gentlemen",
+        "Qilin"
+      ],
+      "malwareFamilies": [
+        "Kimwolf",
+        "Popa"
+      ],
+      "affectedOrganizations": [
+        "CISA",
+        "IDScan.net",
+        "Instructure",
+        "LG Electronics USA",
+        "Oracle",
+        "FBI"
+      ],
+      "affectedIndustries": [
+        "IoT",
+        "Education",
+        "Government",
+        "Technology",
+        "Cryptocurrency"
+      ],
+      "keyTakeaways": [
+        "Residential proxy networks have increasingly been co-opted by malware and exploited for both massive IoT DDoS botnets and AI data-scraping infrastructure.",
+        "Law enforcement achieved major successes in 2026 by identifying and arresting key leaders behind groups like TeamPCP, ShinyHunters, and the Kimwolf botnet.",
+        "Massive supply-chain breaches and data thefts, such as the IDScan.net and PeopleSoft incidents, impacted hundreds of millions of records across the US and Canada."
+      ],
+      "tags": [
+        "botnets",
+        "proxyware",
+        "ransomware",
+        "data-breach",
+        "supply-chain"
+      ],
+      "recordType": "article",
+      "id": "ART-F58461BEA7",
+      "sources": [
+        {
+          "sourceId": "krebs-on-security",
+          "sourceName": "Krebs on Security",
+          "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+          "publishedAt": "2026-12-29T23:17:21Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T23:17:21Z",
+      "lastUpdatedAt": "2026-12-30T02:22:37.865567Z",
+      "path": "data/articles/2026/12/2026-12-29--krebs-on-security--f58461bea7.json"
+    },
+    {
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "category": "policy",
+      "summary": "Global AI strategies often fall short in the Asia-Pacific region. IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "IQSIGHT"
+      ],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Global AI strategies fail in the Asia-Pacific region due to lack of localization.",
+        "Localized governance, edge AI, and data sovereignty are critical for effective AI deployment in APAC."
+      ],
+      "tags": [
+        "AI Governance",
+        "APAC",
+        "Data Sovereignty",
+        "Edge AI"
+      ],
+      "recordType": "article",
+      "id": "ART-F082ECD6A7",
+      "sources": [
+        {
+          "sourceId": "dark-reading",
+          "sourceName": "Dark Reading",
+          "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+          "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+          "publishedAt": "2026-12-30T02:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T02:00:00Z",
+      "lastUpdatedAt": "2026-12-30T02:22:37.865338Z",
+      "path": "data/articles/2026/12/2026-12-30--dark-reading--f082ecd6a7.json"
+    },
+    {
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "category": "general",
+      "summary": "Anthropic removed a device-fingerprinting mechanism named Umber Finch from Claude Desktop after privacy backlash and promised to delete all collected data. The company stated the component was part of a fraud-prevention experiment running between December 15 and 27.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "Umber Finch"
+      ],
+      "affectedOrganizations": [
+        "Anthropic"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Artificial Intelligence"
+      ],
+      "keyTakeaways": [
+        "Anthropic removed the Umber Finch fingerprinting tool following backlash.",
+        "The module collected device specs and hardware IDs as part of an anti-fraud test.",
+        "Users are urged to update to the latest Claude version to clear inactive code."
+      ],
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Privacy",
+        "Data Collection"
+      ],
+      "recordType": "article",
+      "id": "ART-4366BADECF",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-29T20:36:45Z",
+      "lastUpdatedAt": "2026-12-30T02:22:37.864997Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--4366badecf.json"
+    },
     {
       "title": "Citrix discloses breach, urges customers to rotate credentials",
       "category": "breach",
@@ -2415,528 +1642,6 @@
       "publishedAt": "2026-12-29T14:30:00Z",
       "lastUpdatedAt": "2026-12-29T14:43:34.629969Z",
       "path": "data/articles/2026/12/2026-12-29--dark-reading--a32c9f589b.json"
-    },
-    {
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "category": "breach",
-      "summary": "Red Hat is investigating a security breach affecting Ansible Galaxy after threat actors exploited a zero-day vulnerability. The incident exposed API tokens, GitHub user tokens, database passwords, and AWS key pairs.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Red Hat",
-        "Ansible Galaxy"
-      ],
-      "affectedIndustries": [
-        "Software Development",
-        "Open Source"
-      ],
-      "keyTakeaways": [
-        "Ansible Galaxy went offline following a zero-day intrusion discovered by security firm Lava.",
-        "Attackers obtained Galaxy administrator credentials and various API tokens.",
-        "Users are urged to review collections downloaded since December 7 for potential compromises."
-      ],
-      "tags": [
-        "Red Hat",
-        "Ansible Galaxy",
-        "Zero-Day",
-        "Supply Chain"
-      ],
-      "recordType": "article",
-      "id": "ART-06BB7BD258",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Red Hat Investigating Ansible Galaxy Hack",
-          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-          "publishedAt": "2026-12-29T13:00:19Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T13:00:19Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.649472Z",
-      "path": "data/articles/2026/12/2026-12-29--securityweek--06bb7bd258.json"
-    },
-    {
-      "title": "CISO Conversations: James Blake, CISO of CISOs",
-      "category": "general",
-      "summary": "An interview exploring the evolution of the CISO role, emphasizing cyber resilience, operational leadership, and business acumen over purely technical capabilities. James Blake shares his insights from decades of cybersecurity experience across defense, intelligence, and major global enterprises.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Cohesity",
-        "Mimecast",
-        "JPMorgan Chase & Co",
-        "ServiceNow",
-        "Rubrik"
-      ],
-      "affectedIndustries": [
-        "Cybersecurity",
-        "Technology",
-        "Finance"
-      ],
-      "keyTakeaways": [
-        "Modern CISOs need strong business acumen alongside technical skills.",
-        "Cyber resilience is increasingly critical for ensuring rapid business recovery from downtime.",
-        "Empathy and leadership by example are fundamental traits of successful security leaders."
-      ],
-      "tags": [
-        "CISO",
-        "Cyber Resilience",
-        "Leadership"
-      ],
-      "recordType": "article",
-      "id": "ART-8C531560AA",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "CISO Conversations: James Blake, CISO of CISOs",
-          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-          "publishedAt": "2026-12-29T13:02:30Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T13:02:30Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.649283Z",
-      "path": "data/articles/2026/12/2026-12-29--securityweek--8c531560aa.json"
-    },
-    {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "category": "breach",
-      "summary": "Halo disclosed limited active exploitation of a zero-day vulnerability known as 'Halo2Shell' affecting unpatched self-hosted HaloPSA servers. The flaw allows unauthenticated attackers to acquire administrator API keys, reset admin passwords, and execute commands on underlying Windows servers.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Halo",
-        "Huntress"
-      ],
-      "affectedIndustries": [
-        "Information Technology",
-        "Managed Services"
-      ],
-      "keyTakeaways": [
-        "Halo2Shell grants administrator access and command execution on self-hosted HaloPSA instances.",
-        "Hosted instances were quickly patched and brought back online by the vendor.",
-        "Self-hosted users are urged to update to version 2.250.115 (stable) or 2.264.9 (beta) and review audit logs and SQL permissions."
-      ],
-      "tags": [
-        "HaloPSA",
-        "Halo2Shell",
-        "Zero-Day",
-        "Active Exploitation"
-      ],
-      "recordType": "article",
-      "id": "ART-DE7AF41A05",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-          "publishedAt": "2026-12-29T12:46:39Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:46:39Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.648930Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--de7af41a05.json"
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "category": "research",
-      "summary": "Autonomous AI software frameworks (such as ARTEX and CyberStrikeAI) are increasingly used by threat actors to execute rapid intrusion attacks at machine speed. Security firms have proposed defensive frameworks featuring behavioral edge rules to detect and block automated agent activities.",
-      "threatActors": [],
-      "malwareFamilies": [
-        "ARTEX",
-        "CyberStrikeAI",
-        "PentAGI",
-        "Cairn"
-      ],
-      "affectedOrganizations": [
-        "CTM360"
-      ],
-      "affectedIndustries": [
-        "Cybersecurity",
-        "Information Technology"
-      ],
-      "keyTakeaways": [
-        "Agentic tools conduct multi-step intrusions autonomously at machine speed.",
-        "Traditional human-speed operations struggle to block rapid automated attacks.",
-        "Deploying an eight-category behavioral edge rule framework helps mitigate automated agent discovery and scanning."
-      ],
-      "tags": [
-        "AI",
-        "Agentic Attacks",
-        "Defense Framework"
-      ],
-      "recordType": "article",
-      "id": "ART-BE18A232F8",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "A Defensive Framework to Mitigate Agentic Attacks",
-          "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-          "publishedAt": "2026-12-29T12:15:11Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:15:11Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.648730Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--be18a232f8.json"
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "category": "advisory",
-      "summary": "Laravel Livewire released patches for a critical security flaw tracked as GHSA-cj62-77f8-5j8p that allows unauthenticated attackers to instantiate arbitrary classes and execute arbitrary PHP code. The vulnerability impacts Livewire versions 4.3.2 through 4.4.13 and has been fixed in version 4.4.14.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Laravel"
-      ],
-      "affectedIndustries": [
-        "Software Development"
-      ],
-      "keyTakeaways": [
-        "Unauthenticated attackers can achieve remote code execution via reflection and unvalidated input.",
-        "Affects Livewire versions 4.3.2 up to 4.4.13.",
-        "Users should upgrade to version 4.4.14 and rotate their APP_KEY if compromised."
-      ],
-      "tags": [
-        "Livewire",
-        "Laravel",
-        "RCE",
-        "GHSA-cj62-77f8-5j8p"
-      ],
-      "recordType": "article",
-      "id": "ART-9B064897A5",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-          "publishedAt": "2026-12-29T12:31:15Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:31:15Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.648489Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--9b064897a5.json"
-    },
-    {
-      "title": "On the AI Cryptography “Crisis”",
-      "category": "general",
-      "summary": "This article discusses the limitations of AI in breaking cryptographic systems, noting that conventional software security and legacy implementation flaws (such as weak DKIM keys persisting for years) represent much greater and more prevalent real-world risks.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Amazon",
-        "Apple",
-        "Dell",
-        "eBay",
-        "HP",
-        "HSBC",
-        "LinkedIn",
-        "Match.com",
-        "PayPal",
-        "Twitter",
-        "Yahoo"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Financial Services",
-        "Telecommunications"
-      ],
-      "keyTakeaways": [
-        "AI is unlikely to break modern well-implemented cryptographic systems in the near future.",
-        "Legacy weak cryptographic configurations, such as outdated DKIM keys, remain widespread but often go unexploited because they protect low-value targets.",
-        "Software security flaws and spoofing vulnerabilities are far more dangerous than theoretical cryptographic weaknesses."
-      ],
-      "tags": [
-        "AI",
-        "cryptography",
-        "DKIM",
-        "email security"
-      ],
-      "recordType": "article",
-      "id": "ART-83A02A9851",
-      "sources": [
-        {
-          "sourceId": "schneier-on-security",
-          "sourceName": "Schneier on Security",
-          "title": "On the AI Cryptography “Crisis”",
-          "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-          "publishedAt": "2026-12-29T12:04:53Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:04:53Z",
-      "lastUpdatedAt": "2026-12-29T12:43:19.224849Z",
-      "path": "data/articles/2026/12/2026-12-29--schneier-on-security--83a02a9851.json"
-    },
-    {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "category": "breach",
-      "summary": "Red Hat has taken its Ansible Galaxy public registry offline after attackers exploited a zero-day flaw in its import worker to compromise production infrastructure. The attackers stole Galaxy administrator credentials, API tokens, GitHub OAuth tokens, and database passwords.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Red Hat",
-        "Ansible Galaxy"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Software Development"
-      ],
-      "keyTakeaways": [
-        "Ansible Galaxy was taken offline following a security breach on December 7.",
-        "Attackers stole API tokens, GitHub tokens, database passwords, and AWS keys.",
-        "Users are advised to check downloaded collections for integrity and rotate credentials."
-      ],
-      "tags": [
-        "Ansible",
-        "Red Hat",
-        "Breach",
-        "Zero-Day",
-        "Registry"
-      ],
-      "recordType": "article",
-      "id": "ART-384C237EC4",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Red Hat takes Ansible Galaxy offline following security breach",
-          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-          "publishedAt": "2026-12-29T12:28:42Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:28:42Z",
-      "lastUpdatedAt": "2026-12-29T12:43:19.224102Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--384c237ec4.json"
-    },
-    {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "category": "general",
-      "summary": "Microsoft warned that iOS 27's new Connectivity Assist feature bypasses Microsoft Defender for Endpoint Web Protection blocks by automatically switching to cellular data on weak Wi-Fi. Users must manually disable Connectivity Assist as a workaround.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Microsoft",
-        "Apple"
-      ],
-      "affectedIndustries": [
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "iOS 27's Connectivity Assist feature can bypass network security blocks.",
-        "Microsoft recommends disabling Connectivity Assist on devices as a temporary workaround."
-      ],
-      "tags": [
-        "iOS 27",
-        "Microsoft Defender",
-        "Endpoint Protection"
-      ],
-      "recordType": "article",
-      "id": "ART-78317CAD05",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Microsoft Defender fails to block malicious sites on iPhones",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-          "publishedAt": "2026-12-29T10:56:50Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T10:56:50Z",
-      "lastUpdatedAt": "2026-12-29T11:41:14.132285Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--78317cad05.json"
-    },
-    {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "category": "general",
-      "summary": "Microsoft Teams reached general availability for a new capability allowing administrators to customize blocked file extensions under its Weaponizable File Protection feature to prevent malicious attachments in chats.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Microsoft"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Enterprise IT"
-      ],
-      "keyTakeaways": [
-        "Weaponizable File Protection in Microsoft Teams now allows administrators to define custom lists of blocked file extensions.",
-        "Admins can configure the block lists via the Teams admin center or PowerShell commands.",
-        "Organizations using custom blocking lists can revert to default Microsoft recommendations at any time."
-      ],
-      "tags": [
-        "Microsoft Teams",
-        "File Protection",
-        "Security",
-        "Enterprise"
-      ],
-      "recordType": "article",
-      "id": "ART-F1B4936FCB",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-          "publishedAt": "2026-12-29T09:16:32Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T09:16:32Z",
-      "lastUpdatedAt": "2026-12-29T10:44:16.702276Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--f1b4936fcb.json"
-    },
-    {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "category": "breach",
-      "summary": "Citrix experienced a cloud breach in its Endpoint Management service resulting from an Axis vulnerability, prompting urgent recommendations for all cloud customers to rotate all stored credentials and API tokens.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Citrix",
-        "Cloud Software Group"
-      ],
-      "affectedIndustries": [
-        "Enterprise Software",
-        "Cloud Services"
-      ],
-      "keyTakeaways": [
-        "The intrusion leveraged the Axis 1.4 vulnerability (CVE-2026-90436) to access service credentials and backup data.",
-        "Cloud customers must manually rotate Active Directory credentials, certificates, APNs tokens, and Wi-Fi/VPN keys stored in the service."
-      ],
-      "tags": [
-        "Citrix",
-        "CloudBreach",
-        "CredentialRotation"
-      ],
-      "recordType": "article",
-      "id": "ART-25292A9E20",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-          "publishedAt": "2026-12-29T03:48:40Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T10:44:16.701863Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--25292a9e20.json"
-    },
-    {
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "category": "ransomware",
-      "summary": "German industrial automation giant Phoenix Contact suffered a cyberattack that resulted in data theft and business disruptions. The company took IT systems offline and stated that the attack pattern indicates preparations for a ransomware attack.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Phoenix Contact"
-      ],
-      "affectedIndustries": [
-        "Industrial Automation",
-        "Manufacturing"
-      ],
-      "keyTakeaways": [
-        "Phoenix Contact was hit by a cyberattack leading to data theft and system outages.",
-        "Attack patterns indicate preparations for a ransomware deployment.",
-        "External experts are assisting the investigation as the company works to restore services."
-      ],
-      "tags": [
-        "cyberattack",
-        "ransomware",
-        "data theft"
-      ],
-      "recordType": "article",
-      "id": "ART-FD70D8DD5E",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-          "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-          "publishedAt": "2026-12-29T08:22:46Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T08:22:46Z",
-      "lastUpdatedAt": "2026-12-29T09:43:34.295807Z",
-      "path": "data/articles/2026/12/2026-12-29--securityweek--fd70d8dd5e.json"
-    },
-    {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "category": "breach",
-      "summary": "An attacker breached Citrix Endpoint Management cloud service via CVE-2026-90436, stealing sensitive customer data, API tokens, and credentials. Citrix urged all cloud customers to rotate API keys, Active Directory passwords, certificates, and VPN/Wi-Fi secrets.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Citrix",
-        "Cloud Software Group"
-      ],
-      "affectedIndustries": [
-        "Enterprise Software",
-        "Cloud Services"
-      ],
-      "keyTakeaways": [
-        "Citrix Endpoint Management cloud breach exposed customer databases and service configurations.",
-        "Attack originated via the unpatched Apache Axis vulnerability CVE-2026-90436.",
-        "All cloud customers must rotate credentials, API tokens, certificates, and directory bind passwords."
-      ],
-      "tags": [
-        "Citrix",
-        "DataBreach",
-        "ApacheAxis"
-      ],
-      "recordType": "article",
-      "id": "ART-342F779467",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T07:50:25Z",
-      "lastUpdatedAt": "2026-12-29T09:43:34.295528Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--342f779467.json"
     }
   ]
 }

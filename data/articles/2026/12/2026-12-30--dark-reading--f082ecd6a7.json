@@ -1,0 +1,38 @@
+{
+  "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+  "category": "policy",
+  "summary": "Global AI strategies often fall short in the Asia-Pacific region. IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "IQSIGHT"
+  ],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "Global AI strategies fail in the Asia-Pacific region due to lack of localization.",
+    "Localized governance, edge AI, and data sovereignty are critical for effective AI deployment in APAC."
+  ],
+  "tags": [
+    "AI Governance",
+    "APAC",
+    "Data Sovereignty",
+    "Edge AI"
+  ],
+  "recordType": "article",
+  "id": "ART-F082ECD6A7",
+  "sources": [
+    {
+      "sourceId": "dark-reading",
+      "sourceName": "Dark Reading",
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "publishedAt": "2026-12-30T02:00:00Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T02:00:00Z",
+  "lastUpdatedAt": "2026-12-30T02:22:37.865338Z",
+  "path": "data/articles/2026/12/2026-12-30--dark-reading--f082ecd6a7.json"
+}

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T21:31:29.156597Z",
+  "generatedAt": "2026-12-30T02:22:37.865843Z",
   "entries": [
     {
       "id": "CVE-2026-160618",
@@ -250,25 +250,6 @@
       "publishedAt": "2026-12-29T12:00:00Z",
       "lastUpdatedAt": "2026-12-29T19:42:19.156793Z",
       "path": "data/cves/2020/CVE-2020-15175.json"
-    },
-    {
-      "id": "CVE-2026-81735",
-      "recordType": "cve",
-      "title": "ByteDance UI-TARS Missing Authentication Arbitrary Command Execution",
-      "severity": "CRITICAL",
-      "cvssScore": 10.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "The Hacker News",
-        "BleepingComputer"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-29T07:50:25Z",
-      "lastUpdatedAt": "2026-12-29T19:42:19.155480Z",
-      "path": "data/cves/2026/CVE-2026-81735.json"
     },
     {
       "id": "ART-D0E5F2F469",

@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T02:22:37.865843Z",
+  "entries": [
+    {
+      "id": "ART-F58461BEA7",
+      "recordType": "article",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Krebs on Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T23:17:21Z",
+      "lastUpdatedAt": "2026-12-30T02:22:37.865567Z",
+      "path": "data/articles/2026/12/2026-12-29--krebs-on-security--f58461bea7.json"
+    },
+    {
+      "id": "ART-F082ECD6A7",
+      "recordType": "article",
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "severity": null,
+      "cvssScore": null,
+      "category": "policy",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T02:00:00Z",
+      "lastUpdatedAt": "2026-12-30T02:22:37.865338Z",
+      "path": "data/articles/2026/12/2026-12-30--dark-reading--f082ecd6a7.json"
+    },
+    {
+      "id": "ART-4366BADECF",
+      "recordType": "article",
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-29T20:36:45Z",
+      "lastUpdatedAt": "2026-12-30T02:22:37.864997Z",
+      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--4366badecf.json"
+    },
+    {
+      "id": "CVE-2026-81735",
+      "recordType": "cve",
+      "title": "ByteDance UI-TARS Missing Authentication Arbitrary Command Execution",
+      "severity": "CRITICAL",
+      "cvssScore": 10.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News",
+        "BleepingComputer",
+        "BleepingComputer"
+      ],
+      "sourceCount": 3,
+      "revision": 3,
+      "publishedAt": "2026-12-29T07:50:25Z",
+      "lastUpdatedAt": "2026-12-30T02:22:37.863092Z",
+      "path": "data/cves/2026/CVE-2026-81735.json"
+    }
+  ]
+}
