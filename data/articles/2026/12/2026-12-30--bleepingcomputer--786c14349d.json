@@ -1,0 +1,41 @@
+{
+  "title": "Webinar: Why protecting passwords is no longer enough",
+  "category": "general",
+  "summary": "An upcoming webinar hosted by BleepingComputer and Nord Security explores modern browser-based attacks such as session hijacking, OAuth abuse, and device-code phishing that bypass traditional perimeter defenses and password requirements.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Nord Security"
+  ],
+  "affectedIndustries": [
+    "Cybersecurity"
+  ],
+  "keyTakeaways": [
+    "Session hijacking and infostealers target browser sessions instead of passwords.",
+    "Traditional EDR and SSE tools often fail to capture browser-level session threats.",
+    "Phishing-resistant authentication and enterprise browsers provide necessary layers of protection."
+  ],
+  "tags": [
+    "Webinar",
+    "Browser Security",
+    "Session Hijacking",
+    "OAuth"
+  ],
+  "recordType": "article",
+  "id": "ART-786C14349D",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "publishedAt": "2026-12-30T13:10:18Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T13:10:18Z",
+  "lastUpdatedAt": "2026-12-30T18:16:14.756310Z",
+  "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--786c14349d.json"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+  "category": "malware",
+  "summary": "Security researchers have uncovered a macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater, utilizing ClickFix lures and Apple Developer IDs to harvest extensive system, browser, and credential data. The malware also features HVNC capabilities to hijack active user sessions without showing visual indicators.",
+  "threatActors": [],
+  "malwareFamilies": [
+    "RPG Stealer",
+    "AmcaStealer"
+  ],
+  "affectedOrganizations": [],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "RPG Stealer targets macOS users using fake Chrome update prompts and fake terminal curl commands.",
+    "It harvests browser passwords, crypto wallets, developer secrets, and messaging session data.",
+    "The malware supports hidden browser sessions (HVNC) and interactive shells for remote access."
+  ],
+  "tags": [
+    "macOS",
+    "Stealer",
+    "Malware",
+    "HVNC",
+    "ClickFix"
+  ],
+  "recordType": "article",
+  "id": "ART-FFD98C4B94",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "publishedAt": "2026-12-30T11:42:48Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T11:42:48Z",
+  "lastUpdatedAt": "2026-12-30T18:16:14.755607Z",
+  "path": "data/articles/2026/12/2026-12-30--the-hacker-news--ffd98c4b94.json"
+}

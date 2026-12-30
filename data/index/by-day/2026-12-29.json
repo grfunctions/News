@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-30T10:15:18.271967Z",
+  "generatedAt": "2026-12-30T18:16:14.756823Z",
   "entries": [
     {
       "id": "CVE-2026-160618",
@@ -488,64 +488,6 @@
       "path": "data/cves/2026/CVE-2026-125615.json"
     },
     {
-      "id": "CVE-2026-155261",
-      "recordType": "cve",
-      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication Vulnerability",
-      "severity": "HIGH",
-      "cvssScore": 7.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories",
-        "The Hacker News"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.646470Z",
-      "path": "data/cves/2026/CVE-2026-155261.json"
-    },
-    {
-      "id": "CVE-2026-139968",
-      "recordType": "cve",
-      "title": "Six Apart Movable Type Code Injection Vulnerability",
-      "severity": "CRITICAL",
-      "cvssScore": 9.3,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories",
-        "The Hacker News"
-      ],
-      "sourceCount": 2,
-      "revision": 2,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T13:52:01.652336Z",
-      "path": "data/cves/2026/CVE-2026-139968.json"
-    },
-    {
-      "id": "CVE-2026-152654",
-      "recordType": "cve",
-      "title": "SonicWall SMA1000 Series Authentication Bypass",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories",
-        "BleepingComputer",
-        "The Hacker News"
-      ],
-      "sourceCount": 3,
-      "revision": 3,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T13:51:52.470451Z",
-      "path": "data/cves/2026/CVE-2026-152654.json"
-    },
-    {
       "id": "CVE-2026-139281",
       "recordType": "cve",
       "title": "Linux Kernel IPv6 Firewall Bypass Flaw",
@@ -616,27 +558,6 @@
       "publishedAt": "2026-12-29T10:56:50Z",
       "lastUpdatedAt": "2026-12-29T11:41:14.132285Z",
       "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--78317cad05.json"
-    },
-    {
-      "id": "CVE-2026-90436",
-      "recordType": "cve",
-      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "The Hacker News",
-        "BleepingComputer",
-        "The Hacker News",
-        "SecurityWeek"
-      ],
-      "sourceCount": 4,
-      "revision": 4,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T11:41:14.131184Z",
-      "path": "data/cves/2026/CVE-2026-90436.json"
     },
     {
       "id": "ART-F1B4936FCB",

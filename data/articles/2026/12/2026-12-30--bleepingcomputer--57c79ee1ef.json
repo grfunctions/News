@@ -1,0 +1,44 @@
+{
+  "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+  "category": "malware",
+  "summary": "Threat actors leveraging fake IT support social engineering campaigns installed variants of the SynkLoader malware and exfiltrated over 43 GB of corporate data to Azure cloud storage within 80 minutes using the Microsoft AzCopy tool. The attacks involved malicious Python scripts and multi-stage payload delivery.",
+  "threatActors": [],
+  "malwareFamilies": [
+    "SynkLoader"
+  ],
+  "affectedOrganizations": [
+    "Unit 42",
+    "Palo Alto Networks"
+  ],
+  "affectedIndustries": [
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "Attackers deployed SynkLoader via Python scripts and MSI installers.",
+    "AzCopy was abused to rapidly exfiltrate sensitive files to Azure cloud storage.",
+    "Initial access was gained via social engineering through chat and voice calls."
+  ],
+  "tags": [
+    "SynkLoader",
+    "Data Exfiltration",
+    "Social Engineering",
+    "Python"
+  ],
+  "recordType": "article",
+  "id": "ART-57C79EE1EF",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "publishedAt": "2026-12-30T15:26:18Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T15:26:18Z",
+  "lastUpdatedAt": "2026-12-30T18:16:14.756071Z",
+  "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--57c79ee1ef.json"
+}

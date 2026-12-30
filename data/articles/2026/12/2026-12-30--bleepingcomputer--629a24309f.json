@@ -1,0 +1,41 @@
+{
+  "title": "Princess Cruises phishing emails use real customer booking data",
+  "category": "breach",
+  "summary": "Princess Cruises customers are being targeted in a phishing campaign utilizing legitimate reservation information and fully authenticated company emails to trick victims into sharing their credit card credentials. The phishing emails successfully passed SPF, DKIM, and DMARC checks, indicating a possible compromise of email infrastructure or a relation to an earlier April 2026 data breach.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Princess Cruises"
+  ],
+  "affectedIndustries": [
+    "Hospitality",
+    "Travel"
+  ],
+  "keyTakeaways": [
+    "Phishing emails contained authentic reservation details, heightening the deception.",
+    "Emails were sent from legitimate company domains passing SPF/DKIM/DMARC checks.",
+    "Users are advised not to trust unsolicited messages demanding payment details."
+  ],
+  "tags": [
+    "Phishing",
+    "Princess Cruises",
+    "Data Breach"
+  ],
+  "recordType": "article",
+  "id": "ART-629A24309F",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "publishedAt": "2026-12-30T16:31:42Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T16:31:42Z",
+  "lastUpdatedAt": "2026-12-30T18:16:14.755863Z",
+  "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--629a24309f.json"
+}

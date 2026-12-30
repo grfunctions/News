@@ -1,15 +1,1611 @@
 {
   "windowHours": 168,
   "timeField": "updated",
-  "generatedAt": "2026-12-30T10:15:18.271967Z",
-  "windowStart": "2026-12-23T10:15:18.271967Z",
-  "windowEnd": "2026-12-30T10:15:18.271967Z",
+  "generatedAt": "2026-12-30T18:16:14.756823Z",
+  "windowStart": "2026-12-23T18:16:14.756823Z",
+  "windowEnd": "2026-12-30T18:16:14.756823Z",
   "counts": {
-    "total": 153,
-    "cves": 61,
-    "articles": 92
+    "total": 173,
+    "cves": 76,
+    "articles": 97
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-155261",
+      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication Vulnerability",
+      "summary": "A missing authentication for critical function vulnerability in Rocket Software Rocket Terminal Emulator Web Edition allows an unauthenticated remote attacker to use the application as a proxy to establish TCP connections via WebSocket to any accessible address and port. It is actively exploited in the wild.",
+      "severity": "HIGH",
+      "cvssScore": 7.0,
+      "affectedVendors": [
+        "Rocket Software"
+      ],
+      "affectedProducts": [
+        "Rocket Terminal Emulator",
+        "Rocket Terminal Emulator Web Edition"
+      ],
+      "affectedVersions": [
+        "10.3.x"
+      ],
+      "patchedVersions": [
+        "10.3.1.5"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Missing Authentication",
+      "remediation": "Update to version 10.3.1.5, rotate mainframe credentials, and follow CISA guidelines.",
+      "tags": [
+        "KEV",
+        "CISA KEV",
+        "Rocket Software"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-28T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+          "publishedAt": "2026-12-29T12:03:05Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+          "publishedAt": "2026-12-30T17:34:33Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-30T18:16:14.754927Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T20:27:40.160912Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T13:52:10.646470Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T18:16:14.754927Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-155261.json"
+    },
+    {
+      "cveId": "CVE-2026-152654",
+      "title": "SonicWall SMA1000 Series Authentication Bypass",
+      "summary": "An authentication bypass vulnerability in the management console REST API of SonicWall SMA1000 Series appliances allows remote unauthenticated attackers to hijack the underlying OS if the SSH service is reachable, and is actively exploited in the wild.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "affectedVendors": [
+        "SonicWall"
+      ],
+      "affectedProducts": [
+        "SMA1000 Appliances",
+        "SMA1000 Series appliances",
+        "SonicWall Secure Mobile Access 1000 series appliances",
+        "SMA 1000"
+      ],
+      "affectedVersions": [
+        "12.4.3-03670 (platform-hotfix)",
+        "12.4.* and older versions"
+      ],
+      "patchedVersions": [
+        "12.4.3 fixed release version"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Authentication Bypass",
+      "remediation": "Upgrade immediately to the fixed release version, restrict access to the management interface, block inbound SSH access if unable to patch as outlined in CISA guidelines, and perform forensic triage.",
+      "tags": [
+        "KEV",
+        "CISA KEV",
+        "Active Exploitation",
+        "SonicWall"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-28T12:00:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+          "publishedAt": "2026-12-29T09:16:32Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+          "publishedAt": "2026-12-29T12:03:05Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+          "publishedAt": "2026-12-30T17:34:33Z"
+        }
+      ],
+      "sourceCount": 4,
+      "wasDeduplicated": true,
+      "revision": 4,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-30T18:16:07.336648Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T20:27:40.160791Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:34.294623Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T13:51:52.470451Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T18:16:07.336648Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-152654.json"
+    },
+    {
+      "cveId": "CVE-2026-139968",
+      "title": "Six Apart Movable Type Code Injection Vulnerability",
+      "summary": "A code injection vulnerability in Six Apart Movable Type allows an unauthenticated remote attacker to execute arbitrary Perl code, and is actively exploited in the wild.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "affectedVendors": [
+        "Six Apart"
+      ],
+      "affectedProducts": [
+        "Movable Type"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Code Injection",
+      "remediation": "Apply patches provided by the vendor, update Movable Type instances to the latest patched versions as outlined in CISA guidelines, and perform forensic triage as required by CISA BOD 26-04.",
+      "tags": [
+        "KEV",
+        "CISA KEV",
+        "Movable Type"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-28T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+          "publishedAt": "2026-12-29T12:03:05Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+          "publishedAt": "2026-12-30T17:34:33Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "lastUpdatedAt": "2026-12-30T18:16:02.574260Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T20:27:40.160610Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T13:52:01.652336Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T18:16:02.574260Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-139968.json"
+    },
+    {
+      "cveId": "CVE-2026-136270",
+      "title": "GNU C Library (glibc) glib*hit local privilege escalation",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions due to improper handling of the OUTPUT_CHARSET environment variable in secure execution mode.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "GNU"
+      ],
+      "affectedProducts": [
+        "GNU C Library (glibc)"
+      ],
+      "affectedVersions": [
+        "2.32 and newer"
+      ],
+      "patchedVersions": [],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Local Privilege Escalation",
+      "remediation": "Update the glibc library immediately through the Linux distribution's package manager.",
+      "tags": [
+        "glibc",
+        "LPE",
+        "Linux",
+        "glib*hit"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+          "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+          "publishedAt": "2026-12-30T12:51:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T12:51:52Z",
+      "lastUpdatedAt": "2026-12-30T18:16:01.339297Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:16:01.339297Z",
+          "action": "created",
+          "summary": "Created from BleepingComputer.",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-136270.json"
+    },
+    {
+      "cveId": "CVE-2026-149407",
+      "title": "Apache Syncope Default Connector Command Execution Vulnerability",
+      "summary": "A connector included by default in affected Apache Syncope versions lets an administrator run commands on the server. Administrators with entitlements to create or update connectors can exploit the vulnerability to execute arbitrary commands with the privileges of the Syncope Core process.",
+      "severity": "HIGH",
+      "cvssScore": 7.2,
+      "affectedVendors": [
+        "Apache Software Foundation"
+      ],
+      "affectedProducts": [
+        "Apache Syncope"
+      ],
+      "affectedVersions": [
+        "3.0.0-M0 through 3.0.16",
+        "4.0.0-M0 through 4.0.9",
+        "4.1.0-M0 through 4.1.4"
+      ],
+      "patchedVersions": [
+        "4.1.5",
+        "4.2.0"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Upgrade to Apache Syncope versions 4.1.5 or 4.2.0, verify that the CMD connector bundle JAR file is not present in the configured bundles directory, remove ConnId CMD connector JAR if present, and restart all Core instances.",
+      "tags": [
+        "Apache",
+        "Syncope",
+        "RCE"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+          "publishedAt": "2026-12-30T02:38:42Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Apache Software Foundation discloses breach, resets credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+          "publishedAt": "2026-12-30T13:58:29Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-30T02:38:42Z",
+      "lastUpdatedAt": "2026-12-30T18:16:01.338708Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T10:15:10.506674Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T18:16:01.338708Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-149407.json"
+    },
+    {
+      "cveId": "CVE-2026-161211",
+      "title": "Validator Nu.Validator Code Generation Vulnerability",
+      "summary": "An improper control of generation of code vulnerability in Validator Nu.Validator that could allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service and result in arbitrary command execution in the context of the user running the checker service.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "affectedVendors": [
+        "Validator",
+        "Validator Nu",
+        "Nu.Validator"
+      ],
+      "affectedProducts": [
+        "Nu.Validator",
+        "vnu-jar",
+        "Nu HTML Checker"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "26.12.22"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Improper Control of Generation of Code",
+      "remediation": "Update to nu.validator:validator version 26.12.22 and vnu-jar version 26.12.22.",
+      "tags": [
+        "CISA KEV",
+        "Active Exploitation",
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-29T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-30T05:18:45Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+          "publishedAt": "2026-12-30T17:34:33Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-30T18:15:52.913948Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T19:42:19.157429Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T10:15:10.505889Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T18:15:52.913948Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-161211.json"
+    },
+    {
+      "cveId": "CVE-2026-149358",
+      "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "summary": "A use of weak and predictable credentials vulnerability in CAREL boss supervisors that could allow a remote, unauthenticated attacker with access to the web management interface to use predictable credentials for a built-in privileged account and obtain administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "affectedVendors": [
+        "CAREL"
+      ],
+      "affectedProducts": [
+        "boss Supervisors",
+        "boss",
+        "boss one",
+        "boss micro",
+        "boss mini"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "Service Pack 1.15.0",
+        "Service Pack 1.15.0 hotfix 20260501"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Use of Weak Credentials",
+      "remediation": "Update to Service Pack 1.15.0 or Service Pack 1.15.0 hotfix 20260501 (for boss mini), and enforce strong credentials according to CISA KEV guidelines and BOD 26-04.",
+      "tags": [
+        "CISA KEV",
+        "Active Exploitation",
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-29T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-30T05:18:45Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+          "publishedAt": "2026-12-30T17:34:33Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-30T18:15:49.321176Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T19:42:19.157237Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T10:15:03.300576Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T18:15:49.321176Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-149358.json"
+    },
+    {
+      "cveId": "CVE-2026-52728",
+      "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "summary": "An improper control of generation of code vulnerability in the pluginsGLPI genericobject plugin that could allow an authenticated user with permission to update genericobject object types to inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been targeted in active attacks.",
+      "severity": "HIGH",
+      "cvssScore": 8.9,
+      "affectedVendors": [
+        "Teclib",
+        "pluginsGLPI",
+        "GLPI"
+      ],
+      "affectedProducts": [
+        "pluginsGLPI GenericObject",
+        "genericobject plugin",
+        "GenericObject plugin for GLPI"
+      ],
+      "affectedVersions": [
+        "2.12.0 through 2.14.14"
+      ],
+      "patchedVersions": [
+        "2.14.15"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Improper Control of Generation of Code",
+      "remediation": "Update to genericobject version 2.14.15 or later, apply vendor-supplied patches or updates according to CISA KEV guidelines and BOD 26-04, and perform forensic triage.",
+      "tags": [
+        "CISA KEV",
+        "Active Exploitation",
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-29T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-30T05:18:45Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+          "publishedAt": "2026-12-30T17:34:33Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-30T18:15:44.289895Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T19:42:19.157037Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T10:15:01.952258Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T18:15:44.289895Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-52728.json"
+    },
+    {
+      "cveId": "CVE-2020-15175",
+      "title": "Teclib GLPI Plugin Image Send .htaccess Removal Vulnerability",
+      "summary": "A files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint of Teclib GLPI that could allow an unauthenticated remote attacker to submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files, including logs and user sessions, and enabling theft of administrator session credentials.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.1,
+      "affectedVendors": [
+        "Teclib",
+        "GLPI"
+      ],
+      "affectedProducts": [
+        "GLPI"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "9.5.2"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Information Disclosure",
+      "remediation": "Update to GLPI version 9.5.2 or later, or apply vendor-supplied patches and updates according to CISA KEV guidelines and BOD 26-04.",
+      "tags": [
+        "CISA KEV",
+        "Active Exploitation",
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-29T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-30T05:18:45Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+          "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+          "publishedAt": "2026-12-30T17:34:33Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-30T18:15:36.186885Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T19:42:19.156793Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T10:15:00.824873Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T18:15:36.186885Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2020/CVE-2020-15175.json"
+    },
+    {
+      "cveId": "CVE-2026-162361",
+      "title": "UniFi OS Unauthorized Restore Operations Vulnerability",
+      "summary": "A missing authorization vulnerability allowing network users to perform unauthorized restore operations and disrupt Directory services.",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "affectedVendors": [
+        "UniFi"
+      ],
+      "affectedProducts": [
+        "UniFi OS"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "6.1.13"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Network",
+      "remediation": "Update to version 6.1.13 or later.",
+      "tags": [
+        "UniFi"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+          "publishedAt": "2026-12-30T15:07:26Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:07:26Z",
+      "lastUpdatedAt": "2026-12-30T18:15:27.093144Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:27.093144Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-162361.json"
+    },
+    {
+      "cveId": "CVE-2026-162360",
+      "title": "UniFi OS Missing Authorization Directory Configuration Vulnerability",
+      "summary": "A missing authorization vulnerability allowing unauthorized changes to Directory configuration and disruption of Directory services.",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "affectedVendors": [
+        "UniFi"
+      ],
+      "affectedProducts": [
+        "UniFi OS"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "6.1.13"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Network",
+      "remediation": "Update to version 6.1.13 or later.",
+      "tags": [
+        "UniFi"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+          "publishedAt": "2026-12-30T15:07:26Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:07:26Z",
+      "lastUpdatedAt": "2026-12-30T18:15:27.092958Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:27.092958Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-162360.json"
+    },
+    {
+      "cveId": "CVE-2026-162359",
+      "title": "UniFi OS Missing Authorization Vulnerability",
+      "summary": "A missing authorization vulnerability allowing network users with low privileges to make unauthorized changes to user accounts.",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "affectedVendors": [
+        "UniFi"
+      ],
+      "affectedProducts": [
+        "UniFi OS"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "6.1.13"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Network",
+      "remediation": "Update to version 6.1.13 or later.",
+      "tags": [
+        "UniFi"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+          "publishedAt": "2026-12-30T15:07:26Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:07:26Z",
+      "lastUpdatedAt": "2026-12-30T18:15:27.092772Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:27.092772Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-162359.json"
+    },
+    {
+      "cveId": "CVE-2026-162358",
+      "title": "UniFi OS Incorrect Ownership Assignment Vulnerability",
+      "summary": "An incorrect ownership assignment vulnerability that could be exploited by an attacker with local access and low privileges to escalate privileges on the host device.",
+      "severity": "HIGH",
+      "cvssScore": 7.8,
+      "affectedVendors": [
+        "UniFi"
+      ],
+      "affectedProducts": [
+        "UniFi OS"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "6.1.13"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Local",
+      "remediation": "Update to version 6.1.13 or later.",
+      "tags": [
+        "UniFi",
+        "Privilege Escalation"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+          "publishedAt": "2026-12-30T15:07:26Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:07:26Z",
+      "lastUpdatedAt": "2026-12-30T18:15:27.092580Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:27.092580Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-162358.json"
+    },
+    {
+      "cveId": "CVE-2026-162357",
+      "title": "UniFi OS Session Isolation Vulnerability",
+      "summary": "A session isolation vulnerability that could be exploited by an attacker with network access to bypass authentication and gain unauthorized access under certain conditions.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.0,
+      "affectedVendors": [
+        "UniFi"
+      ],
+      "affectedProducts": [
+        "UniFi OS"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "6.1.13"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Network",
+      "remediation": "Update to version 6.1.13 or later.",
+      "tags": [
+        "UniFi",
+        "Authentication Bypass"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+          "publishedAt": "2026-12-30T15:07:26Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:07:26Z",
+      "lastUpdatedAt": "2026-12-30T18:15:27.092379Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:27.092379Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-162357.json"
+    },
+    {
+      "cveId": "CVE-2026-162356",
+      "title": "UniFi OS Missing Authorization Vulnerability",
+      "summary": "A missing authorization vulnerability that could be exploited by an attacker with network access and low privileges to obtain sensitive user account information.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.6,
+      "affectedVendors": [
+        "UniFi"
+      ],
+      "affectedProducts": [
+        "UniFi OS"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "6.1.13"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Network",
+      "remediation": "Update to version 6.1.13 or later.",
+      "tags": [
+        "UniFi",
+        "Authorization"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+          "publishedAt": "2026-12-30T15:07:26Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:07:26Z",
+      "lastUpdatedAt": "2026-12-30T18:15:27.092132Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:27.092132Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-162356.json"
+    },
+    {
+      "cveId": "CVE-2026-162355",
+      "title": "UniFi OS External Control of File Name or Path Vulnerability",
+      "summary": "An external control of file name or path vulnerability that could be exploited by an attacker with network access and low privileges to obtain sensitive information.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.6,
+      "affectedVendors": [
+        "UniFi"
+      ],
+      "affectedProducts": [
+        "UniFi OS"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "6.1.13"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Network",
+      "remediation": "Update to version 6.1.13 or later.",
+      "tags": [
+        "UniFi",
+        "Path Traversal"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+          "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+          "publishedAt": "2026-12-30T15:07:26Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:07:26Z",
+      "lastUpdatedAt": "2026-12-30T18:15:27.091915Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:27.091915Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-162355.json"
+    },
+    {
+      "cveId": "CVE-2026-90436",
+      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
+      "summary": "An outdated software component (Apache Axis 1.4) in Citrix Endpoint Management cloud production environment and XenMobile Server allows an attacker to load a class named in an incoming request before authentication checks run, leading to remote code execution, unauthorized access, and subsequent access to customer secrets, databases, and backup data.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "affectedVendors": [
+        "Apache",
+        "Citrix",
+        "Cloud Software Group"
+      ],
+      "affectedProducts": [
+        "Axis",
+        "Endpoint Management",
+        "XenMobile Server",
+        "Citrix Endpoint Management (CEM) cloud service",
+        "Apache Axis",
+        "Axis 1.4",
+        "Citrix Endpoint Management (XenMobile Server)",
+        "Axis 1.x",
+        "Atlassian Confluence Data Center",
+        "N-able N-central"
+      ],
+      "affectedVersions": [
+        "1.x",
+        "1.4",
+        "XenMobile Server 10.15 before Rolling Patch 15",
+        "XenMobile Server 10.16 before Rolling Patch 10"
+      ],
+      "patchedVersions": [
+        "XenMobile Server 10.15 Rolling Patch 15 Hotfix",
+        "XenMobile Server 10.16 Rolling Patch 10 Hotfix"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": true,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Apply the latest rolling patch hotfixes for XenMobile Server and patches provided by Citrix, and rotate all access tokens, API keys, certificates, and credentials stored or configured through the service.",
+      "tags": [
+        "Apache Axis",
+        "Citrix",
+        "RCE",
+        "Cloud Breach",
+        "CisaKev",
+        "ActiveExploitation",
+        "ApacheAxis"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+          "publishedAt": "2026-12-29T03:48:40Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Citrix discloses breach, urges customers to rotate credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+          "publishedAt": "2026-12-29T08:14:58Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "publishedAt": "2026-12-29T07:50:25Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+          "publishedAt": "2026-12-29T10:50:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "publishedAt": "2026-12-30T15:18:58Z"
+        }
+      ],
+      "sourceCount": 5,
+      "wasDeduplicated": true,
+      "revision": 5,
+      "publishedAt": "2026-12-29T03:48:40Z",
+      "lastUpdatedAt": "2026-12-30T18:15:27.091259Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087183Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:42:58.355008Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T10:44:16.699908Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T11:41:14.131184Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-30T18:15:27.091259Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-90436.json"
+    },
+    {
+      "cveId": "CVE-2026-141110",
+      "title": "Citrix NetScaler Vulnerability",
+      "summary": "A critical vulnerability affecting Citrix NetScaler gateways.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.4,
+      "affectedVendors": [
+        "Citrix"
+      ],
+      "affectedProducts": [
+        "NetScaler"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Unknown",
+      "remediation": "Apply official patches from Citrix.",
+      "tags": [
+        "Citrix",
+        "NetScaler"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "publishedAt": "2026-12-30T15:18:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:18:58Z",
+      "lastUpdatedAt": "2026-12-30T18:15:20.870947Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:20.870947Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-141110.json"
+    },
+    {
+      "cveId": "CVE-2026-88773",
+      "title": "Citrix NetScaler Vulnerability",
+      "summary": "A vulnerability affecting Citrix NetScaler components.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "affectedVendors": [
+        "Citrix"
+      ],
+      "affectedProducts": [
+        "NetScaler"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Unknown",
+      "remediation": "Apply official patches from Citrix.",
+      "tags": [
+        "Citrix",
+        "NetScaler"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "publishedAt": "2026-12-30T15:18:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:18:58Z",
+      "lastUpdatedAt": "2026-12-30T18:15:20.870762Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:20.870762Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-88773.json"
+    },
+    {
+      "cveId": "CVE-2026-8452",
+      "title": "Citrix NetScaler Vulnerability",
+      "summary": "A high-severity vulnerability affecting Citrix NetScaler.",
+      "severity": "HIGH",
+      "cvssScore": 8.8,
+      "affectedVendors": [
+        "Citrix"
+      ],
+      "affectedProducts": [
+        "NetScaler"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Unknown",
+      "remediation": "Apply official patches from Citrix.",
+      "tags": [
+        "Citrix",
+        "NetScaler"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "publishedAt": "2026-12-30T15:18:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:18:58Z",
+      "lastUpdatedAt": "2026-12-30T18:15:20.870574Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:20.870574Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-8452.json"
+    },
+    {
+      "cveId": "CVE-2025-5777",
+      "title": "Citrix Bleed 2 Vulnerability",
+      "summary": "A vulnerability affecting Citrix NetScaler known as Citrix Bleed 2.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "affectedVendors": [
+        "Citrix"
+      ],
+      "affectedProducts": [
+        "NetScaler"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": false,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Unknown",
+      "remediation": "Apply official patches from Citrix.",
+      "tags": [
+        "Citrix",
+        "NetScaler",
+        "Citrix Bleed"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "publishedAt": "2026-12-30T15:18:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:18:58Z",
+      "lastUpdatedAt": "2026-12-30T18:15:20.870379Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:20.870379Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2025/CVE-2025-5777.json"
+    },
+    {
+      "cveId": "CVE-2026-88772",
+      "title": "Citrix NetScaler Memory Overflow in DTLS Traffic Handling",
+      "summary": "A memory overflow vulnerability in how NetScaler handles DTLS traffic, allowing attackers to crash the device and force a restart.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Citrix"
+      ],
+      "affectedProducts": [
+        "NetScaler"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Memory Overflow",
+      "remediation": "Apply the appropriate security updates provided by Citrix.",
+      "tags": [
+        "Citrix",
+        "NetScaler",
+        "Memory Overflow"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "publishedAt": "2026-12-30T15:18:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:18:58Z",
+      "lastUpdatedAt": "2026-12-30T18:15:20.870128Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:20.870128Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-88772.json"
+    },
+    {
+      "cveId": "CVE-2026-88771",
+      "title": "Citrix NetScaler Improper Input Validation Flaw",
+      "summary": "An improper input validation flaw in Citrix NetScaler could allow arbitrary command execution and attempts to obtain root access.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.5,
+      "affectedVendors": [
+        "Citrix"
+      ],
+      "affectedProducts": [
+        "NetScaler"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Improper Input Validation",
+      "remediation": "Apply patches provided by Citrix.",
+      "tags": [
+        "Citrix",
+        "NetScaler",
+        "RCE"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "publishedAt": "2026-12-30T15:18:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:18:58Z",
+      "lastUpdatedAt": "2026-12-30T18:15:20.869904Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:20.869904Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-88771.json"
+    },
+    {
+      "cveId": "CVE-2026-19490",
+      "title": "Citrix NetScaler Authentication Bypass Vulnerability",
+      "summary": "An authentication bypass vulnerability in Citrix NetScaler endpoints allows unauthenticated remote attackers to obtain valid session cookies and perform mass exploitation.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "affectedVendors": [
+        "Citrix"
+      ],
+      "affectedProducts": [
+        "NetScaler"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Authentication Bypass",
+      "remediation": "Apply patches provided by Citrix.",
+      "tags": [
+        "Citrix",
+        "NetScaler",
+        "Authentication Bypass"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+          "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+          "publishedAt": "2026-12-30T15:18:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:18:58Z",
+      "lastUpdatedAt": "2026-12-30T18:15:20.869560Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-30T18:15:20.869560Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-19490.json"
+    },
     {
       "cveId": "CVE-2026-81735",
       "title": "ByteDance UI-TARS Missing Authentication Arbitrary Command Execution",
@@ -195,60 +1791,6 @@
       "path": "data/cves/2026/CVE-2026-157642.json"
     },
     {
-      "cveId": "CVE-2026-149407",
-      "title": "Apache Syncope Default Connector Command Execution Vulnerability",
-      "summary": "A connector included by default in affected Apache Syncope versions lets an administrator run commands on the server.",
-      "severity": "HIGH",
-      "cvssScore": 7.2,
-      "affectedVendors": [
-        "Apache Software Foundation"
-      ],
-      "affectedProducts": [
-        "Apache Syncope"
-      ],
-      "affectedVersions": [
-        "3.0.0-M0 through 3.0.16",
-        "4.0.0-M0 through 4.0.9",
-        "4.1.0-M0 through 4.1.4"
-      ],
-      "patchedVersions": [
-        "4.1.5",
-        "4.2.0"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Command Execution",
-      "remediation": "Upgrade to version 4.1.5 or 4.2.0 and remove ConnId CMD connector JAR if present.",
-      "tags": [],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-          "publishedAt": "2026-12-30T02:38:42Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-30T02:38:42Z",
-      "lastUpdatedAt": "2026-12-30T10:15:10.506674Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-30T10:15:10.506674Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-149407.json"
-    },
-    {
       "cveId": "CVE-2026-46422",
       "title": "GLPI Formcreator Plugin Stored XSS Vulnerability",
       "summary": "A high-severity stored cross-site scripting (XSS) flaw in the \"formcreator\" plugin that could allow a user who can edit form metadata to stage JavaScript that executes in the browser session of users who open the wizard, including Self-Service users.",
@@ -294,283 +1836,6 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-46422.json"
-    },
-    {
-      "cveId": "CVE-2026-161211",
-      "title": "Validator Nu.Validator Code Generation Vulnerability",
-      "summary": "An improper control of generation of code vulnerability in Validator Nu.Validator that could allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service and result in arbitrary command execution in the context of the user running the checker service.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "affectedVendors": [
-        "Validator",
-        "Validator Nu"
-      ],
-      "affectedProducts": [
-        "Nu.Validator",
-        "vnu-jar"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "26.12.22"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Improper Control of Generation of Code",
-      "remediation": "Update to nu.validator:validator version 26.12.22 and vnu-jar version 26.12.22.",
-      "tags": [
-        "CISA KEV",
-        "Active Exploitation",
-        "KEV"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-29T12:00:00Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-          "publishedAt": "2026-12-30T05:18:45Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "lastUpdatedAt": "2026-12-30T10:15:10.505889Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T19:42:19.157429Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2026-12-30T10:15:10.505889Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-161211.json"
-    },
-    {
-      "cveId": "CVE-2026-149358",
-      "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-      "summary": "A use of weak credentials vulnerability in CAREL boss supervisors that could allow a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account and obtain administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.3,
-      "affectedVendors": [
-        "CAREL"
-      ],
-      "affectedProducts": [
-        "boss Supervisors"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "Service Pack 1.15.0",
-        "Service Pack 1.15.0 hotfix 20260501"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Use of Weak Credentials",
-      "remediation": "Update to Service Pack 1.15.0 or Service Pack 1.15.0 hotfix 20260501, and enforce strong credentials according to CISA KEV guidelines and BOD 26-04.",
-      "tags": [
-        "CISA KEV",
-        "Active Exploitation",
-        "KEV"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-29T12:00:00Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-          "publishedAt": "2026-12-30T05:18:45Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "lastUpdatedAt": "2026-12-30T10:15:03.300576Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T19:42:19.157237Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2026-12-30T10:15:03.300576Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-149358.json"
-    },
-    {
-      "cveId": "CVE-2026-52728",
-      "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-      "summary": "An improper control of generation of code vulnerability in the pluginsGLPI genericobject plugin that could allow an authenticated user with permission to update genericobject object types to inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been targeted in active attacks.",
-      "severity": "HIGH",
-      "cvssScore": 8.9,
-      "affectedVendors": [
-        "Teclib",
-        "pluginsGLPI"
-      ],
-      "affectedProducts": [
-        "pluginsGLPI GenericObject",
-        "genericobject plugin"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "2.14.15"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Improper Control of Generation of Code",
-      "remediation": "Update to genericobject version 2.14.15 or later, and apply vendor-supplied patches or updates according to CISA KEV guidelines and BOD 26-04.",
-      "tags": [
-        "CISA KEV",
-        "Active Exploitation",
-        "KEV"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-29T12:00:00Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-          "publishedAt": "2026-12-30T05:18:45Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "lastUpdatedAt": "2026-12-30T10:15:01.952258Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T19:42:19.157037Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2026-12-30T10:15:01.952258Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-52728.json"
-    },
-    {
-      "cveId": "CVE-2020-15175",
-      "title": "Teclib GLPI Plugin Image Send .htaccess Removal Vulnerability",
-      "summary": "A files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint of Teclib GLPI that could allow an unauthenticated remote attacker to submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files, including logs and user sessions, and enabling theft of administrator session credentials.",
-      "severity": "HIGH",
-      "cvssScore": 7.4,
-      "affectedVendors": [
-        "Teclib"
-      ],
-      "affectedProducts": [
-        "GLPI"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "9.5.2"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Files or directories accessible to external parties",
-      "remediation": "Update to GLPI version 9.5.2 or later, or apply vendor-supplied patches and updates according to CISA KEV guidelines and BOD 26-04.",
-      "tags": [
-        "CISA KEV",
-        "Active Exploitation",
-        "KEV"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-29T12:00:00Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-          "publishedAt": "2026-12-30T05:18:45Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "lastUpdatedAt": "2026-12-30T10:15:00.824873Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T19:42:19.156793Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2026-12-30T10:15:00.824873Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2020/CVE-2020-15175.json"
     },
     {
       "cveId": "CVE-2026-160618",
@@ -1447,230 +2712,6 @@
       "path": "data/cves/2026/CVE-2026-125615.json"
     },
     {
-      "cveId": "CVE-2026-155261",
-      "title": "Rocket Software Rocket Terminal Emulator Missing Authentication Vulnerability",
-      "summary": "A missing authentication for critical function vulnerability in Rocket Software Rocket Terminal Emulator Web Edition allows an unauthenticated remote attacker to use the application as a proxy to establish TCP connections via WebSocket to any accessible address. It is actively exploited in the wild.",
-      "severity": "HIGH",
-      "cvssScore": 7.0,
-      "affectedVendors": [
-        "Rocket Software"
-      ],
-      "affectedProducts": [
-        "Rocket Terminal Emulator",
-        "Rocket Terminal Emulator Web Edition"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "10.3.1.5"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Missing Authentication",
-      "remediation": "Update to version 10.3.1.5, rotate mainframe credentials, and follow CISA guidelines.",
-      "tags": [
-        "KEV",
-        "CISA KEV",
-        "Rocket Software"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-28T12:00:00Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "publishedAt": "2026-12-29T12:03:05Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.646470Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T20:27:40.160912Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T13:52:10.646470Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-155261.json"
-    },
-    {
-      "cveId": "CVE-2026-139968",
-      "title": "Six Apart Movable Type Code Injection Vulnerability",
-      "summary": "A code injection vulnerability in Six Apart Movable Type allows an unauthenticated remote attacker to execute arbitrary Perl code, and is actively exploited in the wild.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.3,
-      "affectedVendors": [
-        "Six Apart"
-      ],
-      "affectedProducts": [
-        "Movable Type"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Code Injection",
-      "remediation": "Update Movable Type instances to the latest patched versions as outlined in CISA guidelines.",
-      "tags": [
-        "KEV",
-        "CISA KEV",
-        "Movable Type"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-28T12:00:00Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "publishedAt": "2026-12-29T12:03:05Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T13:52:01.652336Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T20:27:40.160610Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T13:52:01.652336Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-139968.json"
-    },
-    {
-      "cveId": "CVE-2026-152654",
-      "title": "SonicWall SMA1000 Series Authentication Bypass",
-      "summary": "An authentication bypass vulnerability in the management console REST API of SonicWall SMA1000 Series appliances allows remote unauthenticated attackers to hijack the underlying OS if the SSH service is reachable, and is actively exploited in the wild.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "affectedVendors": [
-        "SonicWall"
-      ],
-      "affectedProducts": [
-        "SMA1000 Appliances",
-        "SMA1000 Series appliances",
-        "SonicWall Secure Mobile Access 1000 series appliances"
-      ],
-      "affectedVersions": [
-        "12.4.3-03670 (platform-hotfix)",
-        "12.4.* and older versions"
-      ],
-      "patchedVersions": [
-        "12.4.3 fixed release version"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Authentication Bypass",
-      "remediation": "Upgrade immediately to the fixed release version and restrict access to the management interface and block inbound SSH access if unable to patch, as outlined in CISA guidelines.",
-      "tags": [
-        "KEV",
-        "CISA KEV",
-        "Active Exploitation",
-        "SonicWall"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-          "publishedAt": "2026-12-28T12:00:00Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-          "publishedAt": "2026-12-29T09:16:32Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "publishedAt": "2026-12-29T12:03:05Z"
-        }
-      ],
-      "sourceCount": 3,
-      "wasDeduplicated": true,
-      "revision": 3,
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T13:51:52.470451Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T20:27:40.160791Z",
-          "action": "created",
-          "summary": "Created from CISA Advisories.",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:34.294623Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T13:51:52.470451Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-152654.json"
-    },
-    {
       "cveId": "CVE-2026-139281",
       "title": "Linux Kernel IPv6 Firewall Bypass Flaw",
       "summary": "An earlier IPv6 firewall bypass flaw present in the Linux kernel since 2006, requiring a separate fix from CVE-2026-157642.",
@@ -1721,124 +2762,6 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-139281.json"
-    },
-    {
-      "cveId": "CVE-2026-90436",
-      "title": "Citrix Endpoint Management Apache Axis 1.4 Vulnerability",
-      "summary": "An outdated software component (Apache Axis 1.4) in Citrix Endpoint Management cloud production environment and XenMobile Server allows an attacker to load a class named in an incoming request before authentication checks run, leading to remote code execution, unauthorized access, and subsequent access to customer secrets, databases, and backup data.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.8,
-      "affectedVendors": [
-        "Apache",
-        "Citrix",
-        "Cloud Software Group"
-      ],
-      "affectedProducts": [
-        "Axis",
-        "Endpoint Management",
-        "XenMobile Server",
-        "Citrix Endpoint Management (CEM) cloud service",
-        "Apache Axis",
-        "Axis 1.4",
-        "Citrix Endpoint Management (XenMobile Server)",
-        "Axis 1.x",
-        "Atlassian Confluence Data Center",
-        "N-able N-central"
-      ],
-      "affectedVersions": [
-        "1.x",
-        "XenMobile Server 10.15 before Rolling Patch 15",
-        "XenMobile Server 10.16 before Rolling Patch 10"
-      ],
-      "patchedVersions": [
-        "XenMobile Server 10.15 Rolling Patch 15 Hotfix",
-        "XenMobile Server 10.16 Rolling Patch 10 Hotfix"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": true,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Apply the latest rolling patch hotfixes for XenMobile Server and patches provided by Citrix, and rotate all access tokens, API keys, certificates, and credentials stored or configured through the service.",
-      "tags": [
-        "Apache Axis",
-        "Citrix",
-        "RCE",
-        "Cloud Breach",
-        "CisaKev",
-        "ActiveExploitation",
-        "ApacheAxis"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-          "publishedAt": "2026-12-29T03:48:40Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Citrix discloses breach, urges customers to rotate credentials",
-          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-          "publishedAt": "2026-12-29T08:14:58Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-          "publishedAt": "2026-12-29T10:50:00Z"
-        }
-      ],
-      "sourceCount": 4,
-      "wasDeduplicated": true,
-      "revision": 4,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T11:41:14.131184Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087183Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:42:58.355008Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T10:44:16.699908Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T11:41:14.131184Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-90436.json"
     },
     {
       "cveId": "CVE-2026-42271",
@@ -3868,6 +4791,210 @@
     }
   ],
   "articles": [
+    {
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      "category": "research",
+      "summary": "Africa and Latin America have experienced heightened cyber risks in 2026 as digital transformation accelerates across both regions. Organizations in these areas face an average of more than 3,400 cyberattacks per week, making them among the riskiest regions globally.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Africa and Latin America competed for the status of riskiest region in 2026.",
+        "Organizations in both regions faced an average of over 3,400 attacks per week.",
+        "Accelerating digital transformation is contributing to the increased cyber risk."
+      ],
+      "tags": [
+        "cyber-risk",
+        "africa",
+        "latin-america",
+        "digital-transformation"
+      ],
+      "recordType": "article",
+      "id": "ART-694FA6073B",
+      "sources": [
+        {
+          "sourceId": "dark-reading",
+          "sourceName": "Dark Reading",
+          "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+          "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+          "publishedAt": "2026-12-30T14:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T14:00:00Z",
+      "lastUpdatedAt": "2026-12-30T18:16:14.756566Z",
+      "path": "data/articles/2026/12/2026-12-30--dark-reading--694fa6073b.json"
+    },
+    {
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "category": "general",
+      "summary": "An upcoming webinar hosted by BleepingComputer and Nord Security explores modern browser-based attacks such as session hijacking, OAuth abuse, and device-code phishing that bypass traditional perimeter defenses and password requirements.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Nord Security"
+      ],
+      "affectedIndustries": [
+        "Cybersecurity"
+      ],
+      "keyTakeaways": [
+        "Session hijacking and infostealers target browser sessions instead of passwords.",
+        "Traditional EDR and SSE tools often fail to capture browser-level session threats.",
+        "Phishing-resistant authentication and enterprise browsers provide necessary layers of protection."
+      ],
+      "tags": [
+        "Webinar",
+        "Browser Security",
+        "Session Hijacking",
+        "OAuth"
+      ],
+      "recordType": "article",
+      "id": "ART-786C14349D",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Webinar: Why protecting passwords is no longer enough",
+          "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+          "publishedAt": "2026-12-30T13:10:18Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T13:10:18Z",
+      "lastUpdatedAt": "2026-12-30T18:16:14.756310Z",
+      "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--786c14349d.json"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "category": "malware",
+      "summary": "Threat actors leveraging fake IT support social engineering campaigns installed variants of the SynkLoader malware and exfiltrated over 43 GB of corporate data to Azure cloud storage within 80 minutes using the Microsoft AzCopy tool. The attacks involved malicious Python scripts and multi-stage payload delivery.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "SynkLoader"
+      ],
+      "affectedOrganizations": [
+        "Unit 42",
+        "Palo Alto Networks"
+      ],
+      "affectedIndustries": [
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Attackers deployed SynkLoader via Python scripts and MSI installers.",
+        "AzCopy was abused to rapidly exfiltrate sensitive files to Azure cloud storage.",
+        "Initial access was gained via social engineering through chat and voice calls."
+      ],
+      "tags": [
+        "SynkLoader",
+        "Data Exfiltration",
+        "Social Engineering",
+        "Python"
+      ],
+      "recordType": "article",
+      "id": "ART-57C79EE1EF",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+          "publishedAt": "2026-12-30T15:26:18Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T15:26:18Z",
+      "lastUpdatedAt": "2026-12-30T18:16:14.756071Z",
+      "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--57c79ee1ef.json"
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "category": "breach",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign utilizing legitimate reservation information and fully authenticated company emails to trick victims into sharing their credit card credentials. The phishing emails successfully passed SPF, DKIM, and DMARC checks, indicating a possible compromise of email infrastructure or a relation to an earlier April 2026 data breach.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Princess Cruises"
+      ],
+      "affectedIndustries": [
+        "Hospitality",
+        "Travel"
+      ],
+      "keyTakeaways": [
+        "Phishing emails contained authentic reservation details, heightening the deception.",
+        "Emails were sent from legitimate company domains passing SPF/DKIM/DMARC checks.",
+        "Users are advised not to trust unsolicited messages demanding payment details."
+      ],
+      "tags": [
+        "Phishing",
+        "Princess Cruises",
+        "Data Breach"
+      ],
+      "recordType": "article",
+      "id": "ART-629A24309F",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Princess Cruises phishing emails use real customer booking data",
+          "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+          "publishedAt": "2026-12-30T16:31:42Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T16:31:42Z",
+      "lastUpdatedAt": "2026-12-30T18:16:14.755863Z",
+      "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--629a24309f.json"
+    },
+    {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "category": "malware",
+      "summary": "Security researchers have uncovered a macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater, utilizing ClickFix lures and Apple Developer IDs to harvest extensive system, browser, and credential data. The malware also features HVNC capabilities to hijack active user sessions without showing visual indicators.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "RPG Stealer",
+        "AmcaStealer"
+      ],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "RPG Stealer targets macOS users using fake Chrome update prompts and fake terminal curl commands.",
+        "It harvests browser passwords, crypto wallets, developer secrets, and messaging session data.",
+        "The malware supports hidden browser sessions (HVNC) and interactive shells for remote access."
+      ],
+      "tags": [
+        "macOS",
+        "Stealer",
+        "Malware",
+        "HVNC",
+        "ClickFix"
+      ],
+      "recordType": "article",
+      "id": "ART-FFD98C4B94",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+          "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+          "publishedAt": "2026-12-30T11:42:48Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T11:42:48Z",
+      "lastUpdatedAt": "2026-12-30T18:16:14.755607Z",
+      "path": "data/articles/2026/12/2026-12-30--the-hacker-news--ffd98c4b94.json"
+    },
     {
       "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
       "category": "research",
