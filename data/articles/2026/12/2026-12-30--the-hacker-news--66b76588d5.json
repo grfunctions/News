@@ -1,0 +1,40 @@
+{
+  "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+  "category": "malware",
+  "summary": "An active campaign has infected thousands of iPhones across more than 90 countries with a data-stealing malware dubbed P7. The malware uses steganography to conceal command-and-control server addresses within popular brand logos hosted on public cloud storage buckets.",
+  "threatActors": [],
+  "malwareFamilies": [
+    "P7",
+    "DarkSword"
+  ],
+  "affectedOrganizations": [],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "P7 data stealer hides C2 server addresses inside pixels of popular brand logos.",
+    "The malware targets iCloud Keychain, crypto wallets, and WeChat messages on iPhones.",
+    "Cloud storage buckets were used to host the concealed images, and operators can easily update C2 infrastructure by swapping images."
+  ],
+  "tags": [
+    "iOS",
+    "Malware",
+    "Steganography",
+    "Data Stealer"
+  ],
+  "recordType": "article",
+  "id": "ART-66B76588D5",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "publishedAt": "2026-12-30T07:57:59Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T07:57:59Z",
+  "lastUpdatedAt": "2026-12-30T10:15:18.270534Z",
+  "path": "data/articles/2026/12/2026-12-30--the-hacker-news--66b76588d5.json"
+}

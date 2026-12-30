@@ -1,0 +1,42 @@
+{
+  "title": "Phishers favor free services provided by Google and Cloudflare",
+  "category": "research",
+  "summary": "An analysis of phishing indicators by PhishEye revealed that nearly a third of collected phishing URLs leverage free online hosting, development, storage, and website builder services. Attackers heavily favor platforms like Google Firebase, Cloudflare Pages, Vercel, and GitHub Pages to rapidly deploy phishing sites with valid TLS certificates.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Google",
+    "Cloudflare",
+    "Meta",
+    "Microsoft"
+  ],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "Free hosting platforms allow threat actors to deploy phishing sites rapidly with valid TLS certificates and bypass traditional domain reputation monitoring.",
+    "Google services, Cloudflare, Vercel, and GitHub Pages accounted for the vast majority of platform-hosted indicators.",
+    "Public phishing feeds cover only a fraction of detected indicators compared to certificate transparency monitoring."
+  ],
+  "tags": [
+    "phishing",
+    "web hosting",
+    "cloud infrastructure",
+    "certificates"
+  ],
+  "recordType": "article",
+  "id": "ART-2496A724F6",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "Phishers favor free services provided by Google and Cloudflare",
+      "url": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
+      "publishedAt": "2026-12-30T06:00:33Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T06:00:33Z",
+  "lastUpdatedAt": "2026-12-30T10:15:18.271573Z",
+  "path": "data/articles/2026/12/2026-12-30--help-net-security--2496a724f6.json"
+}

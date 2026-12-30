@@ -1,0 +1,41 @@
+{
+  "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+  "category": "breach",
+  "summary": "Health insurance company Oscar Health disclosed three separate data breaches impacting the personal and health insurance information of more than 8.1 million people. Incidents involved unauthorized access to an employee account, fraudulent healthcare provider accounts, and compromised credentials.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Oscar Health",
+    "Oscar Management Corporation"
+  ],
+  "affectedIndustries": [
+    "Healthcare",
+    "Insurance"
+  ],
+  "keyTakeaways": [
+    "Over 8.1 million individuals impacted across three separate security incidents.",
+    "Compromised information includes names, Social Security numbers, clinical data, and insurance claims details.",
+    "Oscar began notifying affected individuals and offering free identity monitoring services."
+  ],
+  "tags": [
+    "Data Breach",
+    "Healthcare"
+  ],
+  "recordType": "article",
+  "id": "ART-B4BCA5197E",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "publishedAt": "2026-12-30T09:06:43Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T09:06:43Z",
+  "lastUpdatedAt": "2026-12-30T10:15:18.270976Z",
+  "path": "data/articles/2026/12/2026-12-30--securityweek--b4bca5197e.json"
+}

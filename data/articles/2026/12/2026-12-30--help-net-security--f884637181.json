@@ -1,0 +1,37 @@
+{
+  "title": "Hottest cybersecurity open-source tools of the month: December 2026",
+  "category": "general",
+  "summary": "A curated overview of noteworthy open-source cybersecurity tools released or recognized in December 2026 includes alternatives to Keycloak (Issuerd), CI/CD static analysis tools (Zizmor), AI-driven SOC platforms (AiSOC), and AI-based penetration testing and vulnerability management frameworks (0security, RedAmon).",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "Issuerd offers an OpenID-certified, Rust-based alternative to Keycloak with no Java dependency.",
+    "Zizmor provides static analysis for GitHub Actions to prevent CI/CD compromise via insecure workflow configurations.",
+    "AI-driven open-source agents like RedAmon and 0security automate vulnerability detection, exploit verification, and remediation workflows."
+  ],
+  "tags": [
+    "open source",
+    "penetration testing",
+    "CI/CD",
+    "identity management"
+  ],
+  "recordType": "article",
+  "id": "ART-F884637181",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "Hottest cybersecurity open-source tools of the month: December 2026",
+      "url": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
+      "publishedAt": "2026-12-30T05:30:31Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T05:30:31Z",
+  "lastUpdatedAt": "2026-12-30T10:15:18.271698Z",
+  "path": "data/articles/2026/12/2026-12-30--help-net-security--f884637181.json"
+}

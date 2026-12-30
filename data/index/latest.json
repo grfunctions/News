@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T02:22:37.865843Z",
+  "generatedAt": "2026-12-30T10:15:18.271967Z",
   "retentionDays": 30,
   "counts": {
-    "total": 142,
-    "cves": 59,
-    "articles": 83
+    "total": 153,
+    "cves": 61,
+    "articles": 92
   },
   "days": [
     "2026-12-30",
@@ -13,6 +13,320 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-24FFBBA27C",
+      "recordType": "article",
+      "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T05:00:04Z",
+      "lastUpdatedAt": "2026-12-30T10:15:18.271833Z",
+      "path": "data/articles/2026/12/2026-12-30--help-net-security--24ffbba27c.json"
+    },
+    {
+      "id": "ART-F884637181",
+      "recordType": "article",
+      "title": "Hottest cybersecurity open-source tools of the month: December 2026",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T05:30:31Z",
+      "lastUpdatedAt": "2026-12-30T10:15:18.271698Z",
+      "path": "data/articles/2026/12/2026-12-30--help-net-security--f884637181.json"
+    },
+    {
+      "id": "ART-2496A724F6",
+      "recordType": "article",
+      "title": "Phishers favor free services provided by Google and Cloudflare",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T06:00:33Z",
+      "lastUpdatedAt": "2026-12-30T10:15:18.271573Z",
+      "path": "data/articles/2026/12/2026-12-30--help-net-security--2496a724f6.json"
+    },
+    {
+      "id": "ART-47FB18CD36",
+      "recordType": "article",
+      "title": "Companies gave AI agents power they’re struggling to take back",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T06:30:40Z",
+      "lastUpdatedAt": "2026-12-30T10:15:18.271444Z",
+      "path": "data/articles/2026/12/2026-12-30--help-net-security--47fb18cd36.json"
+    },
+    {
+      "id": "ART-99914970DE",
+      "recordType": "article",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T07:23:20Z",
+      "lastUpdatedAt": "2026-12-30T10:15:18.271250Z",
+      "path": "data/articles/2026/12/2026-12-30--securityweek--99914970de.json"
+    },
+    {
+      "id": "ART-8C01992428",
+      "recordType": "article",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T09:03:21Z",
+      "lastUpdatedAt": "2026-12-30T10:15:18.271116Z",
+      "path": "data/articles/2026/12/2026-12-30--securityweek--8c01992428.json"
+    },
+    {
+      "id": "ART-B4BCA5197E",
+      "recordType": "article",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T09:06:43Z",
+      "lastUpdatedAt": "2026-12-30T10:15:18.270976Z",
+      "path": "data/articles/2026/12/2026-12-30--securityweek--b4bca5197e.json"
+    },
+    {
+      "id": "ART-E302BE09EC",
+      "recordType": "article",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T09:16:32Z",
+      "lastUpdatedAt": "2026-12-30T10:15:18.270748Z",
+      "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--e302be09ec.json"
+    },
+    {
+      "id": "ART-66B76588D5",
+      "recordType": "article",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T07:57:59Z",
+      "lastUpdatedAt": "2026-12-30T10:15:18.270534Z",
+      "path": "data/articles/2026/12/2026-12-30--the-hacker-news--66b76588d5.json"
+    },
+    {
+      "id": "CVE-2026-81735",
+      "recordType": "cve",
+      "title": "ByteDance UI-TARS Missing Authentication Arbitrary Command Execution",
+      "severity": "CRITICAL",
+      "cvssScore": 10.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News",
+        "BleepingComputer",
+        "BleepingComputer",
+        "SecurityWeek"
+      ],
+      "sourceCount": 4,
+      "revision": 4,
+      "publishedAt": "2026-12-29T07:50:25Z",
+      "lastUpdatedAt": "2026-12-30T10:15:18.269758Z",
+      "path": "data/cves/2026/CVE-2026-81735.json"
+    },
+    {
+      "id": "CVE-2026-157642",
+      "recordType": "cve",
+      "title": "Linux Kernel BunkerBuster Netfilter IPv6 Firewall Bypass",
+      "severity": "HIGH",
+      "cvssScore": 7.6,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "BleepingComputer"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T12:46:39Z",
+      "lastUpdatedAt": "2026-12-30T10:15:11.877164Z",
+      "path": "data/cves/2026/CVE-2026-157642.json"
+    },
+    {
+      "id": "CVE-2026-149407",
+      "recordType": "cve",
+      "title": "Apache Syncope Default Connector Command Execution Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 7.2,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T02:38:42Z",
+      "lastUpdatedAt": "2026-12-30T10:15:10.506674Z",
+      "path": "data/cves/2026/CVE-2026-149407.json"
+    },
+    {
+      "id": "CVE-2026-46422",
+      "recordType": "cve",
+      "title": "GLPI Formcreator Plugin Stored XSS Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 7.3,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T05:18:45Z",
+      "lastUpdatedAt": "2026-12-30T10:15:10.506488Z",
+      "path": "data/cves/2026/CVE-2026-46422.json"
+    },
+    {
+      "id": "CVE-2026-161211",
+      "recordType": "cve",
+      "title": "Validator Nu.Validator Code Generation Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.8,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-30T10:15:10.505889Z",
+      "path": "data/cves/2026/CVE-2026-161211.json"
+    },
+    {
+      "id": "CVE-2026-149358",
+      "recordType": "cve",
+      "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-30T10:15:03.300576Z",
+      "path": "data/cves/2026/CVE-2026-149358.json"
+    },
+    {
+      "id": "CVE-2026-52728",
+      "recordType": "cve",
+      "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 8.9,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-30T10:15:01.952258Z",
+      "path": "data/cves/2026/CVE-2026-52728.json"
+    },
+    {
+      "id": "CVE-2020-15175",
+      "recordType": "cve",
+      "title": "Teclib GLPI Plugin Image Send .htaccess Removal Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 7.4,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-29T12:00:00Z",
+      "lastUpdatedAt": "2026-12-30T10:15:00.824873Z",
+      "path": "data/cves/2020/CVE-2020-15175.json"
+    },
     {
       "id": "ART-F58461BEA7",
       "recordType": "article",
@@ -66,26 +380,6 @@
       "publishedAt": "2026-12-29T20:36:45Z",
       "lastUpdatedAt": "2026-12-30T02:22:37.864997Z",
       "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--4366badecf.json"
-    },
-    {
-      "id": "CVE-2026-81735",
-      "recordType": "cve",
-      "title": "ByteDance UI-TARS Missing Authentication Arbitrary Command Execution",
-      "severity": "CRITICAL",
-      "cvssScore": 10.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "The Hacker News",
-        "BleepingComputer",
-        "BleepingComputer"
-      ],
-      "sourceCount": 3,
-      "revision": 3,
-      "publishedAt": "2026-12-29T07:50:25Z",
-      "lastUpdatedAt": "2026-12-30T02:22:37.863092Z",
-      "path": "data/cves/2026/CVE-2026-81735.json"
     },
     {
       "id": "CVE-2026-160618",
@@ -263,78 +557,6 @@
       "publishedAt": "2026-12-29T19:17:32Z",
       "lastUpdatedAt": "2026-12-29T19:42:19.157772Z",
       "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--eaf74871c5.json"
-    },
-    {
-      "id": "CVE-2026-161211",
-      "recordType": "cve",
-      "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T19:42:19.157429Z",
-      "path": "data/cves/2026/CVE-2026-161211.json"
-    },
-    {
-      "id": "CVE-2026-149358",
-      "recordType": "cve",
-      "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T19:42:19.157237Z",
-      "path": "data/cves/2026/CVE-2026-149358.json"
-    },
-    {
-      "id": "CVE-2026-52728",
-      "recordType": "cve",
-      "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T19:42:19.157037Z",
-      "path": "data/cves/2026/CVE-2026-52728.json"
-    },
-    {
-      "id": "CVE-2020-15175",
-      "recordType": "cve",
-      "title": "Teclib GLPI Files or Directories Accessible Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:00:00Z",
-      "lastUpdatedAt": "2026-12-29T19:42:19.156793Z",
-      "path": "data/cves/2020/CVE-2020-15175.json"
     },
     {
       "id": "ART-D0E5F2F469",
@@ -719,24 +941,6 @@
       "publishedAt": "2026-12-29T12:46:39Z",
       "lastUpdatedAt": "2026-12-29T13:51:50.941690Z",
       "path": "data/cves/2026/CVE-2026-139281.json"
-    },
-    {
-      "id": "CVE-2026-157642",
-      "recordType": "cve",
-      "title": "Linux Kernel BunkerBuster IPv6 Firewall Bypass Flaw",
-      "severity": "HIGH",
-      "cvssScore": 7.6,
-      "category": null,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:46:39Z",
-      "lastUpdatedAt": "2026-12-29T13:51:50.941303Z",
-      "path": "data/cves/2026/CVE-2026-157642.json"
     },
     {
       "id": "ART-83A02A9851",

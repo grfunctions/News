@@ -1,0 +1,43 @@
+{
+  "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+  "category": "breach",
+  "summary": "Wyoming Governor Mark Gordon declared a state of emergency following a series of AI-assisted cyberattacks targeting state government systems and financial software vendors. The incidents resulted in government service disruptions and personal information theft.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Wyoming State Government",
+    "CGI",
+    "CrowdStrike"
+  ],
+  "affectedIndustries": [
+    "Government",
+    "Public Sector"
+  ],
+  "keyTakeaways": [
+    "Wyoming is the fourth state to declare a cyber emergency in December 2026.",
+    "Attacks involved vendor disruptions, mass exploitations, and targeted web server intrusions.",
+    "Wyoming National Guard and CISA assisted with incident response and system recovery."
+  ],
+  "tags": [
+    "Cyber Emergency",
+    "Government",
+    "Data Breach"
+  ],
+  "recordType": "article",
+  "id": "ART-8C01992428",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "publishedAt": "2026-12-30T09:03:21Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T09:03:21Z",
+  "lastUpdatedAt": "2026-12-30T10:15:18.271116Z",
+  "path": "data/articles/2026/12/2026-12-30--securityweek--8c01992428.json"
+}

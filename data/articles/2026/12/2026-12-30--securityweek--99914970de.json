@@ -1,0 +1,40 @@
+{
+  "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+  "category": "breach",
+  "summary": "Online tax preparation service ezTaxReturn suffered a data breach affecting approximately 2.6 million customers, exposing names, Social Security numbers, and tax documents.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "ezTaxReturn"
+  ],
+  "affectedIndustries": [
+    "Financial Services",
+    "Tax Preparation"
+  ],
+  "keyTakeaways": [
+    "Breach affected approximately 2.6 million customers.",
+    "Exposed data includes names, SSNs, W-2 forms, and wage details.",
+    "Details of the breach were published by state authorities in Oregon and Wisconsin."
+  ],
+  "tags": [
+    "Data Breach",
+    "Tax Preparation"
+  ],
+  "recordType": "article",
+  "id": "ART-99914970DE",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "publishedAt": "2026-12-30T07:23:20Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T07:23:20Z",
+  "lastUpdatedAt": "2026-12-30T10:15:18.271250Z",
+  "path": "data/articles/2026/12/2026-12-30--securityweek--99914970de.json"
+}

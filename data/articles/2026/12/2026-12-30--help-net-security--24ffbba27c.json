@@ -1,0 +1,39 @@
+{
+  "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+  "category": "research",
+  "summary": "A Ponemon Institute report indicates that a significant percentage of security teams using large language models for threat detection experienced missed novel attacks. Despite overall confidence in AI, human threat hunters continue to be rated more effective for uncovering sophisticated new threats, while data privacy risks persist due to internal security logs being shared with consumer chatbots.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Ponemon Institute"
+  ],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "73% of organizations utilizing LLMs for threat detection reported missing novel attacks.",
+    "Human threat hunters are rated more effective than LLMs when searching for previously unseen threat vectors.",
+    "A concerning proportion of organizations route sensitive security telemetry and incident reports into consumer-grade AI chatbots."
+  ],
+  "tags": [
+    "LLMs",
+    "threat detection",
+    "artificial intelligence",
+    "security operations"
+  ],
+  "recordType": "article",
+  "id": "ART-24FFBBA27C",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+      "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+      "publishedAt": "2026-12-30T05:00:04Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T05:00:04Z",
+  "lastUpdatedAt": "2026-12-30T10:15:18.271833Z",
+  "path": "data/articles/2026/12/2026-12-30--help-net-security--24ffbba27c.json"
+}

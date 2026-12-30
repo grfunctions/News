@@ -1,0 +1,41 @@
+{
+  "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+  "category": "breach",
+  "summary": "Coinbase disclosed a Christmas Day crypto theft incident where attackers stole $87.5 million in corporate funds by exploiting a processing flaw in Solana deposits. No customer funds or systems were impacted, and Coinbase successfully blocked and reversed portions of the fraudulent transfers before withdrawal.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Coinbase"
+  ],
+  "affectedIndustries": [
+    "Cryptocurrency",
+    "Finance"
+  ],
+  "keyTakeaways": [
+    "Attackers stole $87.5 million in corporate funds using a Solana deposit processing vulnerability.",
+    "No customer funds or accounts were compromised during the incident.",
+    "Coinbase deployed a patch and added automated safeguards to pause Solana processing if discrepancies occur."
+  ],
+  "tags": [
+    "Coinbase",
+    "Crypto Theft",
+    "Solana"
+  ],
+  "recordType": "article",
+  "id": "ART-E302BE09EC",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "publishedAt": "2026-12-30T09:16:32Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T09:16:32Z",
+  "lastUpdatedAt": "2026-12-30T10:15:18.270748Z",
+  "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--e302be09ec.json"
+}
