@@ -1,0 +1,45 @@
+{
+  "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+  "category": "policy",
+  "summary": "U.S. agencies including the NSA, CISA, and NIST have updated their transition guidance, deprecating smaller elliptic curves such as P-256 and Ed25519 earlier than planned due to mathematical discoveries by AI labs. Organizations are urged to immediately mitigate at-risk cryptographic systems like DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "NSA",
+    "CISA",
+    "NIST"
+  ],
+  "affectedIndustries": [
+    "Government",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "Curves under 384 bits (including P-256 and Ed25519) are deprecated immediately and disallowed for new signatures/key establishment after December 31, 2027.",
+    "DSA, deprecated Diffie-Hellman groups, and pairing-based crypto require immediate mitigation.",
+    "AI laboratory advances accelerated the transition timeline."
+  ],
+  "tags": [
+    "Cryptography",
+    "AI",
+    "NIST",
+    "NSA",
+    "CISA"
+  ],
+  "recordType": "article",
+  "id": "ART-153918D617",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "publishedAt": "2026-12-31T02:17:50Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T02:17:50Z",
+  "lastUpdatedAt": "2026-12-31T07:36:16.672679Z",
+  "path": "data/articles/2026/12/2026-12-31--the-hacker-news--153918d617.json"
+}

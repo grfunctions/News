@@ -1,0 +1,42 @@
+{
+  "title": "Your AI agent just went rogue, and there’s probably no incident plan",
+  "category": "research",
+  "summary": "An HPE survey reveals that while 93% of IT leaders feel confident about catching misbehaving AI systems, only 38% have formal incident-response procedures in place. As enterprises transition from passive AI chatbots to active autonomous agents, the lack of operational controls and runtime safety measures poses serious risks.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "HPE"
+  ],
+  "affectedIndustries": [
+    "Information Technology",
+    "Artificial Intelligence"
+  ],
+  "keyTakeaways": [
+    "Only 38% of surveyed organizations have incident-response procedures ready for rogue AI systems.",
+    "Autonomous AI agents capable of altering data create complex operational and accountability risks compared to static chatbots.",
+    "Proper foundations, including human-in-the-loop validation and strict document verification, are necessary before deploying active AI agents."
+  ],
+  "tags": [
+    "agentic AI",
+    "incident response",
+    "governance",
+    "artificial intelligence"
+  ],
+  "recordType": "article",
+  "id": "ART-D771B12EB9",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "Your AI agent just went rogue, and there’s probably no incident plan",
+      "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+      "publishedAt": "2026-12-31T05:00:21Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T05:00:21Z",
+  "lastUpdatedAt": "2026-12-31T07:36:16.673391Z",
+  "path": "data/articles/2026/12/2026-12-31--help-net-security--d771b12eb9.json"
+}

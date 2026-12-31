@@ -1,0 +1,42 @@
+{
+  "title": "Chicane: Open-source deception proxy for AI attackers",
+  "category": "research",
+  "summary": "Manifold Security has released Chicane, an open-source reverse proxy designed to deceive AI attack agents by feeding them fake credentials, decoy APIs, and false confirmations. In lab and live testing, the tool successfully diverted AI agents and reduced successful exploits to zero while tracking attacker IPs and fingerprints.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Manifold Security"
+  ],
+  "affectedIndustries": [
+    "Cybersecurity",
+    "Artificial Intelligence"
+  ],
+  "keyTakeaways": [
+    "Chicane acts as a deception proxy that provides fake API responses, credentials, and confirmation IDs to AI agents.",
+    "Testing showed a significant reduction in successful automated exploits and requests reaching the actual application.",
+    "The open-source tool exports attacker IPs and fingerprints to firewalls for enhanced security defense."
+  ],
+  "tags": [
+    "AI security",
+    "open-source",
+    "deception technology",
+    "reverse proxy"
+  ],
+  "recordType": "article",
+  "id": "ART-7FC7145BFC",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "Chicane: Open-source deception proxy for AI attackers",
+      "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+      "publishedAt": "2026-12-31T06:00:49Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T06:00:49Z",
+  "lastUpdatedAt": "2026-12-31T07:36:16.673116Z",
+  "path": "data/articles/2026/12/2026-12-31--help-net-security--7fc7145bfc.json"
+}

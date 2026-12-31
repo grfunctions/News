@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T00:16:03.113017Z",
+  "generatedAt": "2026-12-31T07:36:16.673500Z",
   "retentionDays": 30,
   "counts": {
-    "total": 180,
-    "cves": 81,
-    "articles": 99
+    "total": 187,
+    "cves": 83,
+    "articles": 104
   },
   "days": [
     "2026-12-31",
@@ -14,6 +14,193 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-D771B12EB9",
+      "recordType": "article",
+      "title": "Your AI agent just went rogue, and there’s probably no incident plan",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T05:00:21Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.673391Z",
+      "path": "data/articles/2026/12/2026-12-31--help-net-security--d771b12eb9.json"
+    },
+    {
+      "id": "ART-8897087DA1",
+      "recordType": "article",
+      "title": "The identity security blind spots attackers are counting on",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T05:30:46Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.673255Z",
+      "path": "data/articles/2026/12/2026-12-31--help-net-security--8897087da1.json"
+    },
+    {
+      "id": "ART-7FC7145BFC",
+      "recordType": "article",
+      "title": "Chicane: Open-source deception proxy for AI attackers",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Help Net Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T06:00:49Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.673116Z",
+      "path": "data/articles/2026/12/2026-12-31--help-net-security--7fc7145bfc.json"
+    },
+    {
+      "id": "ART-04D40AD366",
+      "recordType": "article",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T01:18:44Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.672849Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--04d40ad366.json"
+    },
+    {
+      "id": "ART-153918D617",
+      "recordType": "article",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "severity": null,
+      "cvssScore": null,
+      "category": "policy",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T02:17:50Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.672679Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--153918d617.json"
+    },
+    {
+      "id": "CVE-2026-149118",
+      "recordType": "cve",
+      "title": "Apache ActiveMQ Classic WebSocket RCE Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 8.1,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-28T04:16:20Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.670947Z",
+      "path": "data/cves/2026/CVE-2026-149118.json"
+    },
+    {
+      "id": "CVE-2026-34197",
+      "recordType": "cve",
+      "title": "Apache ActiveMQ Jolokia API Bridge Command Execution",
+      "severity": "HIGH",
+      "cvssScore": 8.8,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T01:14:13Z",
+      "lastUpdatedAt": "2026-12-31T07:36:15.548442Z",
+      "path": "data/cves/2026/CVE-2026-34197.json"
+    },
+    {
+      "id": "CVE-2026-160621",
+      "recordType": "cve",
+      "title": "PaperCut MF Card Number Conversion Script Code Execution",
+      "severity": "HIGH",
+      "cvssScore": 7.5,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "BleepingComputer",
+        "The Hacker News"
+      ],
+      "sourceCount": 4,
+      "revision": 4,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T07:36:15.547820Z",
+      "path": "data/cves/2026/CVE-2026-160621.json"
+    },
+    {
+      "id": "CVE-2026-160778",
+      "recordType": "cve",
+      "title": "HaloPSA Missing Authorization Flaw",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T01:14:13Z",
+      "lastUpdatedAt": "2026-12-31T07:36:10.749990Z",
+      "path": "data/cves/2026/CVE-2026-160778.json"
+    },
+    {
+      "id": "CVE-2026-160777",
+      "recordType": "cve",
+      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "SecurityWeek",
+        "SecurityWeek",
+        "SecurityWeek",
+        "The Hacker News"
+      ],
+      "sourceCount": 4,
+      "revision": 4,
+      "publishedAt": "2026-12-29T10:25:43Z",
+      "lastUpdatedAt": "2026-12-31T07:36:10.749296Z",
+      "path": "data/cves/2026/CVE-2026-160777.json"
+    },
     {
       "id": "ART-051B920A55",
       "recordType": "article",
@@ -1061,26 +1248,6 @@
       "path": "data/cves/2026/CVE-2026-160617.json"
     },
     {
-      "id": "CVE-2026-160621",
-      "recordType": "cve",
-      "title": "PaperCut MF Card Number Conversion Script Code Execution",
-      "severity": "HIGH",
-      "cvssScore": 7.5,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek",
-        "BleepingComputer"
-      ],
-      "sourceCount": 3,
-      "revision": 3,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T21:31:20.474072Z",
-      "path": "data/cves/2026/CVE-2026-160621.json"
-    },
-    {
       "id": "CVE-2026-160620",
       "recordType": "cve",
       "title": "PaperCut NG/MF Username Normalization Privilege Escalation",
@@ -1189,26 +1356,6 @@
       "publishedAt": "2026-12-29T16:11:48Z",
       "lastUpdatedAt": "2026-12-29T18:41:07.933790Z",
       "path": "data/articles/2026/12/2026-12-29--the-hacker-news--c31ad91e91.json"
-    },
-    {
-      "id": "CVE-2026-160777",
-      "recordType": "cve",
-      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
-      "severity": "CRITICAL",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "SecurityWeek",
-        "SecurityWeek",
-        "SecurityWeek"
-      ],
-      "sourceCount": 3,
-      "revision": 3,
-      "publishedAt": "2026-12-29T10:25:43Z",
-      "lastUpdatedAt": "2026-12-29T18:41:07.933125Z",
-      "path": "data/cves/2026/CVE-2026-160777.json"
     },
     {
       "id": "CVE-2026-137688",
@@ -2548,24 +2695,6 @@
       "publishedAt": "2026-12-28T04:16:20Z",
       "lastUpdatedAt": "2026-12-28T05:49:40.122333Z",
       "path": "data/cves/2026/CVE-2026-137445.json"
-    },
-    {
-      "id": "CVE-2026-149118",
-      "recordType": "cve",
-      "title": "Apache ActiveMQ Classic WebSocket RCE Vulnerability",
-      "severity": "CRITICAL",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-28T04:16:20Z",
-      "lastUpdatedAt": "2026-12-28T05:49:40.121962Z",
-      "path": "data/cves/2026/CVE-2026-149118.json"
     },
     {
       "id": "CVE-2026-160641",

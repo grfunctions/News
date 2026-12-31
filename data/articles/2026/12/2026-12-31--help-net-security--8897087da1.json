@@ -1,0 +1,52 @@
+{
+  "title": "The identity security blind spots attackers are counting on",
+  "category": "research",
+  "summary": "A review of various identity security reports from 2026 highlights major blind spots, including widespread non-human identities, unmonitored repository access tokens, and rising candidate fraud. Organizations continue to struggle with visibility into AI deployments and managing credentials effectively.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Entrust",
+    "TransUnion",
+    "NetFoundry",
+    "Enzoic",
+    "Abnormal AI",
+    "BlueFlag Security",
+    "ClearVector",
+    "Experian",
+    "Secret Double Octopus",
+    "HYPR"
+  ],
+  "affectedIndustries": [
+    "Financial Services",
+    "Cybersecurity",
+    "Information Technology"
+  ],
+  "keyTakeaways": [
+    "Non-human identities make up 91% of active production environments, raising severe management challenges.",
+    "99% of repository access tokens never expire, creating prolonged windows of exposure.",
+    "Candidate and HR identity fraud during the onboarding period remains a significant vector for unauthorized internal network access."
+  ],
+  "tags": [
+    "identity management",
+    "identity protection",
+    "non-human identities",
+    "fraud"
+  ],
+  "recordType": "article",
+  "id": "ART-8897087DA1",
+  "sources": [
+    {
+      "sourceId": "help-net-security",
+      "sourceName": "Help Net Security",
+      "title": "The identity security blind spots attackers are counting on",
+      "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+      "publishedAt": "2026-12-31T05:30:46Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T05:30:46Z",
+  "lastUpdatedAt": "2026-12-31T07:36:16.673255Z",
+  "path": "data/articles/2026/12/2026-12-31--help-net-security--8897087da1.json"
+}

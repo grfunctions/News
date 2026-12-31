@@ -1,0 +1,41 @@
+{
+  "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+  "category": "breach",
+  "summary": "Zoho disclosed that attackers compromised two employee accounts via social engineering to access and copy customer record information. While credentials and underlying business application data were safe, details such as contact info and subscription invoices may have been exposed.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Zoho"
+  ],
+  "affectedIndustries": [
+    "Software",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "Two employee accounts compromised via social engineering.",
+    "Customer records including names, subscriptions, and invoices potentially stolen.",
+    "Zoho advises customers to remain vigilant against payment fraud using leaked billing details."
+  ],
+  "tags": [
+    "Data Breach",
+    "Social Engineering",
+    "Zoho"
+  ],
+  "recordType": "article",
+  "id": "ART-04D40AD366",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "publishedAt": "2026-12-31T01:18:44Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T01:18:44Z",
+  "lastUpdatedAt": "2026-12-31T07:36:16.672849Z",
+  "path": "data/articles/2026/12/2026-12-31--the-hacker-news--04d40ad366.json"
+}

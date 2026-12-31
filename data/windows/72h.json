@@ -1,15 +1,381 @@
 {
   "windowHours": 72,
   "timeField": "updated",
-  "generatedAt": "2026-12-31T00:16:03.113017Z",
-  "windowStart": "2026-12-28T00:16:03.113017Z",
-  "windowEnd": "2026-12-31T00:16:03.113017Z",
+  "generatedAt": "2026-12-31T07:36:16.673500Z",
+  "windowStart": "2026-12-28T07:36:16.673500Z",
+  "windowEnd": "2026-12-31T07:36:16.673500Z",
   "counts": {
-    "total": 145,
-    "cves": 64,
-    "articles": 81
+    "total": 135,
+    "cves": 57,
+    "articles": 78
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-149118",
+      "title": "Apache ActiveMQ Classic WebSocket RCE Vulnerability",
+      "summary": "A critical flaw in Apache ActiveMQ Classic message broker allows unauthenticated remote code execution on installations that keep a WebSocket connector enabled and reachable, by processing a crafted connection request or HTTP upgrade request that loads attacker-controlled configuration or exploits unsafe reflection.",
+      "severity": "HIGH",
+      "cvssScore": 8.1,
+      "affectedVendors": [
+        "Apache",
+        "Apache Software Foundation"
+      ],
+      "affectedProducts": [
+        "ActiveMQ Classic"
+      ],
+      "affectedVersions": [
+        "5.14.0 through 5.19.12",
+        "6.0.0 through 6.4.0"
+      ],
+      "patchedVersions": [
+        "5.19.13",
+        "6.4.1"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Upgrade to Apache ActiveMQ Classic version 5.19.13 or 6.4.1, apply the official security updates provided by Apache, disable unneeded WS or WSS connectors, or restrict network access to them.",
+      "tags": [
+        "ActiveMQ",
+        "WebSocket",
+        "RCE"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+          "publishedAt": "2026-12-28T04:16:20Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+          "publishedAt": "2026-12-31T01:14:13Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-28T04:16:20Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.670947Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T05:49:40.121962Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T07:36:16.670947Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-149118.json"
+    },
+    {
+      "cveId": "CVE-2026-34197",
+      "title": "Apache ActiveMQ Jolokia API Bridge Command Execution",
+      "summary": "An improper input validation and code injection vulnerability that enables arbitrary command execution via the Jolokia API bridge in Apache ActiveMQ Classic.",
+      "severity": "HIGH",
+      "cvssScore": 8.8,
+      "affectedVendors": [
+        "Apache Software Foundation"
+      ],
+      "affectedProducts": [
+        "ActiveMQ Classic"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Update Apache ActiveMQ to a patched version.",
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+          "publishedAt": "2026-12-31T01:14:13Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T01:14:13Z",
+      "lastUpdatedAt": "2026-12-31T07:36:15.548442Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T07:36:15.548442Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-34197.json"
+    },
+    {
+      "cveId": "CVE-2026-160621",
+      "title": "PaperCut MF Card Number Conversion Script Code Execution",
+      "summary": "PaperCut MF and NG allow arbitrary code execution through card number conversion scripts on installations upgraded from versions prior to 22.1.1 that maintained a legacy setting where retained legacy configuration enables scripts to be executed.",
+      "severity": "HIGH",
+      "cvssScore": 7.5,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut MF",
+        "PaperCut NG",
+        "PaperCut NG/MF"
+      ],
+      "affectedVersions": [
+        "26.x",
+        "25.x",
+        "24.x and earlier",
+        "Upgraded from versions earlier than 22.1.1"
+      ],
+      "patchedVersions": [
+        "26.0.8",
+        "25.0.15"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
+      "tags": [
+        "PaperCut",
+        "zero-day"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+          "publishedAt": "2026-12-31T01:14:13Z"
+        }
+      ],
+      "sourceCount": 4,
+      "wasDeduplicated": true,
+      "revision": 4,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T07:36:15.547820Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087791Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:04.167646Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:20.474072Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T07:36:15.547820Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160621.json"
+    },
+    {
+      "cveId": "CVE-2026-160778",
+      "title": "HaloPSA Missing Authorization Flaw",
+      "summary": "A critical vulnerability involving missing authorization in the anonymous kbarticle vote endpoint that could be abused to perform privileged actions without authentication.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "affectedVendors": [
+        "Halo"
+      ],
+      "affectedProducts": [
+        "HaloPSA"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Auth Bypass",
+      "remediation": "Apply vendor security updates.",
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+          "publishedAt": "2026-12-31T01:14:13Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T01:14:13Z",
+      "lastUpdatedAt": "2026-12-31T07:36:10.749990Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T07:36:10.749990Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160778.json"
+    },
+    {
+      "cveId": "CVE-2026-160777",
+      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
+      "summary": "An unauthenticated remote code execution vulnerability chain, dubbed Halo2Shell, exists in HaloPSA. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, create administrator API keys, reset linked Administrator passwords, and abuse anonymous ticket creation and email storage features.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "affectedVendors": [
+        "Halo",
+        "HaloPSA"
+      ],
+      "affectedProducts": [
+        "HaloPSA"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "2.250.115",
+        "2.264.9"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Upgrade to version 2.250.115 (Stable) or 2.264.9 (Beta), apply available self-hosted patches, disable unauthenticated functionality as a precaution, and check for signs of compromise.",
+      "tags": [
+        "Halo2Shell",
+        "RCE",
+        "Zero-Day"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+          "publishedAt": "2026-12-29T10:25:43Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "CISO Conversations: James Blake, CISO of CISOs",
+          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+          "publishedAt": "2026-12-29T13:02:30Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+          "publishedAt": "2026-12-29T17:58:28Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+          "publishedAt": "2026-12-31T01:14:13Z"
+        }
+      ],
+      "sourceCount": 4,
+      "wasDeduplicated": true,
+      "revision": 4,
+      "publishedAt": "2026-12-29T10:25:43Z",
+      "lastUpdatedAt": "2026-12-31T07:36:10.749296Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T10:44:16.701408Z",
+          "action": "created",
+          "summary": "Created from SecurityWeek.",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T16:41:12.901857Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T18:41:07.933125Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T07:36:10.749296Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160777.json"
+    },
     {
       "cveId": "CVE-2026-160619",
       "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
@@ -2582,95 +2948,6 @@
       "path": "data/cves/2026/CVE-2026-160617.json"
     },
     {
-      "cveId": "CVE-2026-160621",
-      "title": "PaperCut MF Card Number Conversion Script Code Execution",
-      "summary": "PaperCut MF and NG allow arbitrary code execution through card number conversion scripts on installations upgraded from versions prior to 22.1.1 that maintained a legacy setting where retained legacy configuration enables scripts to be executed.",
-      "severity": "HIGH",
-      "cvssScore": 7.5,
-      "affectedVendors": [
-        "PaperCut"
-      ],
-      "affectedProducts": [
-        "PaperCut MF",
-        "PaperCut NG"
-      ],
-      "affectedVersions": [
-        "26.x",
-        "25.x",
-        "24.x and earlier",
-        "Upgraded from versions earlier than 22.1.1"
-      ],
-      "patchedVersions": [
-        "26.0.8",
-        "25.0.15"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
-      "tags": [
-        "PaperCut",
-        "zero-day"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-          "publishedAt": "2026-12-29T03:36:54Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-          "publishedAt": "2026-12-29T08:42:00Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-          "publishedAt": "2026-12-29T20:36:45Z"
-        }
-      ],
-      "sourceCount": 3,
-      "wasDeduplicated": true,
-      "revision": 3,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T21:31:20.474072Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T08:09:33.087791Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T09:43:04.167646Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T21:31:20.474072Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160621.json"
-    },
-    {
       "cveId": "CVE-2026-160620",
       "title": "PaperCut NG/MF Username Normalization Privilege Escalation",
       "summary": "PaperCut NG and MF determine user access rights using a normalized username form rather than the authenticated account, enabling an attacker to register a username that normalizes to an administrator's and gain admin privileges due to improper Unicode handling.",
@@ -2758,91 +3035,6 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-160620.json"
-    },
-    {
-      "cveId": "CVE-2026-160777",
-      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
-      "summary": "An unauthenticated remote code execution vulnerability chain, dubbed Halo2Shell, exists in HaloPSA. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, create administrator API keys, and reset linked Administrator passwords.",
-      "severity": "CRITICAL",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Halo",
-        "HaloPSA"
-      ],
-      "affectedProducts": [
-        "HaloPSA"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "2.250.115",
-        "2.264.9"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Upgrade to version 2.250.115 (Stable) or 2.264.9 (Beta) or apply available self-hosted patches and check for signs of compromise.",
-      "tags": [
-        "Halo2Shell",
-        "RCE",
-        "Zero-Day"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-          "publishedAt": "2026-12-29T10:25:43Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "CISO Conversations: James Blake, CISO of CISOs",
-          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-          "publishedAt": "2026-12-29T13:02:30Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-          "publishedAt": "2026-12-29T17:58:28Z"
-        }
-      ],
-      "sourceCount": 3,
-      "wasDeduplicated": true,
-      "revision": 3,
-      "publishedAt": "2026-12-29T10:25:43Z",
-      "lastUpdatedAt": "2026-12-29T18:41:07.933125Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T10:44:16.701408Z",
-          "action": "created",
-          "summary": "Created from SecurityWeek.",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T16:41:12.901857Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T18:41:07.933125Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160777.json"
     },
     {
       "cveId": "CVE-2026-137688",
@@ -3659,543 +3851,231 @@
         }
       ],
       "path": "data/cves/2018/CVE-2018-10059.json"
-    },
-    {
-      "cveId": "CVE-2026-149146",
-      "title": "Apache ActiveMQ Unauthorized Message Reading via Wildcard Durable Subscriptions",
-      "summary": "An important flaw in Apache ActiveMQ Classic allows an authenticated subscriber to receive messages from topics it has no permission to read using wildcard durable subscriptions.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Apache"
-      ],
-      "affectedProducts": [
-        "ActiveMQ Classic"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Unauthorized Access",
-      "remediation": "Apply the appropriate vendor updates and enable the opt-in WildcardAuthorizationPlugin for reactivated subscriptions.",
-      "tags": [
-        "ActiveMQ",
-        "Authorization"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-          "publishedAt": "2026-12-28T04:16:20Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T04:16:20Z",
-      "lastUpdatedAt": "2026-12-28T06:54:37.286735Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T06:54:37.286735Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-149146.json"
-    },
-    {
-      "cveId": "CVE-2026-146890",
-      "title": "Apache Airflow Kafka Provider OAuth Token Leak",
-      "summary": "The Apache Airflow Kafka provider improperly assumed any broker address containing managedkafka and cloud.goog belonged to Google Managed Kafka without strict host verification, sending OAuth access tokens to unauthorized endpoints when using SASL_SSL with OAUTHBEARER.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Apache"
-      ],
-      "affectedProducts": [
-        "Airflow Kafka provider"
-      ],
-      "affectedVersions": [
-        "1.8.0 before 3.2.0"
-      ],
-      "patchedVersions": [
-        "3.2.0"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Token Leak",
-      "remediation": "Upgrade the Kafka provider to version 3.2.0 or later.",
-      "tags": [
-        "Airflow",
-        "Kafka",
-        "OAuth"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-          "publishedAt": "2026-12-28T04:16:20Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T04:16:20Z",
-      "lastUpdatedAt": "2026-12-28T05:49:40.122443Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T05:49:40.122443Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-146890.json"
-    },
-    {
-      "cveId": "CVE-2026-137445",
-      "title": "Apache Airflow Keycloak Provider Information Disclosure",
-      "summary": "In the Apache Airflow Keycloak provider, default roles incorrectly allow a Viewer to read audit logs, Variable values, and Connection details under single-team deployments using the AFFIRMATIVE decision strategy.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Apache"
-      ],
-      "affectedProducts": [
-        "Airflow Keycloak provider"
-      ],
-      "affectedVersions": [
-        "0.7.2 through 0.14.0"
-      ],
-      "patchedVersions": [
-        "0.15.0"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Information Disclosure",
-      "remediation": "Upgrade the Keycloak provider to version 0.15.0 and re-run the permission creation command.",
-      "tags": [
-        "Airflow",
-        "Keycloak",
-        "Authorization"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-          "publishedAt": "2026-12-28T04:16:20Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T04:16:20Z",
-      "lastUpdatedAt": "2026-12-28T05:49:40.122333Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T05:49:40.122333Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-137445.json"
-    },
-    {
-      "cveId": "CVE-2026-149118",
-      "title": "Apache ActiveMQ Classic WebSocket RCE Vulnerability",
-      "summary": "A critical flaw in Apache ActiveMQ Classic message broker allows unauthenticated remote code execution on installations that keep a WebSocket connector enabled and reachable, by processing a crafted connection request that loads attacker-controlled configuration.",
-      "severity": "CRITICAL",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Apache"
-      ],
-      "affectedProducts": [
-        "ActiveMQ Classic"
-      ],
-      "affectedVersions": [
-        "5.14.0 through 5.19.12",
-        "6.0.0 through 6.4.0"
-      ],
-      "patchedVersions": [
-        "5.19.13",
-        "6.4.1"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Upgrade to Apache ActiveMQ Classic version 5.19.13 or 6.4.1, disable unneeded WS or WSS connectors, or restrict network access to them.",
-      "tags": [
-        "ActiveMQ",
-        "WebSocket",
-        "RCE"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-          "publishedAt": "2026-12-28T04:16:20Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T04:16:20Z",
-      "lastUpdatedAt": "2026-12-28T05:49:40.121962Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T05:49:40.121962Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-149118.json"
-    },
-    {
-      "cveId": "CVE-2026-160641",
-      "title": "Vim Import Line Code Execution",
-      "summary": "Code execution vulnerability through the gf command on a crafted Vim import line.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "9.2.1611"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Code Execution",
-      "remediation": "Update Vim to patch 9.2.1611 or later.",
-      "tags": [
-        "Vim",
-        "Code Execution"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.441831Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.441831Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160641.json"
-    },
-    {
-      "cveId": "CVE-2026-160593",
-      "title": "Vim Netrw Command Injection",
-      "summary": "Command injection vulnerability through remote and marked file names in netrw for Vim.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "9.2.1610"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Command Injection",
-      "remediation": "Update Vim to patch 9.2.1610 or later.",
-      "tags": [
-        "Vim",
-        "Netrw",
-        "Command Injection"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.441652Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.441652Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160593.json"
-    },
-    {
-      "cveId": "CVE-2026-160592",
-      "title": "Vim Directory Name Command Execution",
-      "summary": "Command execution vulnerability through backticks in a directory name in Vim.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "9.2.1609"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Command Execution",
-      "remediation": "Update Vim to patch 9.2.1609 or later.",
-      "tags": [
-        "Vim",
-        "Command Execution"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.441457Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.441457Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160592.json"
-    },
-    {
-      "cveId": "CVE-2026-160589",
-      "title": "Vim Cucumber Feature File Code Injection",
-      "summary": "Code injection vulnerability in Vim when opening a cucumber feature file.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "9.2.1607"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Code Injection",
-      "remediation": "Update Vim to patch 9.2.1607 or later.",
-      "tags": [
-        "Vim",
-        "Code Injection"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.441223Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.441223Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160589.json"
-    },
-    {
-      "cveId": "CVE-2026-160590",
-      "title": "Vim Ruby File Code Injection",
-      "summary": "Code injection vulnerability in Vim when opening a Ruby file.",
-      "severity": "MEDIUM",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "9.2.1606"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Code Injection",
-      "remediation": "Update Vim to patch 9.2.1606 or later.",
-      "tags": [
-        "Vim",
-        "Code Injection"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.441013Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.441013Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160590.json"
-    },
-    {
-      "cveId": "CVE-2026-160591",
-      "title": "Vim Key Codes Set from Modeline Command Execution",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the user due to key codes being improperly set from a modeline.",
-      "severity": "HIGH",
-      "cvssScore": 8.5,
-      "affectedVendors": [
-        "Vim"
-      ],
-      "affectedProducts": [
-        "Vim"
-      ],
-      "affectedVersions": [
-        "before 9.2.1608"
-      ],
-      "patchedVersions": [
-        "9.2.1608",
-        "9.2.1611"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Update to Vim patch 9.2.1608 or later (9.2.1611 recommended to receive all batch patches).",
-      "tags": [
-        "Vim",
-        "Modeline",
-        "RCE"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-          "publishedAt": "2026-12-28T03:04:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.440682Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T03:45:20.440682Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160591.json"
     }
   ],
   "articles": [
+    {
+      "title": "Your AI agent just went rogue, and there’s probably no incident plan",
+      "category": "research",
+      "summary": "An HPE survey reveals that while 93% of IT leaders feel confident about catching misbehaving AI systems, only 38% have formal incident-response procedures in place. As enterprises transition from passive AI chatbots to active autonomous agents, the lack of operational controls and runtime safety measures poses serious risks.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "HPE"
+      ],
+      "affectedIndustries": [
+        "Information Technology",
+        "Artificial Intelligence"
+      ],
+      "keyTakeaways": [
+        "Only 38% of surveyed organizations have incident-response procedures ready for rogue AI systems.",
+        "Autonomous AI agents capable of altering data create complex operational and accountability risks compared to static chatbots.",
+        "Proper foundations, including human-in-the-loop validation and strict document verification, are necessary before deploying active AI agents."
+      ],
+      "tags": [
+        "agentic AI",
+        "incident response",
+        "governance",
+        "artificial intelligence"
+      ],
+      "recordType": "article",
+      "id": "ART-D771B12EB9",
+      "sources": [
+        {
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "Your AI agent just went rogue, and there’s probably no incident plan",
+          "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
+          "publishedAt": "2026-12-31T05:00:21Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T05:00:21Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.673391Z",
+      "path": "data/articles/2026/12/2026-12-31--help-net-security--d771b12eb9.json"
+    },
+    {
+      "title": "The identity security blind spots attackers are counting on",
+      "category": "research",
+      "summary": "A review of various identity security reports from 2026 highlights major blind spots, including widespread non-human identities, unmonitored repository access tokens, and rising candidate fraud. Organizations continue to struggle with visibility into AI deployments and managing credentials effectively.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Entrust",
+        "TransUnion",
+        "NetFoundry",
+        "Enzoic",
+        "Abnormal AI",
+        "BlueFlag Security",
+        "ClearVector",
+        "Experian",
+        "Secret Double Octopus",
+        "HYPR"
+      ],
+      "affectedIndustries": [
+        "Financial Services",
+        "Cybersecurity",
+        "Information Technology"
+      ],
+      "keyTakeaways": [
+        "Non-human identities make up 91% of active production environments, raising severe management challenges.",
+        "99% of repository access tokens never expire, creating prolonged windows of exposure.",
+        "Candidate and HR identity fraud during the onboarding period remains a significant vector for unauthorized internal network access."
+      ],
+      "tags": [
+        "identity management",
+        "identity protection",
+        "non-human identities",
+        "fraud"
+      ],
+      "recordType": "article",
+      "id": "ART-8897087DA1",
+      "sources": [
+        {
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "The identity security blind spots attackers are counting on",
+          "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+          "publishedAt": "2026-12-31T05:30:46Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T05:30:46Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.673255Z",
+      "path": "data/articles/2026/12/2026-12-31--help-net-security--8897087da1.json"
+    },
+    {
+      "title": "Chicane: Open-source deception proxy for AI attackers",
+      "category": "research",
+      "summary": "Manifold Security has released Chicane, an open-source reverse proxy designed to deceive AI attack agents by feeding them fake credentials, decoy APIs, and false confirmations. In lab and live testing, the tool successfully diverted AI agents and reduced successful exploits to zero while tracking attacker IPs and fingerprints.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Manifold Security"
+      ],
+      "affectedIndustries": [
+        "Cybersecurity",
+        "Artificial Intelligence"
+      ],
+      "keyTakeaways": [
+        "Chicane acts as a deception proxy that provides fake API responses, credentials, and confirmation IDs to AI agents.",
+        "Testing showed a significant reduction in successful automated exploits and requests reaching the actual application.",
+        "The open-source tool exports attacker IPs and fingerprints to firewalls for enhanced security defense."
+      ],
+      "tags": [
+        "AI security",
+        "open-source",
+        "deception technology",
+        "reverse proxy"
+      ],
+      "recordType": "article",
+      "id": "ART-7FC7145BFC",
+      "sources": [
+        {
+          "sourceId": "help-net-security",
+          "sourceName": "Help Net Security",
+          "title": "Chicane: Open-source deception proxy for AI attackers",
+          "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+          "publishedAt": "2026-12-31T06:00:49Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T06:00:49Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.673116Z",
+      "path": "data/articles/2026/12/2026-12-31--help-net-security--7fc7145bfc.json"
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "category": "breach",
+      "summary": "Zoho disclosed that attackers compromised two employee accounts via social engineering to access and copy customer record information. While credentials and underlying business application data were safe, details such as contact info and subscription invoices may have been exposed.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Zoho"
+      ],
+      "affectedIndustries": [
+        "Software",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Two employee accounts compromised via social engineering.",
+        "Customer records including names, subscriptions, and invoices potentially stolen.",
+        "Zoho advises customers to remain vigilant against payment fraud using leaked billing details."
+      ],
+      "tags": [
+        "Data Breach",
+        "Social Engineering",
+        "Zoho"
+      ],
+      "recordType": "article",
+      "id": "ART-04D40AD366",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+          "publishedAt": "2026-12-31T01:18:44Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T01:18:44Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.672849Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--04d40ad366.json"
+    },
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "category": "policy",
+      "summary": "U.S. agencies including the NSA, CISA, and NIST have updated their transition guidance, deprecating smaller elliptic curves such as P-256 and Ed25519 earlier than planned due to mathematical discoveries by AI labs. Organizations are urged to immediately mitigate at-risk cryptographic systems like DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "NSA",
+        "CISA",
+        "NIST"
+      ],
+      "affectedIndustries": [
+        "Government",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Curves under 384 bits (including P-256 and Ed25519) are deprecated immediately and disallowed for new signatures/key establishment after December 31, 2027.",
+        "DSA, deprecated Diffie-Hellman groups, and pairing-based crypto require immediate mitigation.",
+        "AI laboratory advances accelerated the transition timeline."
+      ],
+      "tags": [
+        "Cryptography",
+        "AI",
+        "NIST",
+        "NSA",
+        "CISA"
+      ],
+      "recordType": "article",
+      "id": "ART-153918D617",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+          "publishedAt": "2026-12-31T02:17:50Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T02:17:50Z",
+      "lastUpdatedAt": "2026-12-31T07:36:16.672679Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--153918d617.json"
+    },
     {
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "category": "breach",
@@ -7313,350 +7193,6 @@
       "publishedAt": "2026-12-28T07:50:08Z",
       "lastUpdatedAt": "2026-12-28T08:21:18.457870Z",
       "path": "data/articles/2026/12/2026-12-28--securityweek--0d1ca240e1.json"
-    },
-    {
-      "title": "Companies give AI agents human-level access, often without a key security control",
-      "category": "research",
-      "summary": "A survey conducted by Ory reveals that organizations granting AI agents human-level permissions or higher are more than twice as likely to lack essential security and tracing controls. Nearly half of respondents reported that their AI agents possess equal or greater access than human workers. Despite high confidence in identifying agent actions, many companies struggle with explaining authorization and reconstructing events.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Ory"
-      ],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "51% of organizations giving AI agents human-level access miss at least one critical security capability.",
-        "47% of surveyed organizations stated their AI agents hold equal or greater access than human counterparts.",
-        "Adoption of AI agents is frequently delayed by security and compliance concerns."
-      ],
-      "tags": [
-        "AI Agents",
-        "Identity and Access Management",
-        "Security Controls",
-        "Survey"
-      ],
-      "recordType": "article",
-      "id": "ART-7643E4C1AC",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "Companies give AI agents human-level access, often without a key security control",
-          "url": "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/",
-          "publishedAt": "2026-12-28T06:00:46Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T06:00:46Z",
-      "lastUpdatedAt": "2026-12-28T06:54:37.287801Z",
-      "path": "data/articles/2026/12/2026-12-28--help-net-security--7643e4c1ac.json"
-    },
-    {
-      "title": "Free open-source scanner finds AWS roles that can make themselves admin",
-      "category": "research",
-      "summary": "Pathbreak has released an open-source tool called pathbreak-audit designed to identify AWS IAM roles and users with permissions susceptible to privilege escalation. The scanner reads IAM policies, flags dangerous direct grants and toxic combinations, and suggests least-privilege remediations. While it does not evaluate service control policies or boundary conditions, it serves as a helpful prioritized checklist for security teams.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "Pathbreak-audit scans AWS accounts for IAM privilege escalation paths.",
-        "The tool flags single dangerous permissions as well as complex toxic combinations.",
-        "Security teams must cross-reference findings with AWS service control policies and boundaries."
-      ],
-      "tags": [
-        "AWS",
-        "IAM",
-        "Privilege Escalation",
-        "Open Source"
-      ],
-      "recordType": "article",
-      "id": "ART-F9305EE739",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "Free open-source scanner finds AWS roles that can make themselves admin",
-          "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
-          "publishedAt": "2026-12-28T06:30:17Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T06:30:17Z",
-      "lastUpdatedAt": "2026-12-28T06:54:37.287694Z",
-      "path": "data/articles/2026/12/2026-12-28--help-net-security--f9305ee739.json"
-    },
-    {
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "category": "breach",
-      "summary": "Canadian telecom giant Rogers Communications disclosed a data breach after detecting an unauthorized intrusion on December 20, 2026, impacting residential and business internet and television customers in Ontario, New Brunswick, and Newfoundland and Labrador. Compromised information potentially includes names, email addresses, postal addresses, phone numbers, and account numbers, while financial data, passwords, and dates of birth were reportedly not exposed. This marks the second public data breach disclosed by Rogers in 2026, following a previous incident in March.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Rogers Communications",
-        "Fido"
-      ],
-      "affectedIndustries": [
-        "Telecommunications"
-      ],
-      "keyTakeaways": [
-        "Rogers Communications suffered its second public data breach of 2026.",
-        "The intrusion affected internal systems supporting internet and television operations across multiple Canadian provinces.",
-        "Exposed data includes customer names, contact information, and account numbers, but excludes financial details and passwords."
-      ],
-      "tags": [
-        "Data Breach",
-        "Telecommunications",
-        "Rogers Communications"
-      ],
-      "recordType": "article",
-      "id": "ART-BEBEF230BC",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-          "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-          "publishedAt": "2026-12-28T05:41:08Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T05:41:08Z",
-      "lastUpdatedAt": "2026-12-28T06:54:37.287567Z",
-      "path": "data/articles/2026/12/2026-12-28--securityweek--bebef230bc.json"
-    },
-    {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "category": "research",
-      "summary": "A critical configuration-dependent vulnerability in Cacti network monitoring tool allows unauthenticated attackers to create permanent administrator accounts when Nginx forwards requests to PHP-FPM without validating if the requested file exists. Versions 1.2.0 through 1.2.31 are affected, and public proof-of-concept code is available. Administrators are advised to apply proper Nginx configuration checks and restrict web interface access until a fixed release is available.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Cacti"
-      ],
-      "affectedIndustries": [
-        "Information Technology",
-        "Network Monitoring"
-      ],
-      "keyTakeaways": [
-        "Unauthenticated admin account creation is possible under specific Nginx and PHP-FPM routing configurations.",
-        "Ensure Nginx checks if files exist using 'if (!-f $document_root$fastcgi_script_name) { return 404; }'.",
-        "No official fix release has been issued yet, requiring manual configuration hardening."
-      ],
-      "tags": [
-        "Cacti",
-        "Nginx",
-        "Authentication Bypass",
-        "GHSA-qpc4-4j9q-wc9g"
-      ],
-      "recordType": "article",
-      "id": "ART-FE5E5D7699",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-          "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-          "publishedAt": "2026-12-28T05:46:55Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T05:46:55Z",
-      "lastUpdatedAt": "2026-12-28T06:54:37.287352Z",
-      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--fe5e5d7699.json"
-    },
-    {
-      "title": "The old data you delete today could be what AI needs tomorrow",
-      "category": "general",
-      "summary": "A survey by Seagate reveals that many companies clearing out old data to save on storage costs later regret it, particularly as future AI projects require historical data. A significant percentage of businesses that cut back on data retention faced costs exceeding half a million dollars due to lost access, highlighting the need for cross-departmental collaboration before data deletion.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Seagate"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Data Storage"
-      ],
-      "keyTakeaways": [
-        "Over 80% of companies surveyed cut back on data retention due to cost or capacity pressures, and roughly 70% of those later needed the data.",
-        "Deleting historical data can severely impact future AI projects that rely on old video, audio, images, and text.",
-        "Data retention decisions should involve technology, AI, finance, and business leaders rather than relying solely on IT operations."
-      ],
-      "tags": [
-        "data retention",
-        "storage",
-        "artificial intelligence",
-        "Seagate"
-      ],
-      "recordType": "article",
-      "id": "ART-3E9B75D72A",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "The old data you delete today could be what AI needs tomorrow",
-          "url": "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
-          "publishedAt": "2026-12-28T05:00:31Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T05:00:31Z",
-      "lastUpdatedAt": "2026-12-28T05:49:40.123069Z",
-      "path": "data/articles/2026/12/2026-12-28--help-net-security--3e9b75d72a.json"
-    },
-    {
-      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
-      "category": "general",
-      "summary": "In a series of Help Net Security interviews, CISOs from various industries discuss security issues, expanding responsibilities, AI governance, vulnerability prioritization, industrial cybersecurity, and operational resilience. Leaders from U.S. Bank, Qualys, Zurich, Google Cloud, and other organizations share insights on managing evolving risks and resource allocation.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "U.S. Bank",
-        "Qualys",
-        "City of Zurich",
-        "Google Cloud",
-        "Bellini Capital",
-        "ConnectSecure",
-        "Immuta",
-        "Cohesity",
-        "Marathon Petroleum",
-        "Orbia",
-        "Aisle"
-      ],
-      "affectedIndustries": [
-        "Banking and Finance",
-        "Cybersecurity",
-        "Public Sector",
-        "Cloud Computing",
-        "Energy",
-        "Critical Infrastructure"
-      ],
-      "keyTakeaways": [
-        "CISOs face expanding responsibilities encompassing AI governance, fraud prevention, operational resilience, and third-party risk management.",
-        "Effective vulnerability prioritization requires combining risk-based models, threat intelligence, and active exploit tracking.",
-        "Securing autonomous AI agents requires task-specific access controls, traceable authorization chains, and appropriate logging."
-      ],
-      "tags": [
-        "AI governance",
-        "CISO",
-        "vulnerability management",
-        "operational resilience",
-        "OT security"
-      ],
-      "recordType": "article",
-      "id": "ART-C74F296EB4",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
-          "url": "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/",
-          "publishedAt": "2026-12-28T05:30:31Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T05:30:31Z",
-      "lastUpdatedAt": "2026-12-28T05:49:40.122952Z",
-      "path": "data/articles/2026/12/2026-12-28--help-net-security--c74f296eb4.json"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "category": "breach",
-      "summary": "Halo Service Solutions took its entire hosted HaloPSA platform offline after a researcher published an unauthenticated exploit chain dubbed 'Halo2Shell' allowing remote code execution. While hosted instances were patched and taken offline as a precaution, self-hosted operators were urged to apply firewall rules or take servers down until patches are available.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Halo Service Solutions",
-        "HaloPSA"
-      ],
-      "affectedIndustries": [
-        "Managed Service Providers (MSPs)",
-        "IT Services"
-      ],
-      "keyTakeaways": [
-        "Publicly released unauthenticated exploit chain ('Halo2Shell') allows code execution on HaloPSA servers.",
-        "Halo took all hosted instances offline globally as a precaution while rolling out critical patches.",
-        "Self-hosted customers must manually block specific API endpoints at the WAF or take their instances offline until fixes are deployed."
-      ],
-      "tags": [
-        "HaloPSA",
-        "Halo2Shell",
-        "RCE",
-        "MSPs",
-        "Incident Response"
-      ],
-      "recordType": "article",
-      "id": "ART-6B68995390",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-          "publishedAt": "2026-12-28T03:49:24Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:49:24Z",
-      "lastUpdatedAt": "2026-12-28T05:49:40.122848Z",
-      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--6b68995390.json"
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "category": "breach",
-      "summary": "An unidentified intruder accessed a limited number of temporary cloud sandboxes at Mistral AI in early November, potentially exposing source code, uploaded files, and session histories. Mistral stated it contained the access within hours, revoked system credentials, and shut down affected environments, while advising users to rotate any stored secrets.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Mistral AI"
-      ],
-      "affectedIndustries": [
-        "Artificial Intelligence",
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "Intruder accessed temporary cloud workspaces (Vibe sandboxes) on November 3 and 4.",
-        "Potentially exposed data includes source code, uploaded files, session histories, and stored credentials.",
-        "Mistral AI revoked system credentials and shut down affected sandboxes; affected users are advised to rotate secrets and review logs."
-      ],
-      "tags": [
-        "Mistral AI",
-        "Cloud Security",
-        "Data Breach",
-        "Sandboxes"
-      ],
-      "recordType": "article",
-      "id": "ART-C923650942",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-          "publishedAt": "2026-12-28T04:34:56Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T04:34:56Z",
-      "lastUpdatedAt": "2026-12-28T05:49:40.122750Z",
-      "path": "data/articles/2026/12/2026-12-28--the-hacker-news--c923650942.json"
     }
   ]
 }
