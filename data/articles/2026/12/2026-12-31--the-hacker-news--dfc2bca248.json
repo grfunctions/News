@@ -1,0 +1,40 @@
+{
+  "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+  "category": "breach",
+  "summary": "ZeroTier disclosed a breach occurring between December 18 and 22, 2026, caused by a suspected zero-day vulnerability in its Legacy Central platform. Attackers gained access to internal networks, databases, and limited billing data, prompting ZeroTier to rotate credentials and recommend that customers recreate their networks.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "ZeroTier"
+  ],
+  "affectedIndustries": [
+    "Virtual Networking Solutions"
+  ],
+  "keyTakeaways": [
+    "ZeroTier suffered a breach via a suspected zero-day in their Legacy Central platform.",
+    "Attackers may have accessed controller keys capable of modifying network configurations.",
+    "Users are urged to recreate ZeroTier networks and reset MFA setups."
+  ],
+  "tags": [
+    "Zero-Day",
+    "Breach",
+    "ZeroTier"
+  ],
+  "recordType": "article",
+  "id": "ART-DFC2BCA248",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "publishedAt": "2026-12-31T15:17:26Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T15:17:26Z",
+  "lastUpdatedAt": "2026-12-31T21:40:16.992960Z",
+  "path": "data/articles/2026/12/2026-12-31--the-hacker-news--dfc2bca248.json"
+}

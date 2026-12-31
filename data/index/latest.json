@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-31T15:56:59.837629Z",
+  "generatedAt": "2026-12-31T21:40:16.993728Z",
   "retentionDays": 30,
   "counts": {
-    "total": 199,
+    "total": 205,
     "cves": 85,
-    "articles": 114
+    "articles": 120
   },
   "days": [
     "2026-12-31",
@@ -14,6 +14,136 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-E6911ED82E",
+      "recordType": "article",
+      "title": "Dutch Court Bans Meta Smart Glasses",
+      "severity": null,
+      "cvssScore": null,
+      "category": "policy",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Schneier on Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T17:03:09Z",
+      "lastUpdatedAt": "2026-12-31T21:40:16.993655Z",
+      "path": "data/articles/2026/12/2026-12-31--schneier-on-security--e6911ed82e.json"
+    },
+    {
+      "id": "ART-BD2A8CEC9D",
+      "recordType": "article",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "severity": null,
+      "cvssScore": null,
+      "category": "advisory",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T10:30:44Z",
+      "lastUpdatedAt": "2026-12-31T21:40:16.993513Z",
+      "path": "data/articles/2026/12/2026-12-31--securityweek--bd2a8cec9d.json"
+    },
+    {
+      "id": "ART-58C9AAACDB",
+      "recordType": "article",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T16:14:11Z",
+      "lastUpdatedAt": "2026-12-31T21:40:16.993389Z",
+      "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--58c9aaacdb.json"
+    },
+    {
+      "id": "ART-5FA0E04F46",
+      "recordType": "article",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "severity": null,
+      "cvssScore": null,
+      "category": "policy",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T20:56:54Z",
+      "lastUpdatedAt": "2026-12-31T21:40:16.993276Z",
+      "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--5fa0e04f46.json"
+    },
+    {
+      "id": "ART-2DC73D200A",
+      "recordType": "article",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T01:14:13Z",
+      "lastUpdatedAt": "2026-12-31T21:40:16.993143Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--2dc73d200a.json"
+    },
+    {
+      "id": "ART-DFC2BCA248",
+      "recordType": "article",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T15:17:26Z",
+      "lastUpdatedAt": "2026-12-31T21:40:16.992960Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--dfc2bca248.json"
+    },
+    {
+      "id": "CVE-2026-160777",
+      "recordType": "cve",
+      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution and Authentication Bypass Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "SecurityWeek",
+        "SecurityWeek",
+        "SecurityWeek",
+        "The Hacker News",
+        "CISA Advisories"
+      ],
+      "sourceCount": 5,
+      "revision": 5,
+      "publishedAt": "2026-12-29T10:25:43Z",
+      "lastUpdatedAt": "2026-12-31T21:40:16.992175Z",
+      "path": "data/cves/2026/CVE-2026-160777.json"
+    },
     {
       "id": "ART-8EFBC82D3B",
       "recordType": "article",
@@ -598,27 +728,6 @@
       "publishedAt": "2026-12-31T01:14:13Z",
       "lastUpdatedAt": "2026-12-31T07:36:10.749990Z",
       "path": "data/cves/2026/CVE-2026-160778.json"
-    },
-    {
-      "id": "CVE-2026-160777",
-      "recordType": "cve",
-      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
-      "severity": "CRITICAL",
-      "cvssScore": 9.3,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "SecurityWeek",
-        "SecurityWeek",
-        "SecurityWeek",
-        "The Hacker News"
-      ],
-      "sourceCount": 4,
-      "revision": 4,
-      "publishedAt": "2026-12-29T10:25:43Z",
-      "lastUpdatedAt": "2026-12-31T07:36:10.749296Z",
-      "path": "data/cves/2026/CVE-2026-160777.json"
     },
     {
       "id": "ART-051B920A55",

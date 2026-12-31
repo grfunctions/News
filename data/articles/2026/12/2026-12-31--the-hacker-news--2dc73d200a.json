@@ -1,0 +1,51 @@
+{
+  "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+  "category": "malware",
+  "summary": "An AI-assisted threat group using agent harnesses probed anonymous ticketing endpoints on HaloPSA weeks prior to the public disclosure of the Halo2Shell vulnerability chain. Attackers have since been observed deploying Monero cryptocurrency miners on exposed HaloPSA, PaperCut, and Apache ActiveMQ servers.",
+  "threatActors": [
+    "p2s",
+    "kdev",
+    "Numa"
+  ],
+  "malwareFamilies": [
+    "Monero miner"
+  ],
+  "affectedOrganizations": [
+    "Halo",
+    "PaperCut",
+    "Apache"
+  ],
+  "affectedIndustries": [
+    "IT Management",
+    "Enterprise Software"
+  ],
+  "keyTakeaways": [
+    "AI-assisted actors systematically probed HaloPSA APIs using agent harnesses weeks before Halo2Shell became public.",
+    "Vulnerabilities in HaloPSA, PaperCut, and Apache ActiveMQ are actively exploited to deploy cryptocurrency miners.",
+    "Halo temporarily took trial instances offline as a precaution to harden unauthenticated endpoints."
+  ],
+  "tags": [
+    "AI-Assisted",
+    "HaloPSA",
+    "Cryptojacking",
+    "ActiveMQ",
+    "PaperCut"
+  ],
+  "recordType": "article",
+  "id": "ART-2DC73D200A",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "publishedAt": "2026-12-31T01:14:13Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T01:14:13Z",
+  "lastUpdatedAt": "2026-12-31T21:40:16.993143Z",
+  "path": "data/articles/2026/12/2026-12-31--the-hacker-news--2dc73d200a.json"
+}

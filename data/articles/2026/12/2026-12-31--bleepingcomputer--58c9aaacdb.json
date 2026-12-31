@@ -1,0 +1,43 @@
+{
+  "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+  "category": "breach",
+  "summary": "Anthropic confirmed it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from Gemini AI models. Anthropic CEO Dario Amodei stated that the company will make security its top priority in 2027 and ramp up investments. The incident follows a broader trend of attacks involving distillation and AI-powered offensive frameworks.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Anthropic",
+    "Google"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Artificial Intelligence"
+  ],
+  "keyTakeaways": [
+    "Anthropic survived recent attempted cyberattacks against its infrastructure.",
+    "Google previously suffered a breach where code from Gemini 4 models was stolen.",
+    "Anthropic is prioritizing security over rapid model development moving forward."
+  ],
+  "tags": [
+    "Anthropic",
+    "Google",
+    "AI Model",
+    "Security Incident"
+  ],
+  "recordType": "article",
+  "id": "ART-58C9AAACDB",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "publishedAt": "2026-12-31T16:14:11Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T16:14:11Z",
+  "lastUpdatedAt": "2026-12-31T21:40:16.993389Z",
+  "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--58c9aaacdb.json"
+}

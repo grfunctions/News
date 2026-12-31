@@ -1,0 +1,44 @@
+{
+  "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+  "category": "policy",
+  "summary": "Virginia Governor Abigail Spanberger declared a state of emergency in response to escalating cyber threats and attacks targeting state agencies, fueled by artificial intelligence. The emergency order authorizes up to $12 million in emergency funding and activates the Virginia National Guard. Virginia is at least the fifth U.S. state to declare a state of emergency this month due to AI-driven cyberattacks.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Virginia Department of Social Services",
+    "Brandt Information Services",
+    "Virginia National Guard"
+  ],
+  "affectedIndustries": [
+    "Government",
+    "Public Sector"
+  ],
+  "keyTakeaways": [
+    "Virginia declared a state of emergency over AI-driven cyberattacks.",
+    "The order allocates up to $12 million and activates the Virginia National Guard.",
+    "Other states including Maryland, Missouri, Kansas, and Wyoming have issued similar declarations."
+  ],
+  "tags": [
+    "Artificial Intelligence",
+    "State of Emergency",
+    "Virginia",
+    "Cyberattack"
+  ],
+  "recordType": "article",
+  "id": "ART-5FA0E04F46",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "publishedAt": "2026-12-31T20:56:54Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T20:56:54Z",
+  "lastUpdatedAt": "2026-12-31T21:40:16.993276Z",
+  "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--5fa0e04f46.json"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Dutch Court Bans Meta Smart Glasses",
+  "category": "policy",
+  "summary": "A Dutch court has banned Meta's smart glasses in the Netherlands due to privacy violations, imposing significant daily penalties for non-compliance. The ruling addresses growing concerns over always-recording wearable technology and its impact on public privacy.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Meta"
+  ],
+  "affectedIndustries": [
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "A Dutch court banned Meta smart glasses over privacy concerns.",
+    "The decision highlights increasing regulatory scrutiny on always-recording devices in Europe."
+  ],
+  "tags": [
+    "courts",
+    "Meta",
+    "Netherlands",
+    "privacy",
+    "videos"
+  ],
+  "recordType": "article",
+  "id": "ART-E6911ED82E",
+  "sources": [
+    {
+      "sourceId": "schneier-on-security",
+      "sourceName": "Schneier on Security",
+      "title": "Dutch Court Bans Meta Smart Glasses",
+      "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+      "publishedAt": "2026-12-31T17:03:09Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T17:03:09Z",
+  "lastUpdatedAt": "2026-12-31T21:40:16.993655Z",
+  "path": "data/articles/2026/12/2026-12-31--schneier-on-security--e6911ed82e.json"
+}

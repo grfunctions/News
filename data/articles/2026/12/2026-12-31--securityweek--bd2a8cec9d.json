@@ -1,0 +1,46 @@
+{
+  "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+  "category": "advisory",
+  "summary": "CISA has warned of another VMware vCenter vulnerability being actively exploited in the wild, making it the third vCenter flaw flagged in two months. The command injection bug requires administrative privileges and network access to execute arbitrary commands.",
+  "threatActors": [
+    "Armory Castle"
+  ],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "CISA",
+    "Broadcom",
+    "VMware"
+  ],
+  "affectedIndustries": [
+    "Information Technology",
+    "Government"
+  ],
+  "keyTakeaways": [
+    "CVE-2026-149566 has been added to CISA's KEV catalog.",
+    "Three vCenter flaws have been flagged as exploited over a two-month period.",
+    "Federal agencies are required to patch quickly under CISA guidelines."
+  ],
+  "tags": [
+    "vmware",
+    "vcenter",
+    "cisa",
+    "kev"
+  ],
+  "recordType": "article",
+  "id": "ART-BD2A8CEC9D",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "publishedAt": "2026-12-31T10:30:44Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T10:30:44Z",
+  "lastUpdatedAt": "2026-12-31T21:40:16.993513Z",
+  "path": "data/articles/2026/12/2026-12-31--securityweek--bd2a8cec9d.json"
+}
