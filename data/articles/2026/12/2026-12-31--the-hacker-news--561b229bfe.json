@@ -1,0 +1,45 @@
+{
+  "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+  "category": "breach",
+  "summary": "AI company Anthropic successfully blocked a cyberattack similar to recent incidents targeting Google and Mistral. CEO Dario Amodei confirmed that no source code, customer records, or model weights were stolen, while emphasizing plans to significantly increase security investments.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Anthropic",
+    "Google",
+    "Mistral"
+  ],
+  "affectedIndustries": [
+    "Artificial Intelligence",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "Anthropic thwarted an attempted breach similar to recent attacks on Google and Mistral.",
+    "No source code or proprietary model weights were compromised.",
+    "Anthropic plans to ramp up security investments despite potential impacts on model development speed."
+  ],
+  "tags": [
+    "Anthropic",
+    "Google",
+    "Mistral",
+    "AI Security",
+    "Data Breach"
+  ],
+  "recordType": "article",
+  "id": "ART-561B229BFE",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "publishedAt": "2026-12-31T08:51:31Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T08:51:31Z",
+  "lastUpdatedAt": "2026-12-31T15:56:59.835751Z",
+  "path": "data/articles/2026/12/2026-12-31--the-hacker-news--561b229bfe.json"
+}

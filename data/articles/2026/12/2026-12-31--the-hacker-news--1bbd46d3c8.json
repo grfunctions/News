@@ -1,0 +1,43 @@
+{
+  "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+  "category": "general",
+  "summary": "Google is upgrading Android's network stack by introducing hybrid post-quantum key exchange mechanisms to defend against future quantum computing decryption threats. The rollout prioritizes TLS 1.3 key exchange updates and prepares devices for quantum-resistant authentication.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Google"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Mobile Development"
+  ],
+  "keyTakeaways": [
+    "Google is rolling out the X25519MLKEM768 hybrid post-quantum key exchange on supported Android 12+ devices.",
+    "The initiative prepares mobile network stacks for the quantum era and protects against harvest-now, decrypt-later threats.",
+    "App developers are urged to ensure TLS 1.3 compliance and proper handling of multi-packet ClientHello messages."
+  ],
+  "tags": [
+    "Android",
+    "Post-Quantum",
+    "TLS 1.3",
+    "Google",
+    "Cryptography"
+  ],
+  "recordType": "article",
+  "id": "ART-1BBD46D3C8",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "publishedAt": "2026-12-31T08:34:19Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T08:34:19Z",
+  "lastUpdatedAt": "2026-12-31T15:56:59.835955Z",
+  "path": "data/articles/2026/12/2026-12-31--the-hacker-news--1bbd46d3c8.json"
+}

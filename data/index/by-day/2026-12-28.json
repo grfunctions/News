@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-31T07:36:16.673500Z",
+  "generatedAt": "2026-12-31T15:56:59.837629Z",
   "entries": [
     {
       "id": "ART-E7B7152FC3",
@@ -685,24 +685,6 @@
       "publishedAt": "2026-12-28T03:04:29Z",
       "lastUpdatedAt": "2026-12-28T03:45:20.441013Z",
       "path": "data/cves/2026/CVE-2026-160590.json"
-    },
-    {
-      "id": "CVE-2026-160591",
-      "recordType": "cve",
-      "title": "Vim Key Codes Set from Modeline Command Execution",
-      "severity": "HIGH",
-      "cvssScore": 8.5,
-      "category": null,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-28T03:04:29Z",
-      "lastUpdatedAt": "2026-12-28T03:45:20.440682Z",
-      "path": "data/cves/2026/CVE-2026-160591.json"
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+  "category": "breach",
+  "summary": "Business software provider Zoho suffered a data breach after two US-based employees fell victim to social engineering attacks, granting attackers access to customer records, subscriptions, and billing interactions.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Zoho"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Software"
+  ],
+  "keyTakeaways": [
+    "Attackers targeted two customer-facing employees via social engineering to obtain work credentials.",
+    "Exposed data includes customer names, contact info, billing details, and interaction logs.",
+    "Customer login credentials, application data, and credit card numbers were not affected."
+  ],
+  "tags": [
+    "data-breach",
+    "social-engineering",
+    "zoho"
+  ],
+  "recordType": "article",
+  "id": "ART-C312D4386B",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "publishedAt": "2026-12-31T10:11:07Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T10:11:07Z",
+  "lastUpdatedAt": "2026-12-31T15:56:59.836816Z",
+  "path": "data/articles/2026/12/2026-12-31--securityweek--c312d4386b.json"
+}

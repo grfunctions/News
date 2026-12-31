@@ -1,7 +1,426 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T07:36:16.673500Z",
+  "generatedAt": "2026-12-31T15:56:59.837629Z",
   "entries": [
+    {
+      "id": "ART-8EFBC82D3B",
+      "recordType": "article",
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T14:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.837412Z",
+      "path": "data/articles/2026/12/2026-12-31--dark-reading--8efbc82d3b.json"
+    },
+    {
+      "id": "ART-CF5D08209E",
+      "recordType": "article",
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T14:30:54Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.837213Z",
+      "path": "data/articles/2026/12/2026-12-31--dark-reading--cf5d08209e.json"
+    },
+    {
+      "id": "ART-403D8F7A98",
+      "recordType": "article",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "severity": null,
+      "cvssScore": null,
+      "category": "policy",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T08:33:19Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.837022Z",
+      "path": "data/articles/2026/12/2026-12-31--securityweek--403d8f7a98.json"
+    },
+    {
+      "id": "ART-C312D4386B",
+      "recordType": "article",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T10:11:07Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.836816Z",
+      "path": "data/articles/2026/12/2026-12-31--securityweek--c312d4386b.json"
+    },
+    {
+      "id": "ART-12A7D26965",
+      "recordType": "article",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T10:47:21Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.836627Z",
+      "path": "data/articles/2026/12/2026-12-31--securityweek--12a7d26965.json"
+    },
+    {
+      "id": "ART-016367F8DF",
+      "recordType": "article",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T14:45:30Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.836409Z",
+      "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--016367f8df.json"
+    },
+    {
+      "id": "ART-58BFF2B702",
+      "recordType": "article",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T15:49:47Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.836209Z",
+      "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--58bff2b702.json"
+    },
+    {
+      "id": "ART-1BBD46D3C8",
+      "recordType": "article",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T08:34:19Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.835955Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--1bbd46d3c8.json"
+    },
+    {
+      "id": "ART-561B229BFE",
+      "recordType": "article",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T08:51:31Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.835751Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--561b229bfe.json"
+    },
+    {
+      "id": "ART-03D57A6186",
+      "recordType": "article",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "severity": null,
+      "cvssScore": null,
+      "category": "advisory",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T11:54:01Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.835529Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--03d57a6186.json"
+    },
+    {
+      "id": "CVE-2026-123903",
+      "recordType": "cve",
+      "title": "VMware vCenter Directory Service AI-Assisted Authentication Bypass Flaw",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T10:30:44Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.834830Z",
+      "path": "data/cves/2026/CVE-2026-123903.json"
+    },
+    {
+      "id": "CVE-2026-123890",
+      "recordType": "cve",
+      "title": "VMware vCenter Directory Service Authentication Bypass Flaw",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "SecurityWeek"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-31T10:30:44Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.834606Z",
+      "path": "data/cves/2026/CVE-2026-123890.json"
+    },
+    {
+      "id": "CVE-2026-159651",
+      "recordType": "cve",
+      "title": "Debian Anacron Local Code-Execution Backdoor Vulnerability",
+      "severity": "HIGH",
+      "cvssScore": 7.0,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "BleepingComputer",
+        "BleepingComputer",
+        "SecurityWeek"
+      ],
+      "sourceCount": 4,
+      "revision": 3,
+      "publishedAt": "2026-12-25T05:46:28Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.833953Z",
+      "path": "data/cves/2026/CVE-2026-159651.json"
+    },
+    {
+      "id": "CVE-2026-160591",
+      "recordType": "cve",
+      "title": "Vim Key Codes Set from Modeline Command Execution",
+      "severity": "HIGH",
+      "cvssScore": 8.5,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "BleepingComputer"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-31T15:56:58.571926Z",
+      "path": "data/cves/2026/CVE-2026-160591.json"
+    },
+    {
+      "id": "CVE-2026-160619",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "BleepingComputer",
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 5,
+      "revision": 5,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T15:56:55.717704Z",
+      "path": "data/cves/2026/CVE-2026-160619.json"
+    },
+    {
+      "id": "CVE-2026-160618",
+      "recordType": "cve",
+      "title": "PaperCut MF Arbitrary File Write Vulnerability",
+      "severity": "MEDIUM",
+      "cvssScore": 5.9,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "The Hacker News",
+        "BleepingComputer",
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 6,
+      "revision": 5,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T15:56:51.010967Z",
+      "path": "data/cves/2026/CVE-2026-160618.json"
+    },
+    {
+      "id": "CVE-2026-160616",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Low-Privilege API Configuration Change and Permission Check Bypass",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "BleepingComputer",
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 5,
+      "revision": 5,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T15:56:46.579914Z",
+      "path": "data/cves/2026/CVE-2026-160616.json"
+    },
+    {
+      "id": "CVE-2026-94182",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:45.586129Z",
+      "path": "data/cves/2026/CVE-2026-94182.json"
+    },
+    {
+      "id": "CVE-2026-149566",
+      "recordType": "cve",
+      "title": "Broadcom VMware vCenter Authenticated Command Injection",
+      "severity": "HIGH",
+      "cvssScore": 7.2,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "The Hacker News",
+        "SecurityWeek"
+      ],
+      "sourceCount": 3,
+      "revision": 2,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:40.934360Z",
+      "path": "data/cves/2026/CVE-2026-149566.json"
+    },
+    {
+      "id": "CVE-2026-13403",
+      "recordType": "cve",
+      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 10.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:38.350906Z",
+      "path": "data/cves/2026/CVE-2026-13403.json"
+    },
+    {
+      "id": "CVE-2026-107105",
+      "recordType": "cve",
+      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:36.605721Z",
+      "path": "data/cves/2026/CVE-2026-107105.json"
+    },
+    {
+      "id": "CVE-2026-107101",
+      "recordType": "cve",
+      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:33.659682Z",
+      "path": "data/cves/2026/CVE-2026-107101.json"
+    },
     {
       "id": "ART-D771B12EB9",
       "recordType": "article",
@@ -224,160 +643,6 @@
       "publishedAt": "2026-12-30T22:47:28Z",
       "lastUpdatedAt": "2026-12-31T00:16:03.112585Z",
       "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--3fee2b8166.json"
-    },
-    {
-      "id": "CVE-2026-160619",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
-      "severity": "CRITICAL",
-      "cvssScore": 9.2,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek",
-        "BleepingComputer",
-        "CISA Advisories"
-      ],
-      "sourceCount": 4,
-      "revision": 4,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-31T00:16:03.111885Z",
-      "path": "data/cves/2026/CVE-2026-160619.json"
-    },
-    {
-      "id": "CVE-2026-160618",
-      "recordType": "cve",
-      "title": "PaperCut MF Arbitrary File Write Vulnerability",
-      "severity": "MEDIUM",
-      "cvssScore": 5.9,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek",
-        "The Hacker News",
-        "BleepingComputer",
-        "CISA Advisories"
-      ],
-      "sourceCount": 5,
-      "revision": 4,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-31T00:15:57.809125Z",
-      "path": "data/cves/2026/CVE-2026-160618.json"
-    },
-    {
-      "id": "CVE-2026-160616",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Low-Privilege API Configuration Change and Permission Check Bypass",
-      "severity": "HIGH",
-      "cvssScore": 7.1,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek",
-        "BleepingComputer",
-        "CISA Advisories"
-      ],
-      "sourceCount": 4,
-      "revision": 4,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-31T00:15:55.266387Z",
-      "path": "data/cves/2026/CVE-2026-160616.json"
-    },
-    {
-      "id": "CVE-2026-149566",
-      "recordType": "cve",
-      "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "lastUpdatedAt": "2026-12-31T00:15:50.503830Z",
-      "path": "data/cves/2026/CVE-2026-149566.json"
-    },
-    {
-      "id": "CVE-2026-107105",
-      "recordType": "cve",
-      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "lastUpdatedAt": "2026-12-31T00:15:50.503697Z",
-      "path": "data/cves/2026/CVE-2026-107105.json"
-    },
-    {
-      "id": "CVE-2026-107101",
-      "recordType": "cve",
-      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "lastUpdatedAt": "2026-12-31T00:15:50.503555Z",
-      "path": "data/cves/2026/CVE-2026-107101.json"
-    },
-    {
-      "id": "CVE-2026-94182",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "lastUpdatedAt": "2026-12-31T00:15:50.503396Z",
-      "path": "data/cves/2026/CVE-2026-94182.json"
-    },
-    {
-      "id": "CVE-2026-13403",
-      "recordType": "cve",
-      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": true,
-      "sourceNames": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-30T12:00:00Z",
-      "lastUpdatedAt": "2026-12-31T00:15:50.503111Z",
-      "path": "data/cves/2026/CVE-2026-13403.json"
     }
   ]
 }

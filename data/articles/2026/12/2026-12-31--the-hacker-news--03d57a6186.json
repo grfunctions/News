@@ -1,0 +1,43 @@
+{
+  "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+  "category": "advisory",
+  "summary": "GitHub temporarily disrupted Actions availability to deploy an immediate fix for a control plane security issue that could have allowed threat actors to compromise CI/CD workflows. The company stated that Actions is now operating normally and a detailed report will be shared later.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "GitHub",
+    "Microsoft"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Software Development"
+  ],
+  "keyTakeaways": [
+    "GitHub Actions experienced reduced availability due to a rapid fix for a control plane flaw.",
+    "No user action was required, and normal operations have resumed.",
+    "A full report is planned to be published by GitHub at a later date."
+  ],
+  "tags": [
+    "GitHub",
+    "Actions",
+    "CI/CD",
+    "Control Plane"
+  ],
+  "recordType": "article",
+  "id": "ART-03D57A6186",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "publishedAt": "2026-12-31T11:54:01Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T11:54:01Z",
+  "lastUpdatedAt": "2026-12-31T15:56:59.835529Z",
+  "path": "data/articles/2026/12/2026-12-31--the-hacker-news--03d57a6186.json"
+}

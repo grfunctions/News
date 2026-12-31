@@ -1,0 +1,46 @@
+{
+  "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+  "category": "policy",
+  "summary": "US government agencies issued an urgent joint statement urging accelerated migration to Post-Quantum Cryptography after AI companies discovered mathematical weaknesses in specific public-key cryptographic systems.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "NSA",
+    "CISA",
+    "NIST",
+    "OpenAI",
+    "Anthropic"
+  ],
+  "affectedIndustries": [
+    "Government",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "AI model discoveries highlighted vulnerabilities in DSA, deprecated Diffie-Hellman groups, and elliptic curve pairing-based cryptography.",
+    "NIST accelerated its deprecation schedule for vulnerable elliptic curve cryptography.",
+    "Organizations are urged to inventory their cryptographic infrastructure and transition to PQC standards."
+  ],
+  "tags": [
+    "cryptography",
+    "ai",
+    "post-quantum",
+    "policy"
+  ],
+  "recordType": "article",
+  "id": "ART-403D8F7A98",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "publishedAt": "2026-12-31T08:33:19Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T08:33:19Z",
+  "lastUpdatedAt": "2026-12-31T15:56:59.837022Z",
+  "path": "data/articles/2026/12/2026-12-31--securityweek--403d8f7a98.json"
+}

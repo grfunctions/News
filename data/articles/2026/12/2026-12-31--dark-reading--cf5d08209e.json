@@ -1,0 +1,35 @@
+{
+  "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+  "category": "research",
+  "summary": "An analysis warning organizations against implementing or testing agentic AI security within critical Quote-to-Cash business systems, highlighting the severe risks involved.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "Quote-to-Cash systems handle highly sensitive financial and transactional data.",
+    "Testing agentic AI security on critical business workflows poses immense risk."
+  ],
+  "tags": [
+    "AI Security",
+    "Agentic AI",
+    "Quote-to-Cash"
+  ],
+  "recordType": "article",
+  "id": "ART-CF5D08209E",
+  "sources": [
+    {
+      "sourceId": "dark-reading",
+      "sourceName": "Dark Reading",
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "publishedAt": "2026-12-31T14:30:54Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T14:30:54Z",
+  "lastUpdatedAt": "2026-12-31T15:56:59.837213Z",
+  "path": "data/articles/2026/12/2026-12-31--dark-reading--cf5d08209e.json"
+}

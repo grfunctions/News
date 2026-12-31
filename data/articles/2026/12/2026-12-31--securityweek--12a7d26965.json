@@ -1,0 +1,49 @@
+{
+  "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+  "category": "general",
+  "summary": "This weekly cybersecurity news roundup covers major developments including a new Pentagon cyber strategy, compromised Eclipse Adoptium infrastructure, a $100,000 Starlink bug bounty exploit, a ZeroTier breach, and an AI-enabled cyberattack targeting Orlando Health.",
+  "threatActors": [],
+  "malwareFamilies": [
+    "Artex"
+  ],
+  "affectedOrganizations": [
+    "Eclipse Adoptium",
+    "SpaceX",
+    "ZeroTier",
+    "Cass Information Systems",
+    "Orlando Health",
+    "Anthropic"
+  ],
+  "affectedIndustries": [
+    "Defense",
+    "Healthcare",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "SpaceX patched a critical Starlink terminal flaw within hours of a bug bounty report.",
+    "ZeroTier suffered a breach via a suspected zero-day in its Legacy Central platform.",
+    "Orlando Health experienced a system disruption following an attack utilizing the AI-enabled tool Artex."
+  ],
+  "tags": [
+    "roundup",
+    "data-breach",
+    "ai"
+  ],
+  "recordType": "article",
+  "id": "ART-12A7D26965",
+  "sources": [
+    {
+      "sourceId": "securityweek",
+      "sourceName": "SecurityWeek",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "publishedAt": "2026-12-31T10:47:21Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T10:47:21Z",
+  "lastUpdatedAt": "2026-12-31T15:56:59.836627Z",
+  "path": "data/articles/2026/12/2026-12-31--securityweek--12a7d26965.json"
+}

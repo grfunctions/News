@@ -1,151 +1,304 @@
 {
   "windowHours": 1,
   "timeField": "updated",
-  "generatedAt": "2026-12-31T07:36:16.673500Z",
-  "windowStart": "2026-12-31T06:36:16.673500Z",
-  "windowEnd": "2026-12-31T07:36:16.673500Z",
+  "generatedAt": "2026-12-31T15:56:59.837629Z",
+  "windowStart": "2026-12-31T14:56:59.837629Z",
+  "windowEnd": "2026-12-31T15:56:59.837629Z",
   "counts": {
-    "total": 10,
-    "cves": 5,
-    "articles": 5
+    "total": 22,
+    "cves": 12,
+    "articles": 10
   },
   "cves": [
     {
-      "cveId": "CVE-2026-149118",
-      "title": "Apache ActiveMQ Classic WebSocket RCE Vulnerability",
-      "summary": "A critical flaw in Apache ActiveMQ Classic message broker allows unauthenticated remote code execution on installations that keep a WebSocket connector enabled and reachable, by processing a crafted connection request or HTTP upgrade request that loads attacker-controlled configuration or exploits unsafe reflection.",
-      "severity": "HIGH",
-      "cvssScore": 8.1,
+      "cveId": "CVE-2026-123903",
+      "title": "VMware vCenter Directory Service AI-Assisted Authentication Bypass Flaw",
+      "summary": "Critical-severity authentication bypass vulnerability in the vCenter Directory Service exploited in an AI-assisted attack shortly after patches were rolled out.",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
       "affectedVendors": [
-        "Apache",
-        "Apache Software Foundation"
+        "Broadcom",
+        "VMware"
       ],
       "affectedProducts": [
-        "ActiveMQ Classic"
-      ],
-      "affectedVersions": [
-        "5.14.0 through 5.19.12",
-        "6.0.0 through 6.4.0"
-      ],
-      "patchedVersions": [
-        "5.19.13",
-        "6.4.1"
+        "vCenter"
       ],
       "activelyExploited": true,
-      "pocAvailable": true,
+      "pocAvailable": false,
       "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Upgrade to Apache ActiveMQ Classic version 5.19.13 or 6.4.1, apply the official security updates provided by Apache, disable unneeded WS or WSS connectors, or restrict network access to them.",
+      "attackVector": "Authentication Bypass",
+      "remediation": "Apply official patches provided by VMware/Broadcom.",
       "tags": [
-        "ActiveMQ",
-        "WebSocket",
-        "RCE"
+        "auth-bypass",
+        "ai-assisted-attack"
       ],
       "recordType": "cve",
       "sources": [
         {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-          "publishedAt": "2026-12-28T04:16:20Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-          "publishedAt": "2026-12-31T01:14:13Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-28T04:16:20Z",
-      "lastUpdatedAt": "2026-12-31T07:36:16.670947Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-28T05:49:40.121962Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-31T07:36:16.670947Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-149118.json"
-    },
-    {
-      "cveId": "CVE-2026-34197",
-      "title": "Apache ActiveMQ Jolokia API Bridge Command Execution",
-      "summary": "An improper input validation and code injection vulnerability that enables arbitrary command execution via the Jolokia API bridge in Apache ActiveMQ Classic.",
-      "severity": "HIGH",
-      "cvssScore": 8.8,
-      "affectedVendors": [
-        "Apache Software Foundation"
-      ],
-      "affectedProducts": [
-        "ActiveMQ Classic"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Update Apache ActiveMQ to a patched version.",
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-          "publishedAt": "2026-12-31T01:14:13Z"
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+          "publishedAt": "2026-12-31T10:30:44Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-31T01:14:13Z",
-      "lastUpdatedAt": "2026-12-31T07:36:15.548442Z",
+      "publishedAt": "2026-12-31T10:30:44Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.834830Z",
       "changelog": [
         {
-          "timestamp": "2026-12-31T07:36:15.548442Z",
+          "timestamp": "2026-12-31T15:56:59.834830Z",
+          "action": "created",
+          "summary": "Created from SecurityWeek.",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-123903.json"
+    },
+    {
+      "cveId": "CVE-2026-123890",
+      "title": "VMware vCenter Directory Service Authentication Bypass Flaw",
+      "summary": "Critical-severity authentication bypass vulnerability in the vCenter Directory Service linked to attacks attributed to Chinese threat actor Armory Castle.",
+      "severity": "CRITICAL",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Broadcom",
+        "VMware"
+      ],
+      "affectedProducts": [
+        "vCenter"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": false,
+      "attackVector": "Authentication Bypass",
+      "remediation": "Apply official patches provided by VMware/Broadcom.",
+      "tags": [
+        "auth-bypass"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+          "publishedAt": "2026-12-31T10:30:44Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T10:30:44Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.834606Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T15:56:59.834606Z",
+          "action": "created",
+          "summary": "Created from SecurityWeek.",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-123890.json"
+    },
+    {
+      "cveId": "CVE-2026-159651",
+      "title": "Debian Anacron Local Code-Execution Backdoor Vulnerability",
+      "summary": "A backdoor inserted into Debian's anacron versions 2.3-46 through 2.3-53 (including Debian testing/unstable branches and Ubuntu 26.10) allows a local attacker able to create /tmp content matching a specific SHA-256 hash or leverage configuration parsing and email notification features to run arbitrary code and payloads with root privileges.",
+      "severity": "HIGH",
+      "cvssScore": 7.0,
+      "affectedVendors": [
+        "Debian",
+        "Canonical",
+        "Ubuntu",
+        "Kali Linux"
+      ],
+      "affectedProducts": [
+        "anacron",
+        "Anacron"
+      ],
+      "affectedVersions": [
+        "2.3-46 through 2.3-53",
+        "Debian testing and unstable branches",
+        "Ubuntu 26.10"
+      ],
+      "patchedVersions": [
+        "2.3-53.1"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Local Code Execution / Privilege Escalation",
+      "remediation": "Upgrade affected Anacron packages to version 2.3-53.1 or later, apply released vendor patches, and check systems for signs of compromise.",
+      "tags": [
+        "Supply Chain",
+        "Backdoor",
+        "Privilege Escalation",
+        "Linux",
+        "Anacron",
+        "local-privilege-escalation"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+          "publishedAt": "2026-12-25T05:46:28Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+          "publishedAt": "2026-12-25T15:21:32Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Vodafone data breach exposes banking details of some UK customers",
+          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "publishedAt": "2026-12-27T16:40:59Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+          "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+          "publishedAt": "2026-12-31T10:47:21Z"
+        }
+      ],
+      "sourceCount": 4,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-25T05:46:28Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.833953Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T17:02:13.973Z",
+          "action": "deduplicated",
+          "summary": "Merged 2 independent source reports.",
+          "sourcesAdded": [
+            "The Hacker News",
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-27T18:00:09.287028Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:59.833953Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-159651.json"
+    },
+    {
+      "cveId": "CVE-2026-160591",
+      "title": "Vim Key Codes Set from Modeline Command Execution",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the user due to key codes being improperly set from a modeline, bypassing modelinestrict settings.",
+      "severity": "HIGH",
+      "cvssScore": 8.5,
+      "affectedVendors": [
+        "Vim"
+      ],
+      "affectedProducts": [
+        "Vim",
+        "Vim for terminal"
+      ],
+      "affectedVersions": [
+        "before 9.2.1608"
+      ],
+      "patchedVersions": [
+        "9.2.1608",
+        "9.2.1611"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Update to Vim patch 9.2.1608 or later (9.2.1611 recommended to receive all batch patches), or install a distribution-provided version containing the security fix.",
+      "tags": [
+        "Vim",
+        "Modeline",
+        "RCE",
+        "Remote Code Execution"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "publishedAt": "2026-12-28T03:04:29Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+          "publishedAt": "2026-12-31T08:15:23Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2026-12-31T15:56:58.571926Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T03:45:20.440682Z",
           "action": "created",
           "summary": "Created from The Hacker News.",
           "sourcesAdded": [
             "The Hacker News"
           ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:58.571926Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
         }
       ],
-      "path": "data/cves/2026/CVE-2026-34197.json"
+      "path": "data/cves/2026/CVE-2026-160591.json"
     },
     {
-      "cveId": "CVE-2026-160621",
-      "title": "PaperCut MF Card Number Conversion Script Code Execution",
-      "summary": "PaperCut MF and NG allow arbitrary code execution through card number conversion scripts on installations upgraded from versions prior to 22.1.1 that maintained a legacy setting where retained legacy configuration enables scripts to be executed.",
-      "severity": "HIGH",
-      "cvssScore": 7.5,
+      "cveId": "CVE-2026-160619",
+      "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
+      "summary": "PaperCut NG and MF contain a critical vulnerability involving Java deserialization in device integrations and sensitive file locations, allowing an unauthenticated attacker with network access and a crafted file to execute code with Application Server privileges. This flaw forms part of a chain of vulnerabilities exploited in active zero-day attacks and has been added to the CISA Known Exploited Vulnerabilities catalog.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
       "affectedVendors": [
         "PaperCut"
       ],
       "affectedProducts": [
-        "PaperCut MF",
         "PaperCut NG",
-        "PaperCut NG/MF"
+        "PaperCut MF"
       ],
       "affectedVersions": [
-        "26.x",
-        "25.x",
         "24.x and earlier",
-        "Upgraded from versions earlier than 22.1.1"
+        "25.x",
+        "26.x"
       ],
       "patchedVersions": [
         "26.0.8",
@@ -153,12 +306,15 @@
       ],
       "activelyExploited": true,
       "pocAvailable": true,
-      "cisaKev": false,
+      "cisaKev": true,
       "attackVector": "Remote Code Execution",
-      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible.",
+      "remediation": "Upgrade PaperCut NG and MF to versions 26.0.8 or 25.0.15 as soon as possible, or apply vendor patches and mitigations provided in the CISA KEV catalog instructions.",
       "tags": [
         "PaperCut",
-        "zero-day"
+        "RCE",
+        "Deserialization",
+        "zero-day",
+        "KEV"
       ],
       "recordType": "cve",
       "sources": [
@@ -184,21 +340,28 @@
           "publishedAt": "2026-12-29T20:36:45Z"
         },
         {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        },
+        {
           "sourceId": "the-hacker-news",
           "sourceName": "The Hacker News",
-          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-          "publishedAt": "2026-12-31T01:14:13Z"
+          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-31T08:48:35Z"
         }
       ],
-      "sourceCount": 4,
+      "sourceCount": 5,
       "wasDeduplicated": true,
-      "revision": 4,
+      "revision": 5,
       "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-31T07:36:15.547820Z",
+      "lastUpdatedAt": "2026-12-31T15:56:55.717704Z",
       "changelog": [
         {
-          "timestamp": "2026-12-29T08:09:33.087791Z",
+          "timestamp": "2026-12-29T08:09:33.087559Z",
           "action": "created",
           "summary": "Created from The Hacker News.",
           "sourcesAdded": [
@@ -206,7 +369,7 @@
           ]
         },
         {
-          "timestamp": "2026-12-29T09:43:04.167646Z",
+          "timestamp": "2026-12-29T09:42:59.531810Z",
           "action": "updated",
           "summary": "Updated with 1 new source report(s).",
           "sourcesAdded": [
@@ -214,7 +377,7 @@
           ]
         },
         {
-          "timestamp": "2026-12-29T21:31:20.474072Z",
+          "timestamp": "2026-12-29T21:31:17.429668Z",
           "action": "updated",
           "summary": "Updated with 1 new source report(s).",
           "sourcesAdded": [
@@ -222,7 +385,15 @@
           ]
         },
         {
-          "timestamp": "2026-12-31T07:36:15.547820Z",
+          "timestamp": "2026-12-31T00:16:03.111885Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:55.717704Z",
           "action": "updated",
           "summary": "Updated with 1 new source report(s).",
           "sourcesAdded": [
@@ -230,127 +401,101 @@
           ]
         }
       ],
-      "path": "data/cves/2026/CVE-2026-160621.json"
+      "path": "data/cves/2026/CVE-2026-160619.json"
     },
     {
-      "cveId": "CVE-2026-160778",
-      "title": "HaloPSA Missing Authorization Flaw",
-      "summary": "A critical vulnerability involving missing authorization in the anonymous kbarticle vote endpoint that could be abused to perform privileged actions without authentication.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.2,
+      "cveId": "CVE-2026-160618",
+      "title": "PaperCut MF Arbitrary File Write Vulnerability",
+      "summary": "PaperCut NG and MF fail to properly validate the destination folder supplied with scan jobs submitted through an external API, allowing attackers with privileged access to write files to any writable folder where scan-to-folder is configured.",
+      "severity": "MEDIUM",
+      "cvssScore": 5.9,
       "affectedVendors": [
-        "Halo"
+        "PaperCut"
       ],
       "affectedProducts": [
-        "HaloPSA"
+        "PaperCut MF",
+        "PaperCut NG"
       ],
-      "activelyExploited": false,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Auth Bypass",
-      "remediation": "Apply vendor security updates.",
+      "affectedVersions": [
+        "24.x and earlier",
+        "25.x",
+        "26.x"
+      ],
+      "patchedVersions": [
+        "26.0.8",
+        "25.0.15"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Arbitrary File Write",
+      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible, or apply vendor patches and CISA KEV catalog instructions.",
+      "tags": [
+        "PaperCut",
+        "zero-day",
+        "KEV"
+      ],
       "recordType": "cve",
       "sources": [
         {
           "sourceId": "the-hacker-news",
           "sourceName": "The Hacker News",
-          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-          "publishedAt": "2026-12-31T01:14:13Z"
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "publishedAt": "2026-12-29T16:11:48Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        },
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-31T08:48:35Z"
         }
       ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-31T01:14:13Z",
-      "lastUpdatedAt": "2026-12-31T07:36:10.749990Z",
+      "sourceCount": 6,
+      "wasDeduplicated": true,
+      "revision": 5,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T15:56:51.010967Z",
       "changelog": [
         {
-          "timestamp": "2026-12-31T07:36:10.749990Z",
+          "timestamp": "2026-12-29T08:09:33.088143Z",
           "action": "created",
           "summary": "Created from The Hacker News.",
           "sourcesAdded": [
             "The Hacker News"
           ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160778.json"
-    },
-    {
-      "cveId": "CVE-2026-160777",
-      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution Vulnerability",
-      "summary": "An unauthenticated remote code execution vulnerability chain, dubbed Halo2Shell, exists in HaloPSA. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, create administrator API keys, reset linked Administrator passwords, and abuse anonymous ticket creation and email storage features.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.3,
-      "affectedVendors": [
-        "Halo",
-        "HaloPSA"
-      ],
-      "affectedProducts": [
-        "HaloPSA"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "2.250.115",
-        "2.264.9"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Upgrade to version 2.250.115 (Stable) or 2.264.9 (Beta), apply available self-hosted patches, disable unauthenticated functionality as a precaution, and check for signs of compromise.",
-      "tags": [
-        "Halo2Shell",
-        "RCE",
-        "Zero-Day"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-          "publishedAt": "2026-12-29T10:25:43Z"
         },
         {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "CISO Conversations: James Blake, CISO of CISOs",
-          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-          "publishedAt": "2026-12-29T13:02:30Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-          "publishedAt": "2026-12-29T17:58:28Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-          "publishedAt": "2026-12-31T01:14:13Z"
-        }
-      ],
-      "sourceCount": 4,
-      "wasDeduplicated": true,
-      "revision": 4,
-      "publishedAt": "2026-12-29T10:25:43Z",
-      "lastUpdatedAt": "2026-12-31T07:36:10.749296Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T10:44:16.701408Z",
-          "action": "created",
-          "summary": "Created from SecurityWeek.",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T16:41:12.901857Z",
+          "timestamp": "2026-12-29T09:43:26.151449Z",
           "action": "updated",
           "summary": "Updated with 1 new source report(s).",
           "sourcesAdded": [
@@ -358,15 +503,24 @@
           ]
         },
         {
-          "timestamp": "2026-12-29T18:41:07.933125Z",
+          "timestamp": "2026-12-29T21:31:29.155502Z",
           "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
+          "summary": "Updated with 2 new source report(s).",
           "sourcesAdded": [
-            "SecurityWeek"
+            "The Hacker News",
+            "BleepingComputer"
           ]
         },
         {
-          "timestamp": "2026-12-31T07:36:10.749296Z",
+          "timestamp": "2026-12-31T00:15:57.809125Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:51.010967Z",
           "action": "updated",
           "summary": "Updated with 1 new source report(s).",
           "sourcesAdded": [
@@ -374,231 +528,897 @@
           ]
         }
       ],
-      "path": "data/cves/2026/CVE-2026-160777.json"
-    }
-  ],
-  "articles": [
-    {
-      "title": "Your AI agent just went rogue, and there’s probably no incident plan",
-      "category": "research",
-      "summary": "An HPE survey reveals that while 93% of IT leaders feel confident about catching misbehaving AI systems, only 38% have formal incident-response procedures in place. As enterprises transition from passive AI chatbots to active autonomous agents, the lack of operational controls and runtime safety measures poses serious risks.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "HPE"
-      ],
-      "affectedIndustries": [
-        "Information Technology",
-        "Artificial Intelligence"
-      ],
-      "keyTakeaways": [
-        "Only 38% of surveyed organizations have incident-response procedures ready for rogue AI systems.",
-        "Autonomous AI agents capable of altering data create complex operational and accountability risks compared to static chatbots.",
-        "Proper foundations, including human-in-the-loop validation and strict document verification, are necessary before deploying active AI agents."
-      ],
-      "tags": [
-        "agentic AI",
-        "incident response",
-        "governance",
-        "artificial intelligence"
-      ],
-      "recordType": "article",
-      "id": "ART-D771B12EB9",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "Your AI agent just went rogue, and there’s probably no incident plan",
-          "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/",
-          "publishedAt": "2026-12-31T05:00:21Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-31T05:00:21Z",
-      "lastUpdatedAt": "2026-12-31T07:36:16.673391Z",
-      "path": "data/articles/2026/12/2026-12-31--help-net-security--d771b12eb9.json"
+      "path": "data/cves/2026/CVE-2026-160618.json"
     },
     {
-      "title": "The identity security blind spots attackers are counting on",
-      "category": "research",
-      "summary": "A review of various identity security reports from 2026 highlights major blind spots, including widespread non-human identities, unmonitored repository access tokens, and rising candidate fraud. Organizations continue to struggle with visibility into AI deployments and managing credentials effectively.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Entrust",
-        "TransUnion",
-        "NetFoundry",
-        "Enzoic",
-        "Abnormal AI",
-        "BlueFlag Security",
-        "ClearVector",
-        "Experian",
-        "Secret Double Octopus",
-        "HYPR"
+      "cveId": "CVE-2026-160616",
+      "title": "PaperCut NG/MF Low-Privilege API Configuration Change and Permission Check Bypass",
+      "summary": "An authenticated low-privilege user with API access can modify restricted configuration and integration settings due to a lack of permission checks enforcement in external APIs, removing security controls. This vulnerability has been targeted in the wild and added to the CISA Known Exploited Vulnerabilities catalog.",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "affectedVendors": [
+        "PaperCut"
       ],
-      "affectedIndustries": [
-        "Financial Services",
-        "Cybersecurity",
-        "Information Technology"
+      "affectedProducts": [
+        "PaperCut NG",
+        "PaperCut MF"
       ],
-      "keyTakeaways": [
-        "Non-human identities make up 91% of active production environments, raising severe management challenges.",
-        "99% of repository access tokens never expire, creating prolonged windows of exposure.",
-        "Candidate and HR identity fraud during the onboarding period remains a significant vector for unauthorized internal network access."
+      "affectedVersions": [
+        "24.x and earlier",
+        "25.x",
+        "26.x"
       ],
+      "patchedVersions": [
+        "25.0.15",
+        "26.0.8"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Access Control Bypass",
+      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible, and apply instructions provided in the CISA KEV catalog.",
       "tags": [
-        "identity management",
-        "identity protection",
-        "non-human identities",
-        "fraud"
+        "PaperCut",
+        "zero-day",
+        "KEV"
       ],
-      "recordType": "article",
-      "id": "ART-8897087DA1",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "The identity security blind spots attackers are counting on",
-          "url": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
-          "publishedAt": "2026-12-31T05:30:46Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-31T05:30:46Z",
-      "lastUpdatedAt": "2026-12-31T07:36:16.673255Z",
-      "path": "data/articles/2026/12/2026-12-31--help-net-security--8897087da1.json"
-    },
-    {
-      "title": "Chicane: Open-source deception proxy for AI attackers",
-      "category": "research",
-      "summary": "Manifold Security has released Chicane, an open-source reverse proxy designed to deceive AI attack agents by feeding them fake credentials, decoy APIs, and false confirmations. In lab and live testing, the tool successfully diverted AI agents and reduced successful exploits to zero while tracking attacker IPs and fingerprints.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Manifold Security"
-      ],
-      "affectedIndustries": [
-        "Cybersecurity",
-        "Artificial Intelligence"
-      ],
-      "keyTakeaways": [
-        "Chicane acts as a deception proxy that provides fake API responses, credentials, and confirmation IDs to AI agents.",
-        "Testing showed a significant reduction in successful automated exploits and requests reaching the actual application.",
-        "The open-source tool exports attacker IPs and fingerprints to firewalls for enhanced security defense."
-      ],
-      "tags": [
-        "AI security",
-        "open-source",
-        "deception technology",
-        "reverse proxy"
-      ],
-      "recordType": "article",
-      "id": "ART-7FC7145BFC",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "Chicane: Open-source deception proxy for AI attackers",
-          "url": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
-          "publishedAt": "2026-12-31T06:00:49Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-31T06:00:49Z",
-      "lastUpdatedAt": "2026-12-31T07:36:16.673116Z",
-      "path": "data/articles/2026/12/2026-12-31--help-net-security--7fc7145bfc.json"
-    },
-    {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "category": "breach",
-      "summary": "Zoho disclosed that attackers compromised two employee accounts via social engineering to access and copy customer record information. While credentials and underlying business application data were safe, details such as contact info and subscription invoices may have been exposed.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Zoho"
-      ],
-      "affectedIndustries": [
-        "Software",
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "Two employee accounts compromised via social engineering.",
-        "Customer records including names, subscriptions, and invoices potentially stolen.",
-        "Zoho advises customers to remain vigilant against payment fraud using leaked billing details."
-      ],
-      "tags": [
-        "Data Breach",
-        "Social Engineering",
-        "Zoho"
-      ],
-      "recordType": "article",
-      "id": "ART-04D40AD366",
+      "recordType": "cve",
       "sources": [
         {
           "sourceId": "the-hacker-news",
           "sourceName": "The Hacker News",
-          "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-          "publishedAt": "2026-12-31T01:18:44Z"
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        },
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-31T08:48:35Z"
+        }
+      ],
+      "sourceCount": 5,
+      "wasDeduplicated": true,
+      "revision": 5,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T15:56:46.579914Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087885Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:12.668185Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:22.816231Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T00:15:55.266387Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:46.579914Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160616.json"
+    },
+    {
+      "cveId": "CVE-2026-94182",
+      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "summary": "A weak authentication vulnerability in the Release Station XML-RPC functionality of PaperCut NG and MF could allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application features.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut NG",
+        "PaperCut MF"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Weak Authentication",
+      "remediation": "Apply updates released by PaperCut on December 10, 2026, or follow the mitigation guidance provided in the CISA KEV catalog instructions.",
+      "tags": [
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-31T08:48:35Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:45.586129Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T00:15:50.503396Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:45.586129Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-94182.json"
+    },
+    {
+      "cveId": "CVE-2026-149566",
+      "title": "Broadcom VMware vCenter Authenticated Command Injection",
+      "summary": "An authenticated command injection vulnerability in the sendmail workflow of VMware vCenter could allow attackers with network access and administrative privileges to execute arbitrary commands.",
+      "severity": "HIGH",
+      "cvssScore": 7.2,
+      "affectedVendors": [
+        "Broadcom",
+        "VMware"
+      ],
+      "affectedProducts": [
+        "VMware vCenter",
+        "vCenter",
+        "Cloud Foundation",
+        "vSphere Foundation",
+        "Telco Cloud Platform",
+        "Telco Cloud Infrastructure"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "9.1.2.0100",
+        "9.0.2.0400",
+        "8.0 U3n"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Command Injection",
+      "remediation": "Update vulnerable vCenter deployments to versions 9.1.2.0100, 9.0.2.0400, 8.0 U3n, or apply the appropriate asynchronous patches released by Broadcom.",
+      "tags": [
+        "KEV",
+        "ActiveExploitation",
+        "cisa-kev",
+        "command-injection"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-31T08:48:35Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+          "publishedAt": "2026-12-31T10:30:44Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:40.934360Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T00:15:50.503830Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:40.934360Z",
+          "action": "updated",
+          "summary": "Updated with 2 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News",
+            "SecurityWeek"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-149566.json"
+    },
+    {
+      "cveId": "CVE-2026-13403",
+      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "summary": "A server-side request forgery vulnerability in an unauthenticated PDF generation endpoint of Trellix HX Console could allow an unauthenticated remote attacker to supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution.",
+      "severity": "CRITICAL",
+      "cvssScore": 10.0,
+      "affectedVendors": [
+        "Trellix"
+      ],
+      "affectedProducts": [
+        "HX Console"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Server-Side Request Forgery",
+      "remediation": "Apply vendor patches or updates provided by Trellix as soon as possible.",
+      "tags": [
+        "KEV",
+        "ActiveExploitation"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-31T08:48:35Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:38.350906Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T00:15:50.503111Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:38.350906Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-13403.json"
+    },
+    {
+      "cveId": "CVE-2026-107105",
+      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "An authentication bypass using an alternate path or channel vulnerability in Trellix HX Console could allow an unauthenticated remote attacker with network access to send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "affectedVendors": [
+        "Trellix"
+      ],
+      "affectedProducts": [
+        "HX Console"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Authentication Bypass Using an Alternate Path or Channel",
+      "remediation": "Apply vendor patches or updates provided by Trellix as soon as possible, following CISA KEV catalog instructions.",
+      "tags": [
+        "KEV",
+        "ActiveExploitation"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-31T08:48:35Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:36.605721Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T00:15:50.503697Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:36.605721Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-107105.json"
+    },
+    {
+      "cveId": "CVE-2026-107101",
+      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "summary": "An authentication bypass by spoofing vulnerability in Trellix HX Console could allow an unauthenticated remote attacker to inject a crafted Host header to bypass authentication and gain access to protected information.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "affectedVendors": [
+        "Trellix"
+      ],
+      "affectedProducts": [
+        "HX Console"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Authentication Bypass by Spoofing",
+      "remediation": "Apply updates provided by Trellix as soon as possible.",
+      "tags": [
+        "KEV",
+        "ActiveExploitation"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "publishedAt": "2026-12-31T08:48:35Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:33.659682Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T00:15:50.503555Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:33.659682Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-107101.json"
+    }
+  ],
+  "articles": [
+    {
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "category": "general",
+      "summary": "Industry leaders highlight positive developments in the cybersecurity landscape for 2026, pointing to AI-driven patching gains, enhanced communitywide collaboration, and a heightened public security conversation as key silver linings.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "AI-driven patching gains are improving response timelines.",
+        "Communitywide collaboration is strengthening the security posture across industries.",
+        "Public awareness and conversation around cybersecurity have notably increased."
+      ],
+      "tags": [
+        "Cybersecurity 2026",
+        "AI Patching",
+        "Collaboration"
+      ],
+      "recordType": "article",
+      "id": "ART-8EFBC82D3B",
+      "sources": [
+        {
+          "sourceId": "dark-reading",
+          "sourceName": "Dark Reading",
+          "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+          "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+          "publishedAt": "2026-12-31T14:00:00Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-31T01:18:44Z",
-      "lastUpdatedAt": "2026-12-31T07:36:16.672849Z",
-      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--04d40ad366.json"
+      "publishedAt": "2026-12-31T14:00:00Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.837412Z",
+      "path": "data/articles/2026/12/2026-12-31--dark-reading--8efbc82d3b.json"
     },
     {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "category": "research",
+      "summary": "An analysis warning organizations against implementing or testing agentic AI security within critical Quote-to-Cash business systems, highlighting the severe risks involved.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Quote-to-Cash systems handle highly sensitive financial and transactional data.",
+        "Testing agentic AI security on critical business workflows poses immense risk."
+      ],
+      "tags": [
+        "AI Security",
+        "Agentic AI",
+        "Quote-to-Cash"
+      ],
+      "recordType": "article",
+      "id": "ART-CF5D08209E",
+      "sources": [
+        {
+          "sourceId": "dark-reading",
+          "sourceName": "Dark Reading",
+          "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+          "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+          "publishedAt": "2026-12-31T14:30:54Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T14:30:54Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.837213Z",
+      "path": "data/articles/2026/12/2026-12-31--dark-reading--cf5d08209e.json"
+    },
+    {
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
       "category": "policy",
-      "summary": "U.S. agencies including the NSA, CISA, and NIST have updated their transition guidance, deprecating smaller elliptic curves such as P-256 and Ed25519 earlier than planned due to mathematical discoveries by AI labs. Organizations are urged to immediately mitigate at-risk cryptographic systems like DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography.",
+      "summary": "US government agencies issued an urgent joint statement urging accelerated migration to Post-Quantum Cryptography after AI companies discovered mathematical weaknesses in specific public-key cryptographic systems.",
       "threatActors": [],
       "malwareFamilies": [],
       "affectedOrganizations": [
         "NSA",
         "CISA",
-        "NIST"
+        "NIST",
+        "OpenAI",
+        "Anthropic"
       ],
       "affectedIndustries": [
         "Government",
         "Technology"
       ],
       "keyTakeaways": [
-        "Curves under 384 bits (including P-256 and Ed25519) are deprecated immediately and disallowed for new signatures/key establishment after December 31, 2027.",
-        "DSA, deprecated Diffie-Hellman groups, and pairing-based crypto require immediate mitigation.",
-        "AI laboratory advances accelerated the transition timeline."
+        "AI model discoveries highlighted vulnerabilities in DSA, deprecated Diffie-Hellman groups, and elliptic curve pairing-based cryptography.",
+        "NIST accelerated its deprecation schedule for vulnerable elliptic curve cryptography.",
+        "Organizations are urged to inventory their cryptographic infrastructure and transition to PQC standards."
       ],
       "tags": [
-        "Cryptography",
-        "AI",
-        "NIST",
-        "NSA",
-        "CISA"
+        "cryptography",
+        "ai",
+        "post-quantum",
+        "policy"
       ],
       "recordType": "article",
-      "id": "ART-153918D617",
+      "id": "ART-403D8F7A98",
       "sources": [
         {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-          "publishedAt": "2026-12-31T02:17:50Z"
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+          "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+          "publishedAt": "2026-12-31T08:33:19Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-31T02:17:50Z",
-      "lastUpdatedAt": "2026-12-31T07:36:16.672679Z",
-      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--153918d617.json"
+      "publishedAt": "2026-12-31T08:33:19Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.837022Z",
+      "path": "data/articles/2026/12/2026-12-31--securityweek--403d8f7a98.json"
+    },
+    {
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "category": "breach",
+      "summary": "Business software provider Zoho suffered a data breach after two US-based employees fell victim to social engineering attacks, granting attackers access to customer records, subscriptions, and billing interactions.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Zoho"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Software"
+      ],
+      "keyTakeaways": [
+        "Attackers targeted two customer-facing employees via social engineering to obtain work credentials.",
+        "Exposed data includes customer names, contact info, billing details, and interaction logs.",
+        "Customer login credentials, application data, and credit card numbers were not affected."
+      ],
+      "tags": [
+        "data-breach",
+        "social-engineering",
+        "zoho"
+      ],
+      "recordType": "article",
+      "id": "ART-C312D4386B",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+          "publishedAt": "2026-12-31T10:11:07Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T10:11:07Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.836816Z",
+      "path": "data/articles/2026/12/2026-12-31--securityweek--c312d4386b.json"
+    },
+    {
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "category": "general",
+      "summary": "This weekly cybersecurity news roundup covers major developments including a new Pentagon cyber strategy, compromised Eclipse Adoptium infrastructure, a $100,000 Starlink bug bounty exploit, a ZeroTier breach, and an AI-enabled cyberattack targeting Orlando Health.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "Artex"
+      ],
+      "affectedOrganizations": [
+        "Eclipse Adoptium",
+        "SpaceX",
+        "ZeroTier",
+        "Cass Information Systems",
+        "Orlando Health",
+        "Anthropic"
+      ],
+      "affectedIndustries": [
+        "Defense",
+        "Healthcare",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "SpaceX patched a critical Starlink terminal flaw within hours of a bug bounty report.",
+        "ZeroTier suffered a breach via a suspected zero-day in its Legacy Central platform.",
+        "Orlando Health experienced a system disruption following an attack utilizing the AI-enabled tool Artex."
+      ],
+      "tags": [
+        "roundup",
+        "data-breach",
+        "ai"
+      ],
+      "recordType": "article",
+      "id": "ART-12A7D26965",
+      "sources": [
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+          "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+          "publishedAt": "2026-12-31T10:47:21Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T10:47:21Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.836627Z",
+      "path": "data/articles/2026/12/2026-12-31--securityweek--12a7d26965.json"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "category": "breach",
+      "summary": "Zoho disclosed a data breach after social engineering attacks compromised the work accounts of two employees, granting access to an internal system with customer interaction records. Names, email addresses, phone numbers, and subscription details may have been exposed.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Zoho"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Software"
+      ],
+      "keyTakeaways": [
+        "Two employee accounts compromised via social engineering.",
+        "Customer interaction records, names, and invoices potentially exposed.",
+        "Core application business data, passwords, and payment card numbers were not compromised."
+      ],
+      "tags": [
+        "Data Breach",
+        "Zoho",
+        "Social Engineering"
+      ],
+      "recordType": "article",
+      "id": "ART-016367F8DF",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Zoho confirms data breach after hackers compromise employee accounts",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+          "publishedAt": "2026-12-31T14:45:30Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T14:45:30Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.836409Z",
+      "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--016367f8df.json"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "category": "breach",
+      "summary": "Nearly 9 million email addresses and other personal records from Vail Resorts were leaked after the Inception extortion gang published stolen data. The breach occurred after an unauthorized party accessed a limited portion of the network using compromised SSO credentials.",
+      "threatActors": [
+        "Inception"
+      ],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Vail Resorts"
+      ],
+      "affectedIndustries": [
+        "Hospitality",
+        "Tourism",
+        "Skiing"
+      ],
+      "keyTakeaways": [
+        "8.9 million unique email addresses and personal data exposed.",
+        "Attacked by the Inception extortion group targeting SSO credentials.",
+        "Vail Resorts systems detected unauthorized activity, but data was leaked on an extortion site."
+      ],
+      "tags": [
+        "Data Breach",
+        "Inception",
+        "Vail Resorts",
+        "SSO"
+      ],
+      "recordType": "article",
+      "id": "ART-58BFF2B702",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+          "publishedAt": "2026-12-31T15:49:47Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T15:49:47Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.836209Z",
+      "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--58bff2b702.json"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "category": "general",
+      "summary": "Google is upgrading Android's network stack by introducing hybrid post-quantum key exchange mechanisms to defend against future quantum computing decryption threats. The rollout prioritizes TLS 1.3 key exchange updates and prepares devices for quantum-resistant authentication.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Google"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Mobile Development"
+      ],
+      "keyTakeaways": [
+        "Google is rolling out the X25519MLKEM768 hybrid post-quantum key exchange on supported Android 12+ devices.",
+        "The initiative prepares mobile network stacks for the quantum era and protects against harvest-now, decrypt-later threats.",
+        "App developers are urged to ensure TLS 1.3 compliance and proper handling of multi-packet ClientHello messages."
+      ],
+      "tags": [
+        "Android",
+        "Post-Quantum",
+        "TLS 1.3",
+        "Google",
+        "Cryptography"
+      ],
+      "recordType": "article",
+      "id": "ART-1BBD46D3C8",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+          "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+          "publishedAt": "2026-12-31T08:34:19Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T08:34:19Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.835955Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--1bbd46d3c8.json"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "category": "breach",
+      "summary": "AI company Anthropic successfully blocked a cyberattack similar to recent incidents targeting Google and Mistral. CEO Dario Amodei confirmed that no source code, customer records, or model weights were stolen, while emphasizing plans to significantly increase security investments.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Anthropic",
+        "Google",
+        "Mistral"
+      ],
+      "affectedIndustries": [
+        "Artificial Intelligence",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Anthropic thwarted an attempted breach similar to recent attacks on Google and Mistral.",
+        "No source code or proprietary model weights were compromised.",
+        "Anthropic plans to ramp up security investments despite potential impacts on model development speed."
+      ],
+      "tags": [
+        "Anthropic",
+        "Google",
+        "Mistral",
+        "AI Security",
+        "Data Breach"
+      ],
+      "recordType": "article",
+      "id": "ART-561B229BFE",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+          "publishedAt": "2026-12-31T08:51:31Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T08:51:31Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.835751Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--561b229bfe.json"
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "category": "advisory",
+      "summary": "GitHub temporarily disrupted Actions availability to deploy an immediate fix for a control plane security issue that could have allowed threat actors to compromise CI/CD workflows. The company stated that Actions is now operating normally and a detailed report will be shared later.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "GitHub",
+        "Microsoft"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Software Development"
+      ],
+      "keyTakeaways": [
+        "GitHub Actions experienced reduced availability due to a rapid fix for a control plane flaw.",
+        "No user action was required, and normal operations have resumed.",
+        "A full report is planned to be published by GitHub at a later date."
+      ],
+      "tags": [
+        "GitHub",
+        "Actions",
+        "CI/CD",
+        "Control Plane"
+      ],
+      "recordType": "article",
+      "id": "ART-03D57A6186",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+          "publishedAt": "2026-12-31T11:54:01Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-31T11:54:01Z",
+      "lastUpdatedAt": "2026-12-31T15:56:59.835529Z",
+      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--03d57a6186.json"
     }
   ]
 }

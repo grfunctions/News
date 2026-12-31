@@ -1,0 +1,36 @@
+{
+  "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+  "category": "general",
+  "summary": "Industry leaders highlight positive developments in the cybersecurity landscape for 2026, pointing to AI-driven patching gains, enhanced communitywide collaboration, and a heightened public security conversation as key silver linings.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "AI-driven patching gains are improving response timelines.",
+    "Communitywide collaboration is strengthening the security posture across industries.",
+    "Public awareness and conversation around cybersecurity have notably increased."
+  ],
+  "tags": [
+    "Cybersecurity 2026",
+    "AI Patching",
+    "Collaboration"
+  ],
+  "recordType": "article",
+  "id": "ART-8EFBC82D3B",
+  "sources": [
+    {
+      "sourceId": "dark-reading",
+      "sourceName": "Dark Reading",
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "publishedAt": "2026-12-31T14:00:00Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T14:00:00Z",
+  "lastUpdatedAt": "2026-12-31T15:56:59.837412Z",
+  "path": "data/articles/2026/12/2026-12-31--dark-reading--8efbc82d3b.json"
+}

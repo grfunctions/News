@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-31T07:36:16.673500Z",
+  "generatedAt": "2026-12-31T15:56:59.837629Z",
   "entries": [
     {
       "id": "CVE-2026-93304",
@@ -613,26 +613,6 @@
       "publishedAt": "2026-12-25T12:33:46Z",
       "lastUpdatedAt": "2026-12-27T18:00:09.287562Z",
       "path": "data/cves/2026/CVE-2026-126983.json"
-    },
-    {
-      "id": "CVE-2026-159651",
-      "recordType": "cve",
-      "title": "Debian Anacron Local Code-Execution Backdoor Vulnerability",
-      "severity": "HIGH",
-      "cvssScore": 7.0,
-      "category": null,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "BleepingComputer",
-        "BleepingComputer"
-      ],
-      "sourceCount": 3,
-      "revision": 2,
-      "publishedAt": "2026-12-25T05:46:28Z",
-      "lastUpdatedAt": "2026-12-27T18:00:09.287028Z",
-      "path": "data/cves/2026/CVE-2026-159651.json"
     }
   ]
 }

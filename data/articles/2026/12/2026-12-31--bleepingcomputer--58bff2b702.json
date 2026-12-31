@@ -1,0 +1,45 @@
+{
+  "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+  "category": "breach",
+  "summary": "Nearly 9 million email addresses and other personal records from Vail Resorts were leaked after the Inception extortion gang published stolen data. The breach occurred after an unauthorized party accessed a limited portion of the network using compromised SSO credentials.",
+  "threatActors": [
+    "Inception"
+  ],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Vail Resorts"
+  ],
+  "affectedIndustries": [
+    "Hospitality",
+    "Tourism",
+    "Skiing"
+  ],
+  "keyTakeaways": [
+    "8.9 million unique email addresses and personal data exposed.",
+    "Attacked by the Inception extortion group targeting SSO credentials.",
+    "Vail Resorts systems detected unauthorized activity, but data was leaked on an extortion site."
+  ],
+  "tags": [
+    "Data Breach",
+    "Inception",
+    "Vail Resorts",
+    "SSO"
+  ],
+  "recordType": "article",
+  "id": "ART-58BFF2B702",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "publishedAt": "2026-12-31T15:49:47Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T15:49:47Z",
+  "lastUpdatedAt": "2026-12-31T15:56:59.836209Z",
+  "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--58bff2b702.json"
+}

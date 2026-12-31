@@ -1,0 +1,41 @@
+{
+  "title": "Zoho confirms data breach after hackers compromise employee accounts",
+  "category": "breach",
+  "summary": "Zoho disclosed a data breach after social engineering attacks compromised the work accounts of two employees, granting access to an internal system with customer interaction records. Names, email addresses, phone numbers, and subscription details may have been exposed.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Zoho"
+  ],
+  "affectedIndustries": [
+    "Technology",
+    "Software"
+  ],
+  "keyTakeaways": [
+    "Two employee accounts compromised via social engineering.",
+    "Customer interaction records, names, and invoices potentially exposed.",
+    "Core application business data, passwords, and payment card numbers were not compromised."
+  ],
+  "tags": [
+    "Data Breach",
+    "Zoho",
+    "Social Engineering"
+  ],
+  "recordType": "article",
+  "id": "ART-016367F8DF",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "publishedAt": "2026-12-31T14:45:30Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-31T14:45:30Z",
+  "lastUpdatedAt": "2026-12-31T15:56:59.836409Z",
+  "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--016367f8df.json"
+}
