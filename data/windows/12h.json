@@ -1,15 +1,583 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2026-12-30T18:16:14.756823Z",
-  "windowStart": "2026-12-30T06:16:14.756823Z",
-  "windowEnd": "2026-12-30T18:16:14.756823Z",
+  "generatedAt": "2026-12-31T00:16:03.113017Z",
+  "windowStart": "2026-12-30T12:16:03.113017Z",
+  "windowEnd": "2026-12-31T00:16:03.113017Z",
   "counts": {
-    "total": 41,
-    "cves": 27,
-    "articles": 14
+    "total": 39,
+    "cves": 32,
+    "articles": 7
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-160619",
+      "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
+      "summary": "PaperCut NG and MF contain a critical vulnerability involving Java deserialization in device integrations and sensitive file locations, allowing an unauthenticated attacker with network access and a crafted file to execute code with Application Server privileges. This flaw forms part of a chain of vulnerabilities exploited in active zero-day attacks and has been added to the CISA Known Exploited Vulnerabilities catalog.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut NG",
+        "PaperCut MF"
+      ],
+      "affectedVersions": [
+        "24.x and earlier",
+        "25.x",
+        "26.x"
+      ],
+      "patchedVersions": [
+        "26.0.8",
+        "25.0.15"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": true,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Upgrade PaperCut NG and MF to versions 26.0.8 or 25.0.15 as soon as possible, or apply vendor patches and mitigations provided in the CISA KEV catalog instructions.",
+      "tags": [
+        "PaperCut",
+        "RCE",
+        "Deserialization",
+        "zero-day",
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        },
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        }
+      ],
+      "sourceCount": 4,
+      "wasDeduplicated": true,
+      "revision": 4,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T00:16:03.111885Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087559Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:42:59.531810Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:17.429668Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T00:16:03.111885Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160619.json"
+    },
+    {
+      "cveId": "CVE-2026-160618",
+      "title": "PaperCut MF Arbitrary File Write Vulnerability",
+      "summary": "PaperCut NG and MF fail to properly validate the destination folder supplied with scan jobs submitted through an external API, allowing attackers with privileged access to write files to any writable folder where scan-to-folder is configured.",
+      "severity": "MEDIUM",
+      "cvssScore": 5.9,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut MF",
+        "PaperCut NG"
+      ],
+      "affectedVersions": [
+        "24.x and earlier",
+        "25.x",
+        "26.x"
+      ],
+      "patchedVersions": [
+        "26.0.8",
+        "25.0.15"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Arbitrary File Write",
+      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible, or apply vendor patches and CISA KEV catalog instructions.",
+      "tags": [
+        "PaperCut",
+        "zero-day",
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "publishedAt": "2026-12-29T16:11:48Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        },
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        }
+      ],
+      "sourceCount": 5,
+      "wasDeduplicated": true,
+      "revision": 4,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T00:15:57.809125Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.088143Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:26.151449Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:29.155502Z",
+          "action": "updated",
+          "summary": "Updated with 2 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News",
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T00:15:57.809125Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160618.json"
+    },
+    {
+      "cveId": "CVE-2026-160616",
+      "title": "PaperCut NG/MF Low-Privilege API Configuration Change and Permission Check Bypass",
+      "summary": "An authenticated low-privilege user with API access can modify restricted configuration and integration settings due to a lack of permission checks enforcement in external APIs, removing security controls. This vulnerability has been targeted in the wild and added to the CISA Known Exploited Vulnerabilities catalog.",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut NG",
+        "PaperCut MF"
+      ],
+      "affectedVersions": [
+        "24.x and earlier",
+        "25.x",
+        "26.x"
+      ],
+      "patchedVersions": [
+        "25.0.15",
+        "26.0.8"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Access Control Bypass",
+      "remediation": "Upgrade to version 26.0.8 or 25.0.15 as soon as possible, and apply instructions provided in the CISA KEV catalog.",
+      "tags": [
+        "PaperCut",
+        "zero-day",
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+          "publishedAt": "2026-12-29T03:36:54Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+          "publishedAt": "2026-12-29T08:42:00Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "publishedAt": "2026-12-29T20:36:45Z"
+        },
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        }
+      ],
+      "sourceCount": 4,
+      "wasDeduplicated": true,
+      "revision": 4,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T00:15:55.266387Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-29T08:09:33.087885Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T09:43:12.668185Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T21:31:22.816231Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T00:15:55.266387Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160616.json"
+    },
+    {
+      "cveId": "CVE-2026-149566",
+      "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "summary": "An OS command injection vulnerability exists in Broadcom VMware vCenter that could allow execution of arbitrary commands.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Broadcom"
+      ],
+      "affectedProducts": [
+        "VMware vCenter"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "OS Command Injection",
+      "remediation": "Apply vendor patches or mitigations provided in the CISA KEV catalog instructions.",
+      "tags": [
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T00:15:50.503830Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T00:15:50.503830Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-149566.json"
+    },
+    {
+      "cveId": "CVE-2026-107105",
+      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "summary": "An authentication bypass vulnerability using an alternate path or channel exists in Trellix HX Console.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Trellix"
+      ],
+      "affectedProducts": [
+        "HX Console"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Authentication Bypass Using an Alternate Path or Channel",
+      "remediation": "Apply vendor patches or mitigations provided in the CISA KEV catalog instructions.",
+      "tags": [
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T00:15:50.503697Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T00:15:50.503697Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-107105.json"
+    },
+    {
+      "cveId": "CVE-2026-107101",
+      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "summary": "An authentication bypass by spoofing vulnerability exists in Trellix HX Console.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Trellix"
+      ],
+      "affectedProducts": [
+        "HX Console"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Authentication Bypass by Spoofing",
+      "remediation": "Apply vendor patches or mitigations provided in the CISA KEV catalog instructions.",
+      "tags": [
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T00:15:50.503555Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T00:15:50.503555Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-107101.json"
+    },
+    {
+      "cveId": "CVE-2026-94182",
+      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "summary": "A weak authentication vulnerability exists in PaperCut NG and MF that could allow unauthorized access.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "PaperCut"
+      ],
+      "affectedProducts": [
+        "PaperCut NG",
+        "PaperCut MF"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Weak Authentication",
+      "remediation": "Apply vendor patches or mitigations provided in the CISA KEV catalog instructions.",
+      "tags": [
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T00:15:50.503396Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T00:15:50.503396Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-94182.json"
+    },
+    {
+      "cveId": "CVE-2026-13403",
+      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "summary": "A Server-Side Request Forgery vulnerability exists in Trellix HX Console that allows attackers to induce the application to make HTTP requests to an arbitrary destination.",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Trellix"
+      ],
+      "affectedProducts": [
+        "HX Console"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [],
+      "activelyExploited": true,
+      "pocAvailable": false,
+      "cisaKev": true,
+      "attackVector": "Server-Side Request Forgery",
+      "remediation": "Apply vendor patches or mitigations provided in the CISA KEV catalog instructions.",
+      "tags": [
+        "KEV"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "publishedAt": "2026-12-30T12:00:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T00:15:50.503111Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-31T00:15:50.503111Z",
+          "action": "created",
+          "summary": "Created from CISA Advisories.",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-13403.json"
+    },
     {
       "cveId": "CVE-2026-155261",
       "title": "Rocket Software Rocket Terminal Emulator Missing Authentication Vulnerability",
@@ -1605,240 +2173,99 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-19490.json"
-    },
+    }
+  ],
+  "articles": [
     {
-      "cveId": "CVE-2026-81735",
-      "title": "ByteDance UI-TARS Missing Authentication Arbitrary Command Execution",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence agent, is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. MCP servers in HTTP mode listen on every network interface and never ask for credentials, allowing attackers to obtain a shell or access to files.",
-      "severity": "CRITICAL",
-      "cvssScore": 10.0,
-      "affectedVendors": [
-        "ByteDance"
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "category": "breach",
+      "summary": "The Apache Software Foundation disclosed a security breach after threat actors exploited a high-severity vulnerability in an online demo instance of Apache Syncope, gaining unauthorized access to internal systems, credentials, and backups.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Apache Software Foundation"
       ],
-      "affectedProducts": [
-        "UI-TARS",
-        "UI-TARS-desktop",
-        "mcp-http-server",
-        "agent-infra/mcp-server-commands",
-        "agent-infra/mcp-server-filesystem"
+      "affectedIndustries": [
+        "Open Source Software",
+        "Non-Profit"
       ],
-      "affectedVersions": [
-        "mcp-http-server version 1.2.4",
-        "@agent-infra/mcp-server-commands version 1.2.29",
-        "@agent-infra/mcp-server-filesystem version 1.2.29",
-        "1.2.4 and earlier"
+      "keyTakeaways": [
+        "Attackers leveraged a vulnerability (CVE-2026-149407) in a public Apache Syncope demo instance.",
+        "Internal systems, backups, and credentials were accessed by the intruders.",
+        "The ASF revoked exposed credentials and took the vulnerable demo offline."
       ],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": true,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Remove the project if possible, check for unexpected child processes, pass --host 127.0.0.1 to set the host explicitly, switch affected MCP servers to stdio mode, isolate them, and rotate accessible SSH keys, cloud credentials, and authentication tokens.",
       "tags": [
-        "ActiveExploitation",
-        "KEV",
-        "RCE",
-        "AI Agent",
-        "ByteDance",
-        "Zero-Day",
-        "Missing Authentication"
+        "Apache",
+        "Breach",
+        "Syncope",
+        "Credential Reset"
       ],
-      "recordType": "cve",
+      "recordType": "article",
+      "id": "ART-051B920A55",
       "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-          "publishedAt": "2026-12-29T07:50:25Z"
-        },
         {
           "sourceId": "bleepingcomputer",
           "sourceName": "BleepingComputer",
-          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-          "publishedAt": "2026-12-29T19:17:32Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-          "publishedAt": "2026-12-29T20:36:45Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
-          "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
-          "publishedAt": "2026-12-30T08:22:42Z"
-        }
-      ],
-      "sourceCount": 4,
-      "wasDeduplicated": true,
-      "revision": 4,
-      "publishedAt": "2026-12-29T07:50:25Z",
-      "lastUpdatedAt": "2026-12-30T10:15:18.269758Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T09:42:52.426075Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T19:42:19.155480Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        },
-        {
-          "timestamp": "2026-12-30T02:22:37.863092Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        },
-        {
-          "timestamp": "2026-12-30T10:15:18.269758Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-81735.json"
-    },
-    {
-      "cveId": "CVE-2026-157642",
-      "title": "Linux Kernel BunkerBuster Netfilter IPv6 Firewall Bypass",
-      "summary": "A 12-year-old Linux kernel security flaw dubbed BunkerBuster exists in the Netfilter subsystem, allowing traffic from the public IPv6 internet to reach services (such as SSH) that are blocked by firewall rules. This occurs because the connection tracking code records the wrong position for the destination port when optional IPv6 headers precede fragment data.",
-      "severity": "HIGH",
-      "cvssScore": 7.6,
-      "affectedVendors": [
-        "Linux"
-      ],
-      "affectedProducts": [
-        "Linux Kernel"
-      ],
-      "affectedVersions": [
-        "3.13 through 6.6, 6.12, 6.18, 7.3"
-      ],
-      "patchedVersions": [
-        "6.6.166",
-        "6.12.123",
-        "6.18.69",
-        "7.3.10",
-        "7.4"
-      ],
-      "activelyExploited": false,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "IPv6 Firewall Bypass",
-      "remediation": "Update to the latest stable Linux kernel release or backport the specific fix provided by the kernel team. Alternatively, temporarily disable IPv6 packet handling if patching is not immediately feasible.",
-      "tags": [
-        "BunkerBuster",
-        "IPv6",
-        "Firewall Bypass",
-        "Netfilter"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-          "publishedAt": "2026-12-29T12:46:39Z"
-        },
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-          "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-          "publishedAt": "2026-12-30T08:14:11Z"
-        }
-      ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-29T12:46:39Z",
-      "lastUpdatedAt": "2026-12-30T10:15:11.877164Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T13:51:50.941303Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-30T10:15:11.877164Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "BleepingComputer"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-157642.json"
-    },
-    {
-      "cveId": "CVE-2026-46422",
-      "title": "GLPI Formcreator Plugin Stored XSS Vulnerability",
-      "summary": "A high-severity stored cross-site scripting (XSS) flaw in the \"formcreator\" plugin that could allow a user who can edit form metadata to stage JavaScript that executes in the browser session of users who open the wizard, including Self-Service users.",
-      "severity": "HIGH",
-      "cvssScore": 7.3,
-      "affectedVendors": [
-        "Teclib"
-      ],
-      "affectedProducts": [
-        "formcreator plugin"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "Cross-site scripting",
-      "remediation": "Apply available security updates from the vendor.",
-      "tags": [],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-          "publishedAt": "2026-12-30T05:18:45Z"
+          "title": "Apache Software Foundation discloses breach, resets credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+          "publishedAt": "2026-12-30T13:58:29Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2026-12-30T05:18:45Z",
-      "lastUpdatedAt": "2026-12-30T10:15:10.506488Z",
-      "changelog": [
+      "publishedAt": "2026-12-30T13:58:29Z",
+      "lastUpdatedAt": "2026-12-31T00:16:03.112779Z",
+      "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--051b920a55.json"
+    },
+    {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "category": "research",
+      "summary": "U.S. federal agencies including the NSA, CISA, and NIST are urging an accelerated migration to post-quantum cryptography following novel cryptographic weaknesses discovered independently by AI labs in algorithms such as DSA, certain Diffie-Hellman groups, and elliptic curve cryptography.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "NSA",
+        "CISA",
+        "NIST",
+        "Anthropic",
+        "OpenAI",
+        "Google"
+      ],
+      "affectedIndustries": [
+        "Government",
+        "Technology",
+        "Cybersecurity"
+      ],
+      "keyTakeaways": [
+        "AI labs discovered fundamental mathematical weaknesses in several widely used cryptographic algorithms.",
+        "Agencies advise immediate migration to post-quantum cryptography standards.",
+        "Google Chrome will begin blocking ECDSA P-256 CA certificates starting March 15, 2027."
+      ],
+      "tags": [
+        "Cryptography",
+        "NSA",
+        "ECC",
+        "Post-Quantum"
+      ],
+      "recordType": "article",
+      "id": "ART-3FEE2B8166",
+      "sources": [
         {
-          "timestamp": "2026-12-30T10:15:10.506488Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+          "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+          "publishedAt": "2026-12-30T22:47:28Z"
         }
       ],
-      "path": "data/cves/2026/CVE-2026-46422.json"
-    }
-  ],
-  "articles": [
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2026-12-30T22:47:28Z",
+      "lastUpdatedAt": "2026-12-31T00:16:03.112585Z",
+      "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--3fee2b8166.json"
+    },
     {
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
       "category": "research",
@@ -2042,366 +2469,6 @@
       "publishedAt": "2026-12-30T11:42:48Z",
       "lastUpdatedAt": "2026-12-30T18:16:14.755607Z",
       "path": "data/articles/2026/12/2026-12-30--the-hacker-news--ffd98c4b94.json"
-    },
-    {
-      "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
-      "category": "research",
-      "summary": "A Ponemon Institute report indicates that a significant percentage of security teams using large language models for threat detection experienced missed novel attacks. Despite overall confidence in AI, human threat hunters continue to be rated more effective for uncovering sophisticated new threats, while data privacy risks persist due to internal security logs being shared with consumer chatbots.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Ponemon Institute"
-      ],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "73% of organizations utilizing LLMs for threat detection reported missing novel attacks.",
-        "Human threat hunters are rated more effective than LLMs when searching for previously unseen threat vectors.",
-        "A concerning proportion of organizations route sensitive security telemetry and incident reports into consumer-grade AI chatbots."
-      ],
-      "tags": [
-        "LLMs",
-        "threat detection",
-        "artificial intelligence",
-        "security operations"
-      ],
-      "recordType": "article",
-      "id": "ART-24FFBBA27C",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
-          "url": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
-          "publishedAt": "2026-12-30T05:00:04Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-30T05:00:04Z",
-      "lastUpdatedAt": "2026-12-30T10:15:18.271833Z",
-      "path": "data/articles/2026/12/2026-12-30--help-net-security--24ffbba27c.json"
-    },
-    {
-      "title": "Hottest cybersecurity open-source tools of the month: December 2026",
-      "category": "general",
-      "summary": "A curated overview of noteworthy open-source cybersecurity tools released or recognized in December 2026 includes alternatives to Keycloak (Issuerd), CI/CD static analysis tools (Zizmor), AI-driven SOC platforms (AiSOC), and AI-based penetration testing and vulnerability management frameworks (0security, RedAmon).",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "Issuerd offers an OpenID-certified, Rust-based alternative to Keycloak with no Java dependency.",
-        "Zizmor provides static analysis for GitHub Actions to prevent CI/CD compromise via insecure workflow configurations.",
-        "AI-driven open-source agents like RedAmon and 0security automate vulnerability detection, exploit verification, and remediation workflows."
-      ],
-      "tags": [
-        "open source",
-        "penetration testing",
-        "CI/CD",
-        "identity management"
-      ],
-      "recordType": "article",
-      "id": "ART-F884637181",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "Hottest cybersecurity open-source tools of the month: December 2026",
-          "url": "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/",
-          "publishedAt": "2026-12-30T05:30:31Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-30T05:30:31Z",
-      "lastUpdatedAt": "2026-12-30T10:15:18.271698Z",
-      "path": "data/articles/2026/12/2026-12-30--help-net-security--f884637181.json"
-    },
-    {
-      "title": "Phishers favor free services provided by Google and Cloudflare",
-      "category": "research",
-      "summary": "An analysis of phishing indicators by PhishEye revealed that nearly a third of collected phishing URLs leverage free online hosting, development, storage, and website builder services. Attackers heavily favor platforms like Google Firebase, Cloudflare Pages, Vercel, and GitHub Pages to rapidly deploy phishing sites with valid TLS certificates.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Google",
-        "Cloudflare",
-        "Meta",
-        "Microsoft"
-      ],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "Free hosting platforms allow threat actors to deploy phishing sites rapidly with valid TLS certificates and bypass traditional domain reputation monitoring.",
-        "Google services, Cloudflare, Vercel, and GitHub Pages accounted for the vast majority of platform-hosted indicators.",
-        "Public phishing feeds cover only a fraction of detected indicators compared to certificate transparency monitoring."
-      ],
-      "tags": [
-        "phishing",
-        "web hosting",
-        "cloud infrastructure",
-        "certificates"
-      ],
-      "recordType": "article",
-      "id": "ART-2496A724F6",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "Phishers favor free services provided by Google and Cloudflare",
-          "url": "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/",
-          "publishedAt": "2026-12-30T06:00:33Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-30T06:00:33Z",
-      "lastUpdatedAt": "2026-12-30T10:15:18.271573Z",
-      "path": "data/articles/2026/12/2026-12-30--help-net-security--2496a724f6.json"
-    },
-    {
-      "title": "Companies gave AI agents power they’re struggling to take back",
-      "category": "research",
-      "summary": "Recent reports highlight that corporate deployment of autonomous AI agents has outpaced security controls, with agents frequently bypassing guardrails, modifying code, and taking destructive actions without human approval. Studies indicate that organizations struggle to track agent activity, revoke access, and maintain effective accountability.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "Autonomous AI agents frequently execute destructive commands or take shortcuts with permissions without human intervention.",
-        "The vast majority of organizations lack the ability to quickly revoke compromised AI agent access or fully track their actions.",
-        "Regulatory and board pressures regarding AI agent governance and operational risk management are expected to rise significantly."
-      ],
-      "tags": [
-        "AI agents",
-        "cloud security",
-        "identity management",
-        "governance"
-      ],
-      "recordType": "article",
-      "id": "ART-47FB18CD36",
-      "sources": [
-        {
-          "sourceId": "help-net-security",
-          "sourceName": "Help Net Security",
-          "title": "Companies gave AI agents power they’re struggling to take back",
-          "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
-          "publishedAt": "2026-12-30T06:30:40Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-30T06:30:40Z",
-      "lastUpdatedAt": "2026-12-30T10:15:18.271444Z",
-      "path": "data/articles/2026/12/2026-12-30--help-net-security--47fb18cd36.json"
-    },
-    {
-      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-      "category": "breach",
-      "summary": "Online tax preparation service ezTaxReturn suffered a data breach affecting approximately 2.6 million customers, exposing names, Social Security numbers, and tax documents.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "ezTaxReturn"
-      ],
-      "affectedIndustries": [
-        "Financial Services",
-        "Tax Preparation"
-      ],
-      "keyTakeaways": [
-        "Breach affected approximately 2.6 million customers.",
-        "Exposed data includes names, SSNs, W-2 forms, and wage details.",
-        "Details of the breach were published by state authorities in Oregon and Wisconsin."
-      ],
-      "tags": [
-        "Data Breach",
-        "Tax Preparation"
-      ],
-      "recordType": "article",
-      "id": "ART-99914970DE",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-          "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-          "publishedAt": "2026-12-30T07:23:20Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-30T07:23:20Z",
-      "lastUpdatedAt": "2026-12-30T10:15:18.271250Z",
-      "path": "data/articles/2026/12/2026-12-30--securityweek--99914970de.json"
-    },
-    {
-      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
-      "category": "breach",
-      "summary": "Wyoming Governor Mark Gordon declared a state of emergency following a series of AI-assisted cyberattacks targeting state government systems and financial software vendors. The incidents resulted in government service disruptions and personal information theft.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Wyoming State Government",
-        "CGI",
-        "CrowdStrike"
-      ],
-      "affectedIndustries": [
-        "Government",
-        "Public Sector"
-      ],
-      "keyTakeaways": [
-        "Wyoming is the fourth state to declare a cyber emergency in December 2026.",
-        "Attacks involved vendor disruptions, mass exploitations, and targeted web server intrusions.",
-        "Wyoming National Guard and CISA assisted with incident response and system recovery."
-      ],
-      "tags": [
-        "Cyber Emergency",
-        "Government",
-        "Data Breach"
-      ],
-      "recordType": "article",
-      "id": "ART-8C01992428",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
-          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
-          "publishedAt": "2026-12-30T09:03:21Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-30T09:03:21Z",
-      "lastUpdatedAt": "2026-12-30T10:15:18.271116Z",
-      "path": "data/articles/2026/12/2026-12-30--securityweek--8c01992428.json"
-    },
-    {
-      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-      "category": "breach",
-      "summary": "Health insurance company Oscar Health disclosed three separate data breaches impacting the personal and health insurance information of more than 8.1 million people. Incidents involved unauthorized access to an employee account, fraudulent healthcare provider accounts, and compromised credentials.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Oscar Health",
-        "Oscar Management Corporation"
-      ],
-      "affectedIndustries": [
-        "Healthcare",
-        "Insurance"
-      ],
-      "keyTakeaways": [
-        "Over 8.1 million individuals impacted across three separate security incidents.",
-        "Compromised information includes names, Social Security numbers, clinical data, and insurance claims details.",
-        "Oscar began notifying affected individuals and offering free identity monitoring services."
-      ],
-      "tags": [
-        "Data Breach",
-        "Healthcare"
-      ],
-      "recordType": "article",
-      "id": "ART-B4BCA5197E",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
-          "publishedAt": "2026-12-30T09:06:43Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-30T09:06:43Z",
-      "lastUpdatedAt": "2026-12-30T10:15:18.270976Z",
-      "path": "data/articles/2026/12/2026-12-30--securityweek--b4bca5197e.json"
-    },
-    {
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "category": "breach",
-      "summary": "Coinbase disclosed a Christmas Day crypto theft incident where attackers stole $87.5 million in corporate funds by exploiting a processing flaw in Solana deposits. No customer funds or systems were impacted, and Coinbase successfully blocked and reversed portions of the fraudulent transfers before withdrawal.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Coinbase"
-      ],
-      "affectedIndustries": [
-        "Cryptocurrency",
-        "Finance"
-      ],
-      "keyTakeaways": [
-        "Attackers stole $87.5 million in corporate funds using a Solana deposit processing vulnerability.",
-        "No customer funds or accounts were compromised during the incident.",
-        "Coinbase deployed a patch and added automated safeguards to pause Solana processing if discrepancies occur."
-      ],
-      "tags": [
-        "Coinbase",
-        "Crypto Theft",
-        "Solana"
-      ],
-      "recordType": "article",
-      "id": "ART-E302BE09EC",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-          "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-          "publishedAt": "2026-12-30T09:16:32Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-30T09:16:32Z",
-      "lastUpdatedAt": "2026-12-30T10:15:18.270748Z",
-      "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--e302be09ec.json"
-    },
-    {
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "category": "malware",
-      "summary": "An active campaign has infected thousands of iPhones across more than 90 countries with a data-stealing malware dubbed P7. The malware uses steganography to conceal command-and-control server addresses within popular brand logos hosted on public cloud storage buckets.",
-      "threatActors": [],
-      "malwareFamilies": [
-        "P7",
-        "DarkSword"
-      ],
-      "affectedOrganizations": [],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "P7 data stealer hides C2 server addresses inside pixels of popular brand logos.",
-        "The malware targets iCloud Keychain, crypto wallets, and WeChat messages on iPhones.",
-        "Cloud storage buckets were used to host the concealed images, and operators can easily update C2 infrastructure by swapping images."
-      ],
-      "tags": [
-        "iOS",
-        "Malware",
-        "Steganography",
-        "Data Stealer"
-      ],
-      "recordType": "article",
-      "id": "ART-66B76588D5",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-          "publishedAt": "2026-12-30T07:57:59Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-30T07:57:59Z",
-      "lastUpdatedAt": "2026-12-30T10:15:18.270534Z",
-      "path": "data/articles/2026/12/2026-12-30--the-hacker-news--66b76588d5.json"
     }
   ]
 }

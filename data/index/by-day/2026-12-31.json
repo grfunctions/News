@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T00:16:03.113017Z",
+  "entries": [
+    {
+      "id": "ART-051B920A55",
+      "recordType": "article",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T13:58:29Z",
+      "lastUpdatedAt": "2026-12-31T00:16:03.112779Z",
+      "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--051b920a55.json"
+    },
+    {
+      "id": "ART-3FEE2B8166",
+      "recordType": "article",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T22:47:28Z",
+      "lastUpdatedAt": "2026-12-31T00:16:03.112585Z",
+      "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--3fee2b8166.json"
+    },
+    {
+      "id": "CVE-2026-160619",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
+      "severity": "CRITICAL",
+      "cvssScore": 9.2,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "BleepingComputer",
+        "CISA Advisories"
+      ],
+      "sourceCount": 4,
+      "revision": 4,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T00:16:03.111885Z",
+      "path": "data/cves/2026/CVE-2026-160619.json"
+    },
+    {
+      "id": "CVE-2026-160618",
+      "recordType": "cve",
+      "title": "PaperCut MF Arbitrary File Write Vulnerability",
+      "severity": "MEDIUM",
+      "cvssScore": 5.9,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "The Hacker News",
+        "BleepingComputer",
+        "CISA Advisories"
+      ],
+      "sourceCount": 5,
+      "revision": 4,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T00:15:57.809125Z",
+      "path": "data/cves/2026/CVE-2026-160618.json"
+    },
+    {
+      "id": "CVE-2026-160616",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Low-Privilege API Configuration Change and Permission Check Bypass",
+      "severity": "HIGH",
+      "cvssScore": 7.1,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "The Hacker News",
+        "SecurityWeek",
+        "BleepingComputer",
+        "CISA Advisories"
+      ],
+      "sourceCount": 4,
+      "revision": 4,
+      "publishedAt": "2026-12-29T03:36:54Z",
+      "lastUpdatedAt": "2026-12-31T00:15:55.266387Z",
+      "path": "data/cves/2026/CVE-2026-160616.json"
+    },
+    {
+      "id": "CVE-2026-149566",
+      "recordType": "cve",
+      "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T00:15:50.503830Z",
+      "path": "data/cves/2026/CVE-2026-149566.json"
+    },
+    {
+      "id": "CVE-2026-107105",
+      "recordType": "cve",
+      "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T00:15:50.503697Z",
+      "path": "data/cves/2026/CVE-2026-107105.json"
+    },
+    {
+      "id": "CVE-2026-107101",
+      "recordType": "cve",
+      "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T00:15:50.503555Z",
+      "path": "data/cves/2026/CVE-2026-107101.json"
+    },
+    {
+      "id": "CVE-2026-94182",
+      "recordType": "cve",
+      "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T00:15:50.503396Z",
+      "path": "data/cves/2026/CVE-2026-94182.json"
+    },
+    {
+      "id": "CVE-2026-13403",
+      "recordType": "cve",
+      "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "severity": "UNKNOWN",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "lastUpdatedAt": "2026-12-31T00:15:50.503111Z",
+      "path": "data/cves/2026/CVE-2026-13403.json"
+    }
+  ]
+}

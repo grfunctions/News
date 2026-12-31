@@ -1,0 +1,48 @@
+{
+  "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+  "category": "research",
+  "summary": "U.S. federal agencies including the NSA, CISA, and NIST are urging an accelerated migration to post-quantum cryptography following novel cryptographic weaknesses discovered independently by AI labs in algorithms such as DSA, certain Diffie-Hellman groups, and elliptic curve cryptography.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "NSA",
+    "CISA",
+    "NIST",
+    "Anthropic",
+    "OpenAI",
+    "Google"
+  ],
+  "affectedIndustries": [
+    "Government",
+    "Technology",
+    "Cybersecurity"
+  ],
+  "keyTakeaways": [
+    "AI labs discovered fundamental mathematical weaknesses in several widely used cryptographic algorithms.",
+    "Agencies advise immediate migration to post-quantum cryptography standards.",
+    "Google Chrome will begin blocking ECDSA P-256 CA certificates starting March 15, 2027."
+  ],
+  "tags": [
+    "Cryptography",
+    "NSA",
+    "ECC",
+    "Post-Quantum"
+  ],
+  "recordType": "article",
+  "id": "ART-3FEE2B8166",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "publishedAt": "2026-12-30T22:47:28Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T22:47:28Z",
+  "lastUpdatedAt": "2026-12-31T00:16:03.112585Z",
+  "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--3fee2b8166.json"
+}

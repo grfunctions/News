@@ -1,28 +1,7 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-30T18:16:14.756823Z",
+  "generatedAt": "2026-12-31T00:16:03.113017Z",
   "entries": [
-    {
-      "id": "CVE-2026-160618",
-      "recordType": "cve",
-      "title": "PaperCut MF Arbitrary File Write Vulnerability",
-      "severity": "MEDIUM",
-      "cvssScore": 5.9,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek",
-        "The Hacker News",
-        "BleepingComputer"
-      ],
-      "sourceCount": 4,
-      "revision": 3,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T21:31:29.155502Z",
-      "path": "data/cves/2026/CVE-2026-160618.json"
-    },
     {
       "id": "CVE-2026-150054",
       "recordType": "cve",
@@ -64,26 +43,6 @@
       "path": "data/cves/2026/CVE-2026-160617.json"
     },
     {
-      "id": "CVE-2026-160616",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Low-Privilege API Configuration Change and Permission Check Bypass",
-      "severity": "HIGH",
-      "cvssScore": 7.1,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek",
-        "BleepingComputer"
-      ],
-      "sourceCount": 3,
-      "revision": 3,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T21:31:22.816231Z",
-      "path": "data/cves/2026/CVE-2026-160616.json"
-    },
-    {
       "id": "CVE-2026-160621",
       "recordType": "cve",
       "title": "PaperCut MF Card Number Conversion Script Code Execution",
@@ -122,26 +81,6 @@
       "publishedAt": "2026-12-29T03:36:54Z",
       "lastUpdatedAt": "2026-12-29T21:31:19.261695Z",
       "path": "data/cves/2026/CVE-2026-160620.json"
-    },
-    {
-      "id": "CVE-2026-160619",
-      "recordType": "cve",
-      "title": "PaperCut NG/MF Deserialization of Untrusted Data RCE",
-      "severity": "CRITICAL",
-      "cvssScore": 9.2,
-      "category": null,
-      "activelyExploited": true,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News",
-        "SecurityWeek",
-        "BleepingComputer"
-      ],
-      "sourceCount": 3,
-      "revision": 3,
-      "publishedAt": "2026-12-29T03:36:54Z",
-      "lastUpdatedAt": "2026-12-29T21:31:17.429668Z",
-      "path": "data/cves/2026/CVE-2026-160619.json"
     },
     {
       "id": "ART-E19CCFCF9C",

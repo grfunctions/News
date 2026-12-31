@@ -1,0 +1,42 @@
+{
+  "title": "Apache Software Foundation discloses breach, resets credentials",
+  "category": "breach",
+  "summary": "The Apache Software Foundation disclosed a security breach after threat actors exploited a high-severity vulnerability in an online demo instance of Apache Syncope, gaining unauthorized access to internal systems, credentials, and backups.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Apache Software Foundation"
+  ],
+  "affectedIndustries": [
+    "Open Source Software",
+    "Non-Profit"
+  ],
+  "keyTakeaways": [
+    "Attackers leveraged a vulnerability (CVE-2026-149407) in a public Apache Syncope demo instance.",
+    "Internal systems, backups, and credentials were accessed by the intruders.",
+    "The ASF revoked exposed credentials and took the vulnerable demo offline."
+  ],
+  "tags": [
+    "Apache",
+    "Breach",
+    "Syncope",
+    "Credential Reset"
+  ],
+  "recordType": "article",
+  "id": "ART-051B920A55",
+  "sources": [
+    {
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "publishedAt": "2026-12-30T13:58:29Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2026-12-30T13:58:29Z",
+  "lastUpdatedAt": "2026-12-31T00:16:03.112779Z",
+  "path": "data/articles/2026/12/2026-12-30--bleepingcomputer--051b920a55.json"
+}
