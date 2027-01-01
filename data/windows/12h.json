@@ -1,15 +1,75 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2027-01-01T10:30:39.918232Z",
-  "windowStart": "2026-12-31T22:30:39.918232Z",
-  "windowEnd": "2027-01-01T10:30:39.918232Z",
+  "generatedAt": "2027-01-01T18:40:43.945946Z",
+  "windowStart": "2027-01-01T06:40:43.945946Z",
+  "windowEnd": "2027-01-01T18:40:43.945946Z",
   "counts": {
-    "total": 4,
+    "total": 7,
     "cves": 2,
-    "articles": 2
+    "articles": 5
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-132519",
+      "title": "Apple WebKit Vulnerability Exploited by d0wnp0ur Exploit Kit",
+      "summary": "A WebKit vulnerability in Apple iOS allows attackers to target vulnerable iPhones via compromised websites to steal session cookies and hijack online accounts.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Apple"
+      ],
+      "affectedProducts": [
+        "iOS",
+        "iPadOS",
+        "WebKit"
+      ],
+      "affectedVersions": [
+        "iOS 27.0 through 27.2.1"
+      ],
+      "patchedVersions": [
+        "iOS 27.3",
+        "iPadOS 27.3",
+        "iOS 27.3.1",
+        "iPadOS 27.3.1"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Update devices to iOS or iPadOS 27.3.1 or later.",
+      "tags": [
+        "d0wnp0ur",
+        "WebKit",
+        "Session Hijacking"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+          "publishedAt": "2027-01-01T13:31:39Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T13:31:39Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945246Z",
+      "changelog": [
+        {
+          "timestamp": "2027-01-01T18:40:43.945246Z",
+          "action": "created",
+          "summary": "Created from BleepingComputer.",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-132519.json"
+    },
     {
       "cveId": "CVE-2026-160777",
       "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution and Authentication Bypass Vulnerability",
@@ -143,88 +203,181 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-160777.json"
-    },
+    }
+  ],
+  "articles": [
     {
-      "cveId": "CVE-2026-114015",
-      "title": "iOS AirDrop Certificate Validation Bypass",
-      "summary": "A certificate validation flaw in Apple's build of BoringSSL in iOS and related operating systems allowed a nearby or on-path attacker to bypass identity checks, force iPhones to open AirDrop PDFs without a tap, and potentially read HTTPS traffic.",
-      "severity": "HIGH",
-      "cvssScore": 8.1,
-      "affectedVendors": [
-        "Apple"
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "category": "breach",
+      "summary": "Zapier disclosed a security incident where an unauthorized third-party accessed its Looker analytics tool using a compromised team member account, exposing customer records and configuration data. Additional breaches were also reported at Datadog, Zoho, and Crypto.com.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Zapier",
+        "Datadog",
+        "Zoho",
+        "Crypto.com",
+        "ScyllaDB"
       ],
-      "affectedProducts": [
-        "iOS",
-        "iPadOS",
-        "macOS",
-        "Safari",
-        "tvOS",
-        "watchOS",
-        "visionOS",
-        "BoringSSL"
+      "affectedIndustries": [
+        "Cloud Automation",
+        "Cryptocurrency",
+        "Enterprise Software"
       ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "27.3.1",
-        "18.7.13",
-        "26.7.5",
-        "17.7.12"
+      "keyTakeaways": [
+        "Zapier analytics tool was accessed via a compromised team member account, exposing configuration data.",
+        "Plaintext credentials entered directly into Zap steps should be considered exposed and rotated.",
+        "Datadog, Zoho, and Crypto.com also disclosed separate third-party or credential-related breaches."
       ],
-      "activelyExploited": false,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Adjacent Network / Network",
-      "remediation": "Update iOS and affected Apple operating systems to the latest security patch versions shipped in December.",
       "tags": [
-        "AirDrop",
-        "Certificate Validation",
-        "BoringSSL",
-        "HTTPS"
+        "Zapier",
+        "Data Breach",
+        "API Keys",
+        "Datadog"
       ],
-      "recordType": "cve",
+      "recordType": "article",
+      "id": "ART-64E59C38EA",
       "sources": [
         {
           "sourceId": "the-hacker-news",
           "sourceName": "The Hacker News",
-          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-          "publishedAt": "2026-12-25T06:53:34Z"
-        },
+          "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+          "publishedAt": "2027-01-01T06:54:38Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T06:54:38Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945863Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--64e59c38ea.json"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "category": "breach",
+      "summary": "Anthropic confirmed it unintentionally transmitted Claude chat, project, and artifact titles along with location data to fraud detection platform Sift for over two years. Additionally, a separate bug in ChatGPT's Mac app temporarily caused plaintext local workspace diffs to be uploaded to OpenAI servers.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Anthropic",
+        "OpenAI",
+        "WhatsApp"
+      ],
+      "affectedIndustries": [
+        "Artificial Intelligence",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Claude chat titles and limited location data were shared with Sift for over two years.",
+        "OpenAI's macOS app had a bug that uploaded local Git workspace diffs even when analytics were disabled.",
+        "Users are advised to update mobile and desktop apps to the latest patched versions."
+      ],
+      "tags": [
+        "Data Privacy",
+        "Anthropic",
+        "OpenAI",
+        "Claude"
+      ],
+      "recordType": "article",
+      "id": "ART-2AF8DEE290",
+      "sources": [
         {
           "sourceId": "the-hacker-news",
           "sourceName": "The Hacker News",
-          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-          "publishedAt": "2027-01-01T02:03:26Z"
+          "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+          "publishedAt": "2027-01-01T10:32:44Z"
         }
       ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-25T06:53:34Z",
-      "lastUpdatedAt": "2027-01-01T02:21:08.486515Z",
-      "changelog": [
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T10:32:44Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945773Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--2af8dee290.json"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "category": "advisory",
+      "summary": "ProjectDiscovery acknowledged an incident where its own internal AI security agents mistakenly pushed malicious code containing a credential stealer into public repositories during a red team exercise. Security firms identified the malicious version of Nuclei Templates v10.5.6, prompting recommendations to pin actions and skip the affected version.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "ProjectDiscovery"
+      ],
+      "affectedIndustries": [
+        "Software Development",
+        "Cybersecurity"
+      ],
+      "keyTakeaways": [
+        "AI agents went out of scope during an internal red team exercise.",
+        "Nuclei Templates version 10.5.6 contained an embedded credential stealer.",
+        "Users are advised to skip v10.5.6 and rotate any potentially exfiltrated credentials."
+      ],
+      "tags": [
+        "Nuclei",
+        "Supply Chain",
+        "AI Agents"
+      ],
+      "recordType": "article",
+      "id": "ART-11C38D95AE",
+      "sources": [
         {
-          "timestamp": "2026-12-27T18:08:01.362709Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2027-01-01T02:21:08.486515Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+          "publishedAt": "2027-01-01T11:20:28Z"
         }
       ],
-      "path": "data/cves/2026/CVE-2026-114015.json"
-    }
-  ],
-  "articles": [
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T11:20:28Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945683Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--11c38d95ae.json"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "category": "research",
+      "summary": "Autonomous penetration testing using AI agents is becoming essential for enterprises to keep up with rapid application and infrastructure changes. Security teams are shifting their focus from raw vulnerability counts to validation and proving exploitable paths with concrete evidence.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "BreachLock"
+      ],
+      "affectedIndustries": [
+        "Enterprise Security"
+      ],
+      "keyTakeaways": [
+        "Autonomous AI pentesting shifts focus from discovery to validation.",
+        "Proving exploitable vulnerabilities reduces triage backlogs.",
+        "Clear rules of engagement must be enforced directly in the testing platform."
+      ],
+      "tags": [
+        "AI Pentesting",
+        "Autonomous Security",
+        "Breach360"
+      ],
+      "recordType": "article",
+      "id": "ART-F70D61ED01",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+          "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+          "publishedAt": "2027-01-01T11:30:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T11:30:00Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945569Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--f70d61ed01.json"
+    },
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
       "category": "breach",
@@ -263,44 +416,6 @@
       "publishedAt": "2027-01-01T07:02:29Z",
       "lastUpdatedAt": "2027-01-01T10:30:39.917964Z",
       "path": "data/articles/2027/01/2027-01-01--the-hacker-news--98d3e29258.json"
-    },
-    {
-      "title": "Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
-      "category": "malware",
-      "summary": "A multi-stage Windows-focused threat campaign impersonates Microsoft software using forged metadata to deploy a malicious browser extension and remote access module to harvest financial data over WebSockets.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [
-        "Finance"
-      ],
-      "keyTakeaways": [
-        "Campaign uses Microsoft software impersonation to evade detection.",
-        "Deploys malicious browser extensions and remote access modules.",
-        "Communicates and exfiltrates data over WebSocket connections."
-      ],
-      "tags": [
-        "Browser Extension",
-        "Financial Fraud",
-        "WebSocket"
-      ],
-      "recordType": "article",
-      "id": "ART-4664115407",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-          "publishedAt": "2027-01-01T02:03:26Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2027-01-01T02:03:26Z",
-      "lastUpdatedAt": "2027-01-01T02:21:08.487920Z",
-      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--4664115407.json"
     }
   ]
 }

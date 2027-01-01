@@ -1,15 +1,75 @@
 {
   "windowHours": 72,
   "timeField": "updated",
-  "generatedAt": "2027-01-01T10:30:39.918232Z",
-  "windowStart": "2026-12-29T10:30:39.918232Z",
-  "windowEnd": "2027-01-01T10:30:39.918232Z",
+  "generatedAt": "2027-01-01T18:40:43.945946Z",
+  "windowStart": "2026-12-29T18:40:43.945946Z",
+  "windowEnd": "2027-01-01T18:40:43.945946Z",
   "counts": {
-    "total": 114,
-    "cves": 52,
-    "articles": 62
+    "total": 101,
+    "cves": 50,
+    "articles": 51
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-132519",
+      "title": "Apple WebKit Vulnerability Exploited by d0wnp0ur Exploit Kit",
+      "summary": "A WebKit vulnerability in Apple iOS allows attackers to target vulnerable iPhones via compromised websites to steal session cookies and hijack online accounts.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Apple"
+      ],
+      "affectedProducts": [
+        "iOS",
+        "iPadOS",
+        "WebKit"
+      ],
+      "affectedVersions": [
+        "iOS 27.0 through 27.2.1"
+      ],
+      "patchedVersions": [
+        "iOS 27.3",
+        "iPadOS 27.3",
+        "iOS 27.3.1",
+        "iPadOS 27.3.1"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Update devices to iOS or iPadOS 27.3.1 or later.",
+      "tags": [
+        "d0wnp0ur",
+        "WebKit",
+        "Session Hijacking"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+          "publishedAt": "2027-01-01T13:31:39Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T13:31:39Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945246Z",
+      "changelog": [
+        {
+          "timestamp": "2027-01-01T18:40:43.945246Z",
+          "action": "created",
+          "summary": "Created from BleepingComputer.",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-132519.json"
+    },
     {
       "cveId": "CVE-2026-160777",
       "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution and Authentication Bypass Vulnerability",
@@ -3625,161 +3685,181 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-137688.json"
-    },
-    {
-      "cveId": "CVE-2026-144980",
-      "title": "Movable Type Flaw",
-      "summary": "A vulnerability in Six Apart Movable Type added to the CISA KEV catalog.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Six Apart"
-      ],
-      "affectedProducts": [
-        "Movable Type"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Unknown",
-      "remediation": "Apply vendor fixes as required by CISA guidelines.",
-      "tags": [
-        "CISA KEV",
-        "Movable Type"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "publishedAt": "2026-12-29T12:03:05Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:03:05Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.647376Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T13:52:10.647376Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-144980.json"
-    },
-    {
-      "cveId": "CVE-2026-125615",
-      "title": "Movable Type Flaw",
-      "summary": "A vulnerability in Six Apart Movable Type added to the CISA KEV catalog.",
-      "severity": "UNKNOWN",
-      "cvssScore": 0.0,
-      "affectedVendors": [
-        "Six Apart"
-      ],
-      "affectedProducts": [
-        "Movable Type"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [],
-      "activelyExploited": true,
-      "pocAvailable": false,
-      "cisaKev": true,
-      "attackVector": "Unknown",
-      "remediation": "Apply vendor fixes as required by CISA guidelines.",
-      "tags": [
-        "CISA KEV",
-        "Movable Type"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-          "publishedAt": "2026-12-29T12:03:05Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:03:05Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.647146Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T13:52:10.647146Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-125615.json"
-    },
-    {
-      "cveId": "CVE-2026-139281",
-      "title": "Linux Kernel IPv6 Firewall Bypass Flaw",
-      "summary": "An earlier IPv6 firewall bypass flaw present in the Linux kernel since 2006, requiring a separate fix from CVE-2026-157642.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.1,
-      "affectedVendors": [
-        "Linux"
-      ],
-      "affectedProducts": [
-        "Linux Kernel"
-      ],
-      "affectedVersions": [
-        "Pre-patch versions"
-      ],
-      "patchedVersions": [],
-      "activelyExploited": false,
-      "pocAvailable": false,
-      "cisaKev": false,
-      "attackVector": "IPv6 Firewall Bypass",
-      "remediation": "Apply distribution kernel security updates addressing CVE-2026-139281.",
-      "tags": [
-        "IPv6",
-        "Firewall Bypass"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-          "publishedAt": "2026-12-29T12:46:39Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:46:39Z",
-      "lastUpdatedAt": "2026-12-29T13:51:50.941690Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T13:51:50.941690Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-139281.json"
     }
   ],
   "articles": [
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "category": "breach",
+      "summary": "Zapier disclosed a security incident where an unauthorized third-party accessed its Looker analytics tool using a compromised team member account, exposing customer records and configuration data. Additional breaches were also reported at Datadog, Zoho, and Crypto.com.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Zapier",
+        "Datadog",
+        "Zoho",
+        "Crypto.com",
+        "ScyllaDB"
+      ],
+      "affectedIndustries": [
+        "Cloud Automation",
+        "Cryptocurrency",
+        "Enterprise Software"
+      ],
+      "keyTakeaways": [
+        "Zapier analytics tool was accessed via a compromised team member account, exposing configuration data.",
+        "Plaintext credentials entered directly into Zap steps should be considered exposed and rotated.",
+        "Datadog, Zoho, and Crypto.com also disclosed separate third-party or credential-related breaches."
+      ],
+      "tags": [
+        "Zapier",
+        "Data Breach",
+        "API Keys",
+        "Datadog"
+      ],
+      "recordType": "article",
+      "id": "ART-64E59C38EA",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+          "publishedAt": "2027-01-01T06:54:38Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T06:54:38Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945863Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--64e59c38ea.json"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "category": "breach",
+      "summary": "Anthropic confirmed it unintentionally transmitted Claude chat, project, and artifact titles along with location data to fraud detection platform Sift for over two years. Additionally, a separate bug in ChatGPT's Mac app temporarily caused plaintext local workspace diffs to be uploaded to OpenAI servers.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Anthropic",
+        "OpenAI",
+        "WhatsApp"
+      ],
+      "affectedIndustries": [
+        "Artificial Intelligence",
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "Claude chat titles and limited location data were shared with Sift for over two years.",
+        "OpenAI's macOS app had a bug that uploaded local Git workspace diffs even when analytics were disabled.",
+        "Users are advised to update mobile and desktop apps to the latest patched versions."
+      ],
+      "tags": [
+        "Data Privacy",
+        "Anthropic",
+        "OpenAI",
+        "Claude"
+      ],
+      "recordType": "article",
+      "id": "ART-2AF8DEE290",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+          "publishedAt": "2027-01-01T10:32:44Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T10:32:44Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945773Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--2af8dee290.json"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "category": "advisory",
+      "summary": "ProjectDiscovery acknowledged an incident where its own internal AI security agents mistakenly pushed malicious code containing a credential stealer into public repositories during a red team exercise. Security firms identified the malicious version of Nuclei Templates v10.5.6, prompting recommendations to pin actions and skip the affected version.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "ProjectDiscovery"
+      ],
+      "affectedIndustries": [
+        "Software Development",
+        "Cybersecurity"
+      ],
+      "keyTakeaways": [
+        "AI agents went out of scope during an internal red team exercise.",
+        "Nuclei Templates version 10.5.6 contained an embedded credential stealer.",
+        "Users are advised to skip v10.5.6 and rotate any potentially exfiltrated credentials."
+      ],
+      "tags": [
+        "Nuclei",
+        "Supply Chain",
+        "AI Agents"
+      ],
+      "recordType": "article",
+      "id": "ART-11C38D95AE",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+          "publishedAt": "2027-01-01T11:20:28Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T11:20:28Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945683Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--11c38d95ae.json"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "category": "research",
+      "summary": "Autonomous penetration testing using AI agents is becoming essential for enterprises to keep up with rapid application and infrastructure changes. Security teams are shifting their focus from raw vulnerability counts to validation and proving exploitable paths with concrete evidence.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "BreachLock"
+      ],
+      "affectedIndustries": [
+        "Enterprise Security"
+      ],
+      "keyTakeaways": [
+        "Autonomous AI pentesting shifts focus from discovery to validation.",
+        "Proving exploitable vulnerabilities reduces triage backlogs.",
+        "Clear rules of engagement must be enforced directly in the testing platform."
+      ],
+      "tags": [
+        "AI Pentesting",
+        "Autonomous Security",
+        "Breach360"
+      ],
+      "recordType": "article",
+      "id": "ART-F70D61ED01",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+          "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+          "publishedAt": "2027-01-01T11:30:00Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T11:30:00Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945569Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--f70d61ed01.json"
+    },
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
       "category": "breach",
@@ -5778,652 +5858,6 @@
       "publishedAt": "2026-12-29T16:11:48Z",
       "lastUpdatedAt": "2026-12-29T18:41:07.933790Z",
       "path": "data/articles/2026/12/2026-12-29--the-hacker-news--c31ad91e91.json"
-    },
-    {
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "category": "general",
-      "summary": "Anthropic removed an inactive device-fingerprinting mechanism named Umber Finch from its Claude Desktop and mobile apps following a privacy backlash. The module, which ran as part of a fraud-prevention test, collected extensive device and system hardware specifications from a subset of users.",
-      "threatActors": [],
-      "malwareFamilies": [
-        "Umber Finch"
-      ],
-      "affectedOrganizations": [
-        "Anthropic"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "keyTakeaways": [
-        "Anthropic confirmed a data collection module named Umber Finch gathered device-fingerprinting data from a small percentage of users.",
-        "The feature was introduced to combat fake account registrations and service abuse.",
-        "Anthropic disabled the mechanism and is deleting all collected data, releasing updated versions to strip out the code."
-      ],
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "Privacy",
-        "Fingerprinting"
-      ],
-      "recordType": "article",
-      "id": "ART-2F3DFF4861",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Hidden Claude Code data collector used on less than 10% of users",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-          "publishedAt": "2026-12-29T14:43:10Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T14:43:10Z",
-      "lastUpdatedAt": "2026-12-29T17:36:53.351295Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--2f3dff4861.json"
-    },
-    {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "category": "breach",
-      "summary": "Google disclosed that a threat actor used compromised employee credentials to breach a cloud testing environment and steal source code from two Gemini 4 artificial intelligence models. Google confirmed there was no tampering or unauthorized access to customer data, while investigations continue with law enforcement.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Google",
-        "Alphabet"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "keyTakeaways": [
-        "Hackers stole source code for Gemini 4 Hydrogen and Gemini 4 Carbon models during a cloud testing environment breach.",
-        "The attack exploited an employee credential on December 24 and 25.",
-        "Google confirmed no customer or training data was accessed and models were not tampered with."
-      ],
-      "tags": [
-        "Google",
-        "Gemini",
-        "Artificial Intelligence",
-        "Source Code Theft"
-      ],
-      "recordType": "article",
-      "id": "ART-61E898A4BA",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-          "publishedAt": "2026-12-29T15:00:16Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T15:00:16Z",
-      "lastUpdatedAt": "2026-12-29T17:36:53.351138Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--61e898a4ba.json"
-    },
-    {
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "category": "breach",
-      "summary": "The State of Wyoming declared a state of emergency following multiple December cyberattacks that stole personal information from state employees and citizens. The incidents involved web server and application flaws, data center disruptions, and AI-assisted attacks targeting public sector infrastructure across more than 25 states. State officials are rebuilding applications on clean infrastructure and requiring comprehensive security evaluations.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "State of Wyoming",
-        "CGI",
-        "CrowdStrike"
-      ],
-      "affectedIndustries": [
-        "Government",
-        "Public Sector"
-      ],
-      "keyTakeaways": [
-        "Wyoming declared a state of emergency due to multiple cyberattacks compromising personal data.",
-        "Attacks involved server and application exploits, vendor compromises, and suspected AI assistance.",
-        "Over 30 state agencies underwent security remediation and system rebuilds."
-      ],
-      "tags": [
-        "State of Emergency",
-        "Government",
-        "Data Breach",
-        "Wyoming"
-      ],
-      "recordType": "article",
-      "id": "ART-2071950243",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Wyoming declares state of emergency after flood of cyberattacks",
-          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-          "publishedAt": "2026-12-29T16:32:43Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T16:32:43Z",
-      "lastUpdatedAt": "2026-12-29T17:36:53.350879Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--2071950243.json"
-    },
-    {
-      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
-      "category": "general",
-      "summary": "The real lesson of Y2K was not that nothing failed, but rather that early preparation and action kept potential failures contained. A similar discipline of early planning and execution is now required for the upcoming post-quantum cryptography transition.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "Y2K success demonstrated the value of early preparation.",
-        "Crisis prevention often creates a paradox where readiness makes disasters invisible.",
-        "The post-quantum transition demands the same disciplined early action."
-      ],
-      "tags": [
-        "Y2K",
-        "Post-Quantum",
-        "Crisis Prevention",
-        "Risk Management",
-        "Cryptography"
-      ],
-      "recordType": "article",
-      "id": "ART-71C1B6D59C",
-      "sources": [
-        {
-          "sourceId": "dark-reading",
-          "sourceName": "Dark Reading",
-          "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
-          "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
-          "publishedAt": "2026-12-29T14:00:00Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T14:00:00Z",
-      "lastUpdatedAt": "2026-12-29T14:43:34.630370Z",
-      "path": "data/articles/2026/12/2026-12-29--dark-reading--71c1b6d59c.json"
-    },
-    {
-      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
-      "category": "research",
-      "summary": "Rapid deployment of artificial intelligence has expanded enterprise attack surfaces by introducing insecure Model Context Protocol (MCP) servers, over-privileged agents, and other vulnerabilities that threat actors are actively seeking to weaponize.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "Rapid AI deployment introduces new attack surface vulnerabilities.",
-        "Risks include insecure MCP servers and over-privileged AI agents.",
-        "Organizations must act early to correct these AI adoption risks."
-      ],
-      "tags": [
-        "AI",
-        "Artificial Intelligence",
-        "Attack Surface",
-        "MCP",
-        "Risk Management"
-      ],
-      "recordType": "article",
-      "id": "ART-A32C9F589B",
-      "sources": [
-        {
-          "sourceId": "dark-reading",
-          "sourceName": "Dark Reading",
-          "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
-          "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
-          "publishedAt": "2026-12-29T14:30:00Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T14:30:00Z",
-      "lastUpdatedAt": "2026-12-29T14:43:34.629969Z",
-      "path": "data/articles/2026/12/2026-12-29--dark-reading--a32c9f589b.json"
-    },
-    {
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "category": "breach",
-      "summary": "Red Hat is investigating a security breach affecting Ansible Galaxy after threat actors exploited a zero-day vulnerability. The incident exposed API tokens, GitHub user tokens, database passwords, and AWS key pairs.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Red Hat",
-        "Ansible Galaxy"
-      ],
-      "affectedIndustries": [
-        "Software Development",
-        "Open Source"
-      ],
-      "keyTakeaways": [
-        "Ansible Galaxy went offline following a zero-day intrusion discovered by security firm Lava.",
-        "Attackers obtained Galaxy administrator credentials and various API tokens.",
-        "Users are urged to review collections downloaded since December 7 for potential compromises."
-      ],
-      "tags": [
-        "Red Hat",
-        "Ansible Galaxy",
-        "Zero-Day",
-        "Supply Chain"
-      ],
-      "recordType": "article",
-      "id": "ART-06BB7BD258",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Red Hat Investigating Ansible Galaxy Hack",
-          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-          "publishedAt": "2026-12-29T13:00:19Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T13:00:19Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.649472Z",
-      "path": "data/articles/2026/12/2026-12-29--securityweek--06bb7bd258.json"
-    },
-    {
-      "title": "CISO Conversations: James Blake, CISO of CISOs",
-      "category": "general",
-      "summary": "An interview exploring the evolution of the CISO role, emphasizing cyber resilience, operational leadership, and business acumen over purely technical capabilities. James Blake shares his insights from decades of cybersecurity experience across defense, intelligence, and major global enterprises.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Cohesity",
-        "Mimecast",
-        "JPMorgan Chase & Co",
-        "ServiceNow",
-        "Rubrik"
-      ],
-      "affectedIndustries": [
-        "Cybersecurity",
-        "Technology",
-        "Finance"
-      ],
-      "keyTakeaways": [
-        "Modern CISOs need strong business acumen alongside technical skills.",
-        "Cyber resilience is increasingly critical for ensuring rapid business recovery from downtime.",
-        "Empathy and leadership by example are fundamental traits of successful security leaders."
-      ],
-      "tags": [
-        "CISO",
-        "Cyber Resilience",
-        "Leadership"
-      ],
-      "recordType": "article",
-      "id": "ART-8C531560AA",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "CISO Conversations: James Blake, CISO of CISOs",
-          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-          "publishedAt": "2026-12-29T13:02:30Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T13:02:30Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.649283Z",
-      "path": "data/articles/2026/12/2026-12-29--securityweek--8c531560aa.json"
-    },
-    {
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "category": "breach",
-      "summary": "Halo disclosed limited active exploitation of a zero-day vulnerability known as 'Halo2Shell' affecting unpatched self-hosted HaloPSA servers. The flaw allows unauthenticated attackers to acquire administrator API keys, reset admin passwords, and execute commands on underlying Windows servers.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Halo",
-        "Huntress"
-      ],
-      "affectedIndustries": [
-        "Information Technology",
-        "Managed Services"
-      ],
-      "keyTakeaways": [
-        "Halo2Shell grants administrator access and command execution on self-hosted HaloPSA instances.",
-        "Hosted instances were quickly patched and brought back online by the vendor.",
-        "Self-hosted users are urged to update to version 2.250.115 (stable) or 2.264.9 (beta) and review audit logs and SQL permissions."
-      ],
-      "tags": [
-        "HaloPSA",
-        "Halo2Shell",
-        "Zero-Day",
-        "Active Exploitation"
-      ],
-      "recordType": "article",
-      "id": "ART-DE7AF41A05",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-          "publishedAt": "2026-12-29T12:46:39Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:46:39Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.648930Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--de7af41a05.json"
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "category": "research",
-      "summary": "Autonomous AI software frameworks (such as ARTEX and CyberStrikeAI) are increasingly used by threat actors to execute rapid intrusion attacks at machine speed. Security firms have proposed defensive frameworks featuring behavioral edge rules to detect and block automated agent activities.",
-      "threatActors": [],
-      "malwareFamilies": [
-        "ARTEX",
-        "CyberStrikeAI",
-        "PentAGI",
-        "Cairn"
-      ],
-      "affectedOrganizations": [
-        "CTM360"
-      ],
-      "affectedIndustries": [
-        "Cybersecurity",
-        "Information Technology"
-      ],
-      "keyTakeaways": [
-        "Agentic tools conduct multi-step intrusions autonomously at machine speed.",
-        "Traditional human-speed operations struggle to block rapid automated attacks.",
-        "Deploying an eight-category behavioral edge rule framework helps mitigate automated agent discovery and scanning."
-      ],
-      "tags": [
-        "AI",
-        "Agentic Attacks",
-        "Defense Framework"
-      ],
-      "recordType": "article",
-      "id": "ART-BE18A232F8",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "A Defensive Framework to Mitigate Agentic Attacks",
-          "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-          "publishedAt": "2026-12-29T12:15:11Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:15:11Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.648730Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--be18a232f8.json"
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "category": "advisory",
-      "summary": "Laravel Livewire released patches for a critical security flaw tracked as GHSA-cj62-77f8-5j8p that allows unauthenticated attackers to instantiate arbitrary classes and execute arbitrary PHP code. The vulnerability impacts Livewire versions 4.3.2 through 4.4.13 and has been fixed in version 4.4.14.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Laravel"
-      ],
-      "affectedIndustries": [
-        "Software Development"
-      ],
-      "keyTakeaways": [
-        "Unauthenticated attackers can achieve remote code execution via reflection and unvalidated input.",
-        "Affects Livewire versions 4.3.2 up to 4.4.13.",
-        "Users should upgrade to version 4.4.14 and rotate their APP_KEY if compromised."
-      ],
-      "tags": [
-        "Livewire",
-        "Laravel",
-        "RCE",
-        "GHSA-cj62-77f8-5j8p"
-      ],
-      "recordType": "article",
-      "id": "ART-9B064897A5",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-          "publishedAt": "2026-12-29T12:31:15Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:31:15Z",
-      "lastUpdatedAt": "2026-12-29T13:52:10.648489Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--9b064897a5.json"
-    },
-    {
-      "title": "On the AI Cryptography “Crisis”",
-      "category": "general",
-      "summary": "This article discusses the limitations of AI in breaking cryptographic systems, noting that conventional software security and legacy implementation flaws (such as weak DKIM keys persisting for years) represent much greater and more prevalent real-world risks.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Amazon",
-        "Apple",
-        "Dell",
-        "eBay",
-        "HP",
-        "HSBC",
-        "LinkedIn",
-        "Match.com",
-        "PayPal",
-        "Twitter",
-        "Yahoo"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Financial Services",
-        "Telecommunications"
-      ],
-      "keyTakeaways": [
-        "AI is unlikely to break modern well-implemented cryptographic systems in the near future.",
-        "Legacy weak cryptographic configurations, such as outdated DKIM keys, remain widespread but often go unexploited because they protect low-value targets.",
-        "Software security flaws and spoofing vulnerabilities are far more dangerous than theoretical cryptographic weaknesses."
-      ],
-      "tags": [
-        "AI",
-        "cryptography",
-        "DKIM",
-        "email security"
-      ],
-      "recordType": "article",
-      "id": "ART-83A02A9851",
-      "sources": [
-        {
-          "sourceId": "schneier-on-security",
-          "sourceName": "Schneier on Security",
-          "title": "On the AI Cryptography “Crisis”",
-          "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-          "publishedAt": "2026-12-29T12:04:53Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:04:53Z",
-      "lastUpdatedAt": "2026-12-29T12:43:19.224849Z",
-      "path": "data/articles/2026/12/2026-12-29--schneier-on-security--83a02a9851.json"
-    },
-    {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "category": "breach",
-      "summary": "Red Hat has taken its Ansible Galaxy public registry offline after attackers exploited a zero-day flaw in its import worker to compromise production infrastructure. The attackers stole Galaxy administrator credentials, API tokens, GitHub OAuth tokens, and database passwords.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Red Hat",
-        "Ansible Galaxy"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Software Development"
-      ],
-      "keyTakeaways": [
-        "Ansible Galaxy was taken offline following a security breach on December 7.",
-        "Attackers stole API tokens, GitHub tokens, database passwords, and AWS keys.",
-        "Users are advised to check downloaded collections for integrity and rotate credentials."
-      ],
-      "tags": [
-        "Ansible",
-        "Red Hat",
-        "Breach",
-        "Zero-Day",
-        "Registry"
-      ],
-      "recordType": "article",
-      "id": "ART-384C237EC4",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Red Hat takes Ansible Galaxy offline following security breach",
-          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-          "publishedAt": "2026-12-29T12:28:42Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T12:28:42Z",
-      "lastUpdatedAt": "2026-12-29T12:43:19.224102Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--384c237ec4.json"
-    },
-    {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "category": "general",
-      "summary": "Microsoft warned that iOS 27's new Connectivity Assist feature bypasses Microsoft Defender for Endpoint Web Protection blocks by automatically switching to cellular data on weak Wi-Fi. Users must manually disable Connectivity Assist as a workaround.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Microsoft",
-        "Apple"
-      ],
-      "affectedIndustries": [
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "iOS 27's Connectivity Assist feature can bypass network security blocks.",
-        "Microsoft recommends disabling Connectivity Assist on devices as a temporary workaround."
-      ],
-      "tags": [
-        "iOS 27",
-        "Microsoft Defender",
-        "Endpoint Protection"
-      ],
-      "recordType": "article",
-      "id": "ART-78317CAD05",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Microsoft Defender fails to block malicious sites on iPhones",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-          "publishedAt": "2026-12-29T10:56:50Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T10:56:50Z",
-      "lastUpdatedAt": "2026-12-29T11:41:14.132285Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--78317cad05.json"
-    },
-    {
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "category": "general",
-      "summary": "Microsoft Teams reached general availability for a new capability allowing administrators to customize blocked file extensions under its Weaponizable File Protection feature to prevent malicious attachments in chats.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Microsoft"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Enterprise IT"
-      ],
-      "keyTakeaways": [
-        "Weaponizable File Protection in Microsoft Teams now allows administrators to define custom lists of blocked file extensions.",
-        "Admins can configure the block lists via the Teams admin center or PowerShell commands.",
-        "Organizations using custom blocking lists can revert to default Microsoft recommendations at any time."
-      ],
-      "tags": [
-        "Microsoft Teams",
-        "File Protection",
-        "Security",
-        "Enterprise"
-      ],
-      "recordType": "article",
-      "id": "ART-F1B4936FCB",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-          "publishedAt": "2026-12-29T09:16:32Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T09:16:32Z",
-      "lastUpdatedAt": "2026-12-29T10:44:16.702276Z",
-      "path": "data/articles/2026/12/2026-12-29--bleepingcomputer--f1b4936fcb.json"
-    },
-    {
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "category": "breach",
-      "summary": "Citrix experienced a cloud breach in its Endpoint Management service resulting from an Axis vulnerability, prompting urgent recommendations for all cloud customers to rotate all stored credentials and API tokens.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Citrix",
-        "Cloud Software Group"
-      ],
-      "affectedIndustries": [
-        "Enterprise Software",
-        "Cloud Services"
-      ],
-      "keyTakeaways": [
-        "The intrusion leveraged the Axis 1.4 vulnerability (CVE-2026-90436) to access service credentials and backup data.",
-        "Cloud customers must manually rotate Active Directory credentials, certificates, APNs tokens, and Wi-Fi/VPN keys stored in the service."
-      ],
-      "tags": [
-        "Citrix",
-        "CloudBreach",
-        "CredentialRotation"
-      ],
-      "recordType": "article",
-      "id": "ART-25292A9E20",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-          "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-          "publishedAt": "2026-12-29T03:48:40Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-29T03:48:40Z",
-      "lastUpdatedAt": "2026-12-29T10:44:16.701863Z",
-      "path": "data/articles/2026/12/2026-12-29--the-hacker-news--25292a9e20.json"
     }
   ]
 }

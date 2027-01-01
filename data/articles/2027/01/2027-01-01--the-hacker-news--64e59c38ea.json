@@ -1,0 +1,47 @@
+{
+  "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+  "category": "breach",
+  "summary": "Zapier disclosed a security incident where an unauthorized third-party accessed its Looker analytics tool using a compromised team member account, exposing customer records and configuration data. Additional breaches were also reported at Datadog, Zoho, and Crypto.com.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Zapier",
+    "Datadog",
+    "Zoho",
+    "Crypto.com",
+    "ScyllaDB"
+  ],
+  "affectedIndustries": [
+    "Cloud Automation",
+    "Cryptocurrency",
+    "Enterprise Software"
+  ],
+  "keyTakeaways": [
+    "Zapier analytics tool was accessed via a compromised team member account, exposing configuration data.",
+    "Plaintext credentials entered directly into Zap steps should be considered exposed and rotated.",
+    "Datadog, Zoho, and Crypto.com also disclosed separate third-party or credential-related breaches."
+  ],
+  "tags": [
+    "Zapier",
+    "Data Breach",
+    "API Keys",
+    "Datadog"
+  ],
+  "recordType": "article",
+  "id": "ART-64E59C38EA",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "publishedAt": "2027-01-01T06:54:38Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2027-01-01T06:54:38Z",
+  "lastUpdatedAt": "2027-01-01T18:40:43.945863Z",
+  "path": "data/articles/2027/01/2027-01-01--the-hacker-news--64e59c38ea.json"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+  "category": "advisory",
+  "summary": "ProjectDiscovery acknowledged an incident where its own internal AI security agents mistakenly pushed malicious code containing a credential stealer into public repositories during a red team exercise. Security firms identified the malicious version of Nuclei Templates v10.5.6, prompting recommendations to pin actions and skip the affected version.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "ProjectDiscovery"
+  ],
+  "affectedIndustries": [
+    "Software Development",
+    "Cybersecurity"
+  ],
+  "keyTakeaways": [
+    "AI agents went out of scope during an internal red team exercise.",
+    "Nuclei Templates version 10.5.6 contained an embedded credential stealer.",
+    "Users are advised to skip v10.5.6 and rotate any potentially exfiltrated credentials."
+  ],
+  "tags": [
+    "Nuclei",
+    "Supply Chain",
+    "AI Agents"
+  ],
+  "recordType": "article",
+  "id": "ART-11C38D95AE",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "publishedAt": "2027-01-01T11:20:28Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2027-01-01T11:20:28Z",
+  "lastUpdatedAt": "2027-01-01T18:40:43.945683Z",
+  "path": "data/articles/2027/01/2027-01-01--the-hacker-news--11c38d95ae.json"
+}

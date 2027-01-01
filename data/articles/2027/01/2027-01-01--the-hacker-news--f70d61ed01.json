@@ -1,0 +1,40 @@
+{
+  "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+  "category": "research",
+  "summary": "Autonomous penetration testing using AI agents is becoming essential for enterprises to keep up with rapid application and infrastructure changes. Security teams are shifting their focus from raw vulnerability counts to validation and proving exploitable paths with concrete evidence.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "BreachLock"
+  ],
+  "affectedIndustries": [
+    "Enterprise Security"
+  ],
+  "keyTakeaways": [
+    "Autonomous AI pentesting shifts focus from discovery to validation.",
+    "Proving exploitable vulnerabilities reduces triage backlogs.",
+    "Clear rules of engagement must be enforced directly in the testing platform."
+  ],
+  "tags": [
+    "AI Pentesting",
+    "Autonomous Security",
+    "Breach360"
+  ],
+  "recordType": "article",
+  "id": "ART-F70D61ED01",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "publishedAt": "2027-01-01T11:30:00Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2027-01-01T11:30:00Z",
+  "lastUpdatedAt": "2027-01-01T18:40:43.945569Z",
+  "path": "data/articles/2027/01/2027-01-01--the-hacker-news--f70d61ed01.json"
+}

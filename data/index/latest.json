@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-01T10:30:39.918232Z",
+  "generatedAt": "2027-01-01T18:40:43.945946Z",
   "retentionDays": 30,
   "counts": {
-    "total": 207,
-    "cves": 85,
-    "articles": 122
+    "total": 212,
+    "cves": 86,
+    "articles": 126
   },
   "days": [
     "2027-01-01",
@@ -15,6 +15,96 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-64E59C38EA",
+      "recordType": "article",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2027-01-01T06:54:38Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945863Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--64e59c38ea.json"
+    },
+    {
+      "id": "ART-2AF8DEE290",
+      "recordType": "article",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2027-01-01T10:32:44Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945773Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--2af8dee290.json"
+    },
+    {
+      "id": "ART-11C38D95AE",
+      "recordType": "article",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "severity": null,
+      "cvssScore": null,
+      "category": "advisory",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2027-01-01T11:20:28Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945683Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--11c38d95ae.json"
+    },
+    {
+      "id": "ART-F70D61ED01",
+      "recordType": "article",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "severity": null,
+      "cvssScore": null,
+      "category": "research",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2027-01-01T11:30:00Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945569Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--f70d61ed01.json"
+    },
+    {
+      "id": "CVE-2026-132519",
+      "recordType": "cve",
+      "title": "Apple WebKit Vulnerability Exploited by d0wnp0ur Exploit Kit",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": false,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2027-01-01T13:31:39Z",
+      "lastUpdatedAt": "2027-01-01T18:40:43.945246Z",
+      "path": "data/cves/2026/CVE-2026-132519.json"
+    },
     {
       "id": "ART-98D3E29258",
       "recordType": "article",

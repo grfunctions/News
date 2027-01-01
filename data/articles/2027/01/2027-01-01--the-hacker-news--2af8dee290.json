@@ -1,0 +1,44 @@
+{
+  "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+  "category": "breach",
+  "summary": "Anthropic confirmed it unintentionally transmitted Claude chat, project, and artifact titles along with location data to fraud detection platform Sift for over two years. Additionally, a separate bug in ChatGPT's Mac app temporarily caused plaintext local workspace diffs to be uploaded to OpenAI servers.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Anthropic",
+    "OpenAI",
+    "WhatsApp"
+  ],
+  "affectedIndustries": [
+    "Artificial Intelligence",
+    "Technology"
+  ],
+  "keyTakeaways": [
+    "Claude chat titles and limited location data were shared with Sift for over two years.",
+    "OpenAI's macOS app had a bug that uploaded local Git workspace diffs even when analytics were disabled.",
+    "Users are advised to update mobile and desktop apps to the latest patched versions."
+  ],
+  "tags": [
+    "Data Privacy",
+    "Anthropic",
+    "OpenAI",
+    "Claude"
+  ],
+  "recordType": "article",
+  "id": "ART-2AF8DEE290",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "publishedAt": "2027-01-01T10:32:44Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2027-01-01T10:32:44Z",
+  "lastUpdatedAt": "2027-01-01T18:40:43.945773Z",
+  "path": "data/articles/2027/01/2027-01-01--the-hacker-news--2af8dee290.json"
+}
