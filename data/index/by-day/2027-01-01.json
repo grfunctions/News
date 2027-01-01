@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T02:21:08.488427Z",
+  "entries": [
+    {
+      "id": "ART-4664115407",
+      "recordType": "article",
+      "title": "Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2027-01-01T02:03:26Z",
+      "lastUpdatedAt": "2027-01-01T02:21:08.487920Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--4664115407.json"
+    },
+    {
+      "id": "CVE-2026-114015",
+      "recordType": "cve",
+      "title": "iOS AirDrop Certificate Validation Bypass",
+      "severity": "HIGH",
+      "cvssScore": 8.1,
+      "category": null,
+      "activelyExploited": false,
+      "cisaKev": false,
+      "sourceNames": [
+        "The Hacker News",
+        "The Hacker News"
+      ],
+      "sourceCount": 2,
+      "revision": 2,
+      "publishedAt": "2026-12-25T06:53:34Z",
+      "lastUpdatedAt": "2027-01-01T02:21:08.486515Z",
+      "path": "data/cves/2026/CVE-2026-114015.json"
+    }
+  ]
+}

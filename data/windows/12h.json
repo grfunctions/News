@@ -1,15 +1,94 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2026-12-31T21:40:16.993728Z",
-  "windowStart": "2026-12-31T09:40:16.993728Z",
-  "windowEnd": "2026-12-31T21:40:16.993728Z",
+  "generatedAt": "2027-01-01T02:21:08.488427Z",
+  "windowStart": "2026-12-31T14:21:08.488427Z",
+  "windowEnd": "2027-01-01T02:21:08.488427Z",
   "counts": {
-    "total": 29,
-    "cves": 13,
-    "articles": 16
+    "total": 31,
+    "cves": 14,
+    "articles": 17
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-114015",
+      "title": "iOS AirDrop Certificate Validation Bypass",
+      "summary": "A certificate validation flaw in Apple's build of BoringSSL in iOS and related operating systems allowed a nearby or on-path attacker to bypass identity checks, force iPhones to open AirDrop PDFs without a tap, and potentially read HTTPS traffic.",
+      "severity": "HIGH",
+      "cvssScore": 8.1,
+      "affectedVendors": [
+        "Apple"
+      ],
+      "affectedProducts": [
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "Safari",
+        "tvOS",
+        "watchOS",
+        "visionOS",
+        "BoringSSL"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "27.3.1",
+        "18.7.13",
+        "26.7.5",
+        "17.7.12"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Adjacent Network / Network",
+      "remediation": "Update iOS and affected Apple operating systems to the latest security patch versions shipped in December.",
+      "tags": [
+        "AirDrop",
+        "Certificate Validation",
+        "BoringSSL",
+        "HTTPS"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+          "publishedAt": "2026-12-25T06:53:34Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+          "publishedAt": "2027-01-01T02:03:26Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-25T06:53:34Z",
+      "lastUpdatedAt": "2027-01-01T02:21:08.486515Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.362709Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2027-01-01T02:21:08.486515Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-114015.json"
+    },
     {
       "cveId": "CVE-2026-160777",
       "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution and Authentication Bypass Vulnerability",
@@ -1114,6 +1193,44 @@
     }
   ],
   "articles": [
+    {
+      "title": "Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "category": "malware",
+      "summary": "A multi-stage Windows-focused threat campaign impersonates Microsoft software using forged metadata to deploy a malicious browser extension and remote access module to harvest financial data over WebSockets.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [
+        "Finance"
+      ],
+      "keyTakeaways": [
+        "Campaign uses Microsoft software impersonation to evade detection.",
+        "Deploys malicious browser extensions and remote access modules.",
+        "Communicates and exfiltrates data over WebSocket connections."
+      ],
+      "tags": [
+        "Browser Extension",
+        "Financial Fraud",
+        "WebSocket"
+      ],
+      "recordType": "article",
+      "id": "ART-4664115407",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+          "publishedAt": "2027-01-01T02:03:26Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T02:03:26Z",
+      "lastUpdatedAt": "2027-01-01T02:21:08.487920Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--4664115407.json"
+    },
     {
       "title": "Dutch Court Bans Meta Smart Glasses",
       "category": "policy",

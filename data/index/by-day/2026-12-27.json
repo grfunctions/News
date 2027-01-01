@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-31T21:40:16.993728Z",
+  "generatedAt": "2027-01-01T02:21:08.488427Z",
   "entries": [
     {
       "id": "CVE-2026-93304",
@@ -253,24 +253,6 @@
       "publishedAt": "2026-12-25T15:53:47Z",
       "lastUpdatedAt": "2026-12-27T18:08:01.363004Z",
       "path": "data/cves/2021/CVE-2021-21311.json"
-    },
-    {
-      "id": "CVE-2026-114015",
-      "recordType": "cve",
-      "title": "iOS AirDrop Certificate Validation Bypass",
-      "severity": "HIGH",
-      "cvssScore": 8.1,
-      "category": null,
-      "activelyExploited": false,
-      "cisaKev": false,
-      "sourceNames": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "revision": 1,
-      "publishedAt": "2026-12-25T06:53:34Z",
-      "lastUpdatedAt": "2026-12-27T18:08:01.362709Z",
-      "path": "data/cves/2026/CVE-2026-114015.json"
     },
     {
       "id": "ART-F3A6A4F5A1",

@@ -1,0 +1,38 @@
+{
+  "title": "Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+  "category": "malware",
+  "summary": "A multi-stage Windows-focused threat campaign impersonates Microsoft software using forged metadata to deploy a malicious browser extension and remote access module to harvest financial data over WebSockets.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [
+    "Finance"
+  ],
+  "keyTakeaways": [
+    "Campaign uses Microsoft software impersonation to evade detection.",
+    "Deploys malicious browser extensions and remote access modules.",
+    "Communicates and exfiltrates data over WebSocket connections."
+  ],
+  "tags": [
+    "Browser Extension",
+    "Financial Fraud",
+    "WebSocket"
+  ],
+  "recordType": "article",
+  "id": "ART-4664115407",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "publishedAt": "2027-01-01T02:03:26Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2027-01-01T02:03:26Z",
+  "lastUpdatedAt": "2027-01-01T02:21:08.487920Z",
+  "path": "data/articles/2027/01/2027-01-01--the-hacker-news--4664115407.json"
+}

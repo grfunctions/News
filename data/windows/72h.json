@@ -1,15 +1,94 @@
 {
   "windowHours": 72,
   "timeField": "updated",
-  "generatedAt": "2026-12-31T21:40:16.993728Z",
-  "windowStart": "2026-12-28T21:40:16.993728Z",
-  "windowEnd": "2026-12-31T21:40:16.993728Z",
+  "generatedAt": "2027-01-01T02:21:08.488427Z",
+  "windowStart": "2026-12-29T02:21:08.488427Z",
+  "windowEnd": "2027-01-01T02:21:08.488427Z",
   "counts": {
-    "total": 136,
-    "cves": 60,
-    "articles": 76
+    "total": 135,
+    "cves": 61,
+    "articles": 74
   },
   "cves": [
+    {
+      "cveId": "CVE-2026-114015",
+      "title": "iOS AirDrop Certificate Validation Bypass",
+      "summary": "A certificate validation flaw in Apple's build of BoringSSL in iOS and related operating systems allowed a nearby or on-path attacker to bypass identity checks, force iPhones to open AirDrop PDFs without a tap, and potentially read HTTPS traffic.",
+      "severity": "HIGH",
+      "cvssScore": 8.1,
+      "affectedVendors": [
+        "Apple"
+      ],
+      "affectedProducts": [
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "Safari",
+        "tvOS",
+        "watchOS",
+        "visionOS",
+        "BoringSSL"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "27.3.1",
+        "18.7.13",
+        "26.7.5",
+        "17.7.12"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Adjacent Network / Network",
+      "remediation": "Update iOS and affected Apple operating systems to the latest security patch versions shipped in December.",
+      "tags": [
+        "AirDrop",
+        "Certificate Validation",
+        "BoringSSL",
+        "HTTPS"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+          "publishedAt": "2026-12-25T06:53:34Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+          "publishedAt": "2027-01-01T02:03:26Z"
+        }
+      ],
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
+      "publishedAt": "2026-12-25T06:53:34Z",
+      "lastUpdatedAt": "2027-01-01T02:21:08.486515Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-27T18:08:01.362709Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2027-01-01T02:21:08.486515Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-114015.json"
+    },
     {
       "cveId": "CVE-2026-160777",
       "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution and Authentication Bypass Vulnerability",
@@ -4242,6 +4321,44 @@
   ],
   "articles": [
     {
+      "title": "Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+      "category": "malware",
+      "summary": "A multi-stage Windows-focused threat campaign impersonates Microsoft software using forged metadata to deploy a malicious browser extension and remote access module to harvest financial data over WebSockets.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [
+        "Finance"
+      ],
+      "keyTakeaways": [
+        "Campaign uses Microsoft software impersonation to evade detection.",
+        "Deploys malicious browser extensions and remote access modules.",
+        "Communicates and exfiltrates data over WebSocket connections."
+      ],
+      "tags": [
+        "Browser Extension",
+        "Financial Fraud",
+        "WebSocket"
+      ],
+      "recordType": "article",
+      "id": "ART-4664115407",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+          "publishedAt": "2027-01-01T02:03:26Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T02:03:26Z",
+      "lastUpdatedAt": "2027-01-01T02:21:08.487920Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--4664115407.json"
+    },
+    {
       "title": "Dutch Court Bans Meta Smart Glasses",
       "category": "policy",
       "summary": "A Dutch court has banned Meta's smart glasses in the Netherlands due to privacy violations, imposing significant daily penalties for non-compliance. The ruling addresses growing concerns over always-recording wearable technology and its impact on public privacy.",
@@ -7375,124 +7492,6 @@
       "publishedAt": "2026-12-29T05:30:17Z",
       "lastUpdatedAt": "2026-12-29T05:45:29.704090Z",
       "path": "data/articles/2026/12/2026-12-29--help-net-security--47fab5a7f7.json"
-    },
-    {
-      "title": "A Tour of Hacktivism in the United States",
-      "category": "general",
-      "summary": "This Dark Reading Confidential episode provides an overview of hacktivism within the United States. Threat landscape experts discuss what constitutes hacktivism and identify the organizations and individuals who need to pay attention to these trends.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "Explores the modern landscape of hacktivism in the US.",
-        "Clarifies definitions and distinctions of what is and is not hacktivism.",
-        "Analyzes who needs to care about hacktivists and their operations."
-      ],
-      "tags": [
-        "Hacktivism",
-        "Threat Intelligence",
-        "Podcast"
-      ],
-      "recordType": "article",
-      "id": "ART-E7B7152FC3",
-      "sources": [
-        {
-          "sourceId": "dark-reading",
-          "sourceName": "Dark Reading",
-          "title": "A Tour of Hacktivism in the United States",
-          "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
-          "publishedAt": "2026-12-28T14:30:00Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T14:30:00Z",
-      "lastUpdatedAt": "2026-12-28T23:30:17.826002Z",
-      "path": "data/articles/2026/12/2026-12-28--dark-reading--e7b7152fc3.json"
-    },
-    {
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "category": "breach",
-      "summary": "Japan's Digital Agency disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of around 300,000 people including national ID numbers for about 9,000. Multiple online government services were taken offline as a result of the incident discovered on December 19.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Japan's Digital Agency"
-      ],
-      "affectedIndustries": [
-        "Government"
-      ],
-      "keyTakeaways": [
-        "Unauthorized access to My Number Portal exposed data for about 300,000 people.",
-        "Multiple government services, including passport applications and pension procedures, were suspended.",
-        "Authorities warned that leaked data could potentially be used in phishing and impersonation attacks."
-      ],
-      "tags": [
-        "Data Breach",
-        "Government",
-        "Japan",
-        "IT Outage"
-      ],
-      "recordType": "article",
-      "id": "ART-60CC62FE11",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Japan suspends some online services after My Number Portal breach",
-          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-          "publishedAt": "2026-12-28T22:51:08Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T22:51:08Z",
-      "lastUpdatedAt": "2026-12-28T23:30:17.825584Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--60cc62fe11.json"
-    },
-    {
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "category": "breach",
-      "summary": "Blackboard took its Learning Management System (LMS) offline following a security breach impacting customer environments due to an SSO configuration issue. The company rotated compromised credentials and began restoring services while notifying affected institutions.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Blackboard"
-      ],
-      "affectedIndustries": [
-        "Education"
-      ],
-      "keyTakeaways": [
-        "Single sign-on configuration issue led to unauthorized access in limited customer LMS environments.",
-        "Services were taken down proactively on December 26 to investigate and harden systems.",
-        "Users are advised to enforce multi-factor authentication and check identity provider settings."
-      ],
-      "tags": [
-        "Blackboard",
-        "LMS",
-        "Data Breach",
-        "SSO"
-      ],
-      "recordType": "article",
-      "id": "ART-FE0500F066",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Blackboard confirms security breach behind global LMS outage",
-          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-          "publishedAt": "2026-12-28T21:37:41Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-28T21:37:41Z",
-      "lastUpdatedAt": "2026-12-28T22:28:55.771362Z",
-      "path": "data/articles/2026/12/2026-12-28--bleepingcomputer--fe0500f066.json"
     }
   ]
 }
