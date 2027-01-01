@@ -1,7 +1,48 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T02:21:08.488427Z",
+  "generatedAt": "2027-01-01T10:30:39.918232Z",
   "entries": [
+    {
+      "id": "ART-98D3E29258",
+      "recordType": "article",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2027-01-01T07:02:29Z",
+      "lastUpdatedAt": "2027-01-01T10:30:39.917964Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--98d3e29258.json"
+    },
+    {
+      "id": "CVE-2026-160777",
+      "recordType": "cve",
+      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution and Authentication Bypass Vulnerability",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
+      "category": null,
+      "activelyExploited": true,
+      "cisaKev": true,
+      "sourceNames": [
+        "SecurityWeek",
+        "SecurityWeek",
+        "SecurityWeek",
+        "The Hacker News",
+        "CISA Advisories",
+        "The Hacker News"
+      ],
+      "sourceCount": 6,
+      "revision": 6,
+      "publishedAt": "2026-12-29T10:25:43Z",
+      "lastUpdatedAt": "2027-01-01T10:30:39.917313Z",
+      "path": "data/cves/2026/CVE-2026-160777.json"
+    },
     {
       "id": "ART-4664115407",
       "recordType": "article",

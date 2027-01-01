@@ -1,9 +1,9 @@
 {
   "windowHours": 3,
   "timeField": "updated",
-  "generatedAt": "2027-01-01T02:21:08.488427Z",
-  "windowStart": "2026-12-31T23:21:08.488427Z",
-  "windowEnd": "2027-01-01T02:21:08.488427Z",
+  "generatedAt": "2027-01-01T10:30:39.918232Z",
+  "windowStart": "2027-01-01T07:30:39.918232Z",
+  "windowEnd": "2027-01-01T10:30:39.918232Z",
   "counts": {
     "total": 2,
     "cves": 1,
@@ -11,75 +11,130 @@
   },
   "cves": [
     {
-      "cveId": "CVE-2026-114015",
-      "title": "iOS AirDrop Certificate Validation Bypass",
-      "summary": "A certificate validation flaw in Apple's build of BoringSSL in iOS and related operating systems allowed a nearby or on-path attacker to bypass identity checks, force iPhones to open AirDrop PDFs without a tap, and potentially read HTTPS traffic.",
-      "severity": "HIGH",
-      "cvssScore": 8.1,
+      "cveId": "CVE-2026-160777",
+      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution and Authentication Bypass Vulnerability",
+      "summary": "An unauthenticated remote code execution vulnerability chain, dubbed Halo2Shell, exists in HaloPSA, involving an authentication bypass using an alternate path or channel in the /api/Tickets endpoint. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, create administrator API keys, reset linked Administrator passwords, execute attacker-controlled SQL operations, and abuse anonymous ticket creation and email storage features. The vulnerability is actively exploited in the wild and included in CISA KEV.",
+      "severity": "CRITICAL",
+      "cvssScore": 9.3,
       "affectedVendors": [
-        "Apple"
+        "Halo",
+        "HaloPSA",
+        "Halo Service Solutions"
       ],
       "affectedProducts": [
-        "iOS",
-        "iPadOS",
-        "macOS",
-        "Safari",
-        "tvOS",
-        "watchOS",
-        "visionOS",
-        "BoringSSL"
+        "HaloPSA"
       ],
       "affectedVersions": [],
       "patchedVersions": [
-        "27.3.1",
-        "18.7.13",
-        "26.7.5",
-        "17.7.12"
+        "2.250.115",
+        "2.264.9"
       ],
-      "activelyExploited": false,
+      "activelyExploited": true,
       "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Adjacent Network / Network",
-      "remediation": "Update iOS and affected Apple operating systems to the latest security patch versions shipped in December.",
+      "cisaKev": true,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Upgrade to version 2.250.115 (Stable) or 2.264.9 (Beta), apply available self-hosted patches, take self-hosted instances offline during patching, disable unauthenticated functionality as a precaution, enforce SSO or MFA, check for signs of compromise, and follow CISA KEV guidance.",
       "tags": [
-        "AirDrop",
-        "Certificate Validation",
-        "BoringSSL",
-        "HTTPS"
+        "Halo2Shell",
+        "RCE",
+        "Zero-Day",
+        "KEV",
+        "Authentication Bypass",
+        "SQL Injection"
       ],
       "recordType": "cve",
       "sources": [
         {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-          "publishedAt": "2026-12-25T06:53:34Z"
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+          "publishedAt": "2026-12-29T10:25:43Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "CISO Conversations: James Blake, CISO of CISOs",
+          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+          "publishedAt": "2026-12-29T13:02:30Z"
+        },
+        {
+          "sourceId": "securityweek",
+          "sourceName": "SecurityWeek",
+          "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+          "publishedAt": "2026-12-29T17:58:28Z"
         },
         {
           "sourceId": "the-hacker-news",
           "sourceName": "The Hacker News",
-          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-          "publishedAt": "2027-01-01T02:03:26Z"
+          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+          "publishedAt": "2026-12-31T01:14:13Z"
+        },
+        {
+          "sourceId": "cisa-advisories",
+          "sourceName": "CISA Advisories",
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "publishedAt": "2026-12-31T12:00:00Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+          "publishedAt": "2027-01-01T05:47:13Z"
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 6,
       "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-25T06:53:34Z",
-      "lastUpdatedAt": "2027-01-01T02:21:08.486515Z",
+      "revision": 6,
+      "publishedAt": "2026-12-29T10:25:43Z",
+      "lastUpdatedAt": "2027-01-01T10:30:39.917313Z",
       "changelog": [
         {
-          "timestamp": "2026-12-27T18:08:01.362709Z",
+          "timestamp": "2026-12-29T10:44:16.701408Z",
           "action": "created",
-          "summary": "Created from The Hacker News.",
+          "summary": "Created from SecurityWeek.",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T16:41:12.901857Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-29T18:41:07.933125Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "SecurityWeek"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T07:36:10.749296Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
           "sourcesAdded": [
             "The Hacker News"
           ]
         },
         {
-          "timestamp": "2027-01-01T02:21:08.486515Z",
+          "timestamp": "2026-12-31T21:40:16.992175Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "CISA Advisories"
+          ]
+        },
+        {
+          "timestamp": "2027-01-01T10:30:39.917313Z",
           "action": "updated",
           "summary": "Updated with 1 new source report(s).",
           "sourcesAdded": [
@@ -87,47 +142,48 @@
           ]
         }
       ],
-      "path": "data/cves/2026/CVE-2026-114015.json"
+      "path": "data/cves/2026/CVE-2026-160777.json"
     }
   ],
   "articles": [
     {
-      "title": "Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
-      "category": "malware",
-      "summary": "A multi-stage Windows-focused threat campaign impersonates Microsoft software using forged metadata to deploy a malicious browser extension and remote access module to harvest financial data over WebSockets.",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "category": "breach",
+      "summary": "Foxit disclosed a coordinated cyber attack targeting its systems, including the Foxit Admin Console, where attackers exploited a cross-tenant authorization vulnerability. Unauthorized actors accessed customer integration settings and credentials, carrying out mass malicious sign-ins to Microsoft Entra ID applications via client secrets. Foxit released an emergency hotfix and urged users to check audit logs, revoke app registration client secrets, and review API permissions.",
       "threatActors": [],
       "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [
-        "Finance"
+      "affectedOrganizations": [
+        "Foxit"
       ],
+      "affectedIndustries": [],
       "keyTakeaways": [
-        "Campaign uses Microsoft software impersonation to evade detection.",
-        "Deploys malicious browser extensions and remote access modules.",
-        "Communicates and exfiltrates data over WebSocket connections."
+        "Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console.",
+        "Unauthorized sign-ins to Microsoft Entra ID applications used stolen or leaked client secrets.",
+        "Affected customers should revoke client secrets, pause directory sync, and review Microsoft Graph API permissions."
       ],
       "tags": [
-        "Browser Extension",
-        "Financial Fraud",
-        "WebSocket"
+        "Foxit",
+        "Microsoft Entra",
+        "Admin Console",
+        "Breach"
       ],
       "recordType": "article",
-      "id": "ART-4664115407",
+      "id": "ART-98D3E29258",
       "sources": [
         {
           "sourceId": "the-hacker-news",
           "sourceName": "The Hacker News",
-          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-          "publishedAt": "2027-01-01T02:03:26Z"
+          "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+          "publishedAt": "2027-01-01T07:02:29Z"
         }
       ],
       "sourceCount": 1,
       "wasDeduplicated": false,
       "revision": 1,
-      "publishedAt": "2027-01-01T02:03:26Z",
-      "lastUpdatedAt": "2027-01-01T02:21:08.487920Z",
-      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--4664115407.json"
+      "publishedAt": "2027-01-01T07:02:29Z",
+      "lastUpdatedAt": "2027-01-01T10:30:39.917964Z",
+      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--98d3e29258.json"
     }
   ]
 }

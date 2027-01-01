@@ -1,0 +1,39 @@
+{
+  "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+  "category": "breach",
+  "summary": "Foxit disclosed a coordinated cyber attack targeting its systems, including the Foxit Admin Console, where attackers exploited a cross-tenant authorization vulnerability. Unauthorized actors accessed customer integration settings and credentials, carrying out mass malicious sign-ins to Microsoft Entra ID applications via client secrets. Foxit released an emergency hotfix and urged users to check audit logs, revoke app registration client secrets, and review API permissions.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Foxit"
+  ],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console.",
+    "Unauthorized sign-ins to Microsoft Entra ID applications used stolen or leaked client secrets.",
+    "Affected customers should revoke client secrets, pause directory sync, and review Microsoft Graph API permissions."
+  ],
+  "tags": [
+    "Foxit",
+    "Microsoft Entra",
+    "Admin Console",
+    "Breach"
+  ],
+  "recordType": "article",
+  "id": "ART-98D3E29258",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "publishedAt": "2027-01-01T07:02:29Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2027-01-01T07:02:29Z",
+  "lastUpdatedAt": "2027-01-01T10:30:39.917964Z",
+  "path": "data/articles/2027/01/2027-01-01--the-hacker-news--98d3e29258.json"
+}
