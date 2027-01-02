@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2027-01-01T18:40:43.945946Z",
+  "generatedAt": "2027-01-02T00:24:16.200156Z",
   "retentionDays": 30,
   "counts": {
-    "total": 212,
+    "total": 214,
     "cves": 86,
-    "articles": 126
+    "articles": 128
   },
   "days": [
+    "2027-01-02",
     "2027-01-01",
     "2026-12-31",
     "2026-12-30",
@@ -15,6 +16,42 @@
     "2026-12-27"
   ],
   "entries": [
+    {
+      "id": "ART-92FAEDFDD6",
+      "recordType": "article",
+      "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+      "severity": null,
+      "cvssScore": null,
+      "category": "general",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "Schneier on Security"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2027-01-01T22:02:33Z",
+      "lastUpdatedAt": "2027-01-02T00:24:16.199996Z",
+      "path": "data/articles/2027/01/2027-01-01--schneier-on-security--92faedfdd6.json"
+    },
+    {
+      "id": "ART-96C37ED15D",
+      "recordType": "article",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "BleepingComputer"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2027-01-01T13:31:39Z",
+      "lastUpdatedAt": "2027-01-02T00:24:16.199672Z",
+      "path": "data/articles/2027/01/2027-01-01--bleepingcomputer--96c37ed15d.json"
+    },
     {
       "id": "ART-64E59C38EA",
       "recordType": "article",

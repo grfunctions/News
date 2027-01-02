@@ -1,0 +1,34 @@
+{
+  "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+  "category": "general",
+  "summary": "This is a recurring Friday squid blogging post discussing new information on prehistoric squid ancestors. The post also serves as an open thread for readers to discuss recent security news stories not covered elsewhere on the blog.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [],
+  "affectedIndustries": [],
+  "keyTakeaways": [
+    "Features information regarding prehistoric squid ancestors.",
+    "Serves as an open community discussion thread for current security events."
+  ],
+  "tags": [
+    "squid",
+    "open thread"
+  ],
+  "recordType": "article",
+  "id": "ART-92FAEDFDD6",
+  "sources": [
+    {
+      "sourceId": "schneier-on-security",
+      "sourceName": "Schneier on Security",
+      "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+      "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+      "publishedAt": "2027-01-01T22:02:33Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2027-01-01T22:02:33Z",
+  "lastUpdatedAt": "2027-01-02T00:24:16.199996Z",
+  "path": "data/articles/2027/01/2027-01-01--schneier-on-security--92faedfdd6.json"
+}

@@ -1,13 +1,13 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2027-01-01T18:40:43.945946Z",
-  "windowStart": "2026-12-31T18:40:43.945946Z",
-  "windowEnd": "2027-01-01T18:40:43.945946Z",
+  "generatedAt": "2027-01-02T00:24:16.200156Z",
+  "windowStart": "2027-01-01T00:24:16.200156Z",
+  "windowEnd": "2027-01-02T00:24:16.200156Z",
   "counts": {
-    "total": 15,
+    "total": 11,
     "cves": 3,
-    "articles": 12
+    "articles": 8
   },
   "cves": [
     {
@@ -286,6 +286,84 @@
   ],
   "articles": [
     {
+      "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+      "category": "general",
+      "summary": "This is a recurring Friday squid blogging post discussing new information on prehistoric squid ancestors. The post also serves as an open thread for readers to discuss recent security news stories not covered elsewhere on the blog.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Features information regarding prehistoric squid ancestors.",
+        "Serves as an open community discussion thread for current security events."
+      ],
+      "tags": [
+        "squid",
+        "open thread"
+      ],
+      "recordType": "article",
+      "id": "ART-92FAEDFDD6",
+      "sources": [
+        {
+          "sourceId": "schneier-on-security",
+          "sourceName": "Schneier on Security",
+          "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+          "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+          "publishedAt": "2027-01-01T22:02:33Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T22:02:33Z",
+      "lastUpdatedAt": "2027-01-02T00:24:16.199996Z",
+      "path": "data/articles/2027/01/2027-01-01--schneier-on-security--92faedfdd6.json"
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "category": "malware",
+      "summary": "A newly discovered iOS exploit kit named \"d0wnp0ur\" is being used by financially motivated threat actors to target iPhones via compromised websites. The kit leverages a recently patched WebKit vulnerability to extract session cookies and other sensitive data from vulnerable devices.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "d0wnp0ur",
+        "DarkSword"
+      ],
+      "affectedOrganizations": [
+        "Apple"
+      ],
+      "affectedIndustries": [
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "The d0wnp0ur exploit kit targets unpatched iPhones running iOS 27.0 through 27.2.1.",
+        "Attackers rapidly integrated public exploit code into the kit, likely aided by AI tools.",
+        "The primary objective is stealing Safari session cookies to hijack authenticated online accounts."
+      ],
+      "tags": [
+        "iOS",
+        "Exploit Kit",
+        "Session Cookies",
+        "WebKit"
+      ],
+      "recordType": "article",
+      "id": "ART-96C37ED15D",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+          "publishedAt": "2027-01-01T13:31:39Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T13:31:39Z",
+      "lastUpdatedAt": "2027-01-02T00:24:16.199672Z",
+      "path": "data/articles/2027/01/2027-01-01--bleepingcomputer--96c37ed15d.json"
+    },
+    {
       "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
       "category": "breach",
       "summary": "Zapier disclosed a security incident where an unauthorized third-party accessed its Looker analytics tool using a compromised team member account, exposing customer records and configuration data. Additional breaches were also reported at Datadog, Zoho, and Crypto.com.",
@@ -533,271 +611,6 @@
       "publishedAt": "2027-01-01T02:03:26Z",
       "lastUpdatedAt": "2027-01-01T02:21:08.487920Z",
       "path": "data/articles/2027/01/2027-01-01--the-hacker-news--4664115407.json"
-    },
-    {
-      "title": "Dutch Court Bans Meta Smart Glasses",
-      "category": "policy",
-      "summary": "A Dutch court has banned Meta's smart glasses in the Netherlands due to privacy violations, imposing significant daily penalties for non-compliance. The ruling addresses growing concerns over always-recording wearable technology and its impact on public privacy.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Meta"
-      ],
-      "affectedIndustries": [
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "A Dutch court banned Meta smart glasses over privacy concerns.",
-        "The decision highlights increasing regulatory scrutiny on always-recording devices in Europe."
-      ],
-      "tags": [
-        "courts",
-        "Meta",
-        "Netherlands",
-        "privacy",
-        "videos"
-      ],
-      "recordType": "article",
-      "id": "ART-E6911ED82E",
-      "sources": [
-        {
-          "sourceId": "schneier-on-security",
-          "sourceName": "Schneier on Security",
-          "title": "Dutch Court Bans Meta Smart Glasses",
-          "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
-          "publishedAt": "2026-12-31T17:03:09Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-31T17:03:09Z",
-      "lastUpdatedAt": "2026-12-31T21:40:16.993655Z",
-      "path": "data/articles/2026/12/2026-12-31--schneier-on-security--e6911ed82e.json"
-    },
-    {
-      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
-      "category": "advisory",
-      "summary": "CISA has warned of another VMware vCenter vulnerability being actively exploited in the wild, making it the third vCenter flaw flagged in two months. The command injection bug requires administrative privileges and network access to execute arbitrary commands.",
-      "threatActors": [
-        "Armory Castle"
-      ],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "CISA",
-        "Broadcom",
-        "VMware"
-      ],
-      "affectedIndustries": [
-        "Information Technology",
-        "Government"
-      ],
-      "keyTakeaways": [
-        "CVE-2026-149566 has been added to CISA's KEV catalog.",
-        "Three vCenter flaws have been flagged as exploited over a two-month period.",
-        "Federal agencies are required to patch quickly under CISA guidelines."
-      ],
-      "tags": [
-        "vmware",
-        "vcenter",
-        "cisa",
-        "kev"
-      ],
-      "recordType": "article",
-      "id": "ART-BD2A8CEC9D",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
-          "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
-          "publishedAt": "2026-12-31T10:30:44Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-31T10:30:44Z",
-      "lastUpdatedAt": "2026-12-31T21:40:16.993513Z",
-      "path": "data/articles/2026/12/2026-12-31--securityweek--bd2a8cec9d.json"
-    },
-    {
-      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-      "category": "breach",
-      "summary": "Anthropic confirmed it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from Gemini AI models. Anthropic CEO Dario Amodei stated that the company will make security its top priority in 2027 and ramp up investments. The incident follows a broader trend of attacks involving distillation and AI-powered offensive frameworks.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Anthropic",
-        "Google"
-      ],
-      "affectedIndustries": [
-        "Technology",
-        "Artificial Intelligence"
-      ],
-      "keyTakeaways": [
-        "Anthropic survived recent attempted cyberattacks against its infrastructure.",
-        "Google previously suffered a breach where code from Gemini 4 models was stolen.",
-        "Anthropic is prioritizing security over rapid model development moving forward."
-      ],
-      "tags": [
-        "Anthropic",
-        "Google",
-        "AI Model",
-        "Security Incident"
-      ],
-      "recordType": "article",
-      "id": "ART-58C9AAACDB",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-          "publishedAt": "2026-12-31T16:14:11Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-31T16:14:11Z",
-      "lastUpdatedAt": "2026-12-31T21:40:16.993389Z",
-      "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--58c9aaacdb.json"
-    },
-    {
-      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-      "category": "policy",
-      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency in response to escalating cyber threats and attacks targeting state agencies, fueled by artificial intelligence. The emergency order authorizes up to $12 million in emergency funding and activates the Virginia National Guard. Virginia is at least the fifth U.S. state to declare a state of emergency this month due to AI-driven cyberattacks.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Virginia Department of Social Services",
-        "Brandt Information Services",
-        "Virginia National Guard"
-      ],
-      "affectedIndustries": [
-        "Government",
-        "Public Sector"
-      ],
-      "keyTakeaways": [
-        "Virginia declared a state of emergency over AI-driven cyberattacks.",
-        "The order allocates up to $12 million and activates the Virginia National Guard.",
-        "Other states including Maryland, Missouri, Kansas, and Wyoming have issued similar declarations."
-      ],
-      "tags": [
-        "Artificial Intelligence",
-        "State of Emergency",
-        "Virginia",
-        "Cyberattack"
-      ],
-      "recordType": "article",
-      "id": "ART-5FA0E04F46",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
-          "publishedAt": "2026-12-31T20:56:54Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-31T20:56:54Z",
-      "lastUpdatedAt": "2026-12-31T21:40:16.993276Z",
-      "path": "data/articles/2026/12/2026-12-31--bleepingcomputer--5fa0e04f46.json"
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "category": "malware",
-      "summary": "An AI-assisted threat group using agent harnesses probed anonymous ticketing endpoints on HaloPSA weeks prior to the public disclosure of the Halo2Shell vulnerability chain. Attackers have since been observed deploying Monero cryptocurrency miners on exposed HaloPSA, PaperCut, and Apache ActiveMQ servers.",
-      "threatActors": [
-        "p2s",
-        "kdev",
-        "Numa"
-      ],
-      "malwareFamilies": [
-        "Monero miner"
-      ],
-      "affectedOrganizations": [
-        "Halo",
-        "PaperCut",
-        "Apache"
-      ],
-      "affectedIndustries": [
-        "IT Management",
-        "Enterprise Software"
-      ],
-      "keyTakeaways": [
-        "AI-assisted actors systematically probed HaloPSA APIs using agent harnesses weeks before Halo2Shell became public.",
-        "Vulnerabilities in HaloPSA, PaperCut, and Apache ActiveMQ are actively exploited to deploy cryptocurrency miners.",
-        "Halo temporarily took trial instances offline as a precaution to harden unauthenticated endpoints."
-      ],
-      "tags": [
-        "AI-Assisted",
-        "HaloPSA",
-        "Cryptojacking",
-        "ActiveMQ",
-        "PaperCut"
-      ],
-      "recordType": "article",
-      "id": "ART-2DC73D200A",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-          "publishedAt": "2026-12-31T01:14:13Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-31T01:14:13Z",
-      "lastUpdatedAt": "2026-12-31T21:40:16.993143Z",
-      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--2dc73d200a.json"
-    },
-    {
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "category": "breach",
-      "summary": "ZeroTier disclosed a breach occurring between December 18 and 22, 2026, caused by a suspected zero-day vulnerability in its Legacy Central platform. Attackers gained access to internal networks, databases, and limited billing data, prompting ZeroTier to rotate credentials and recommend that customers recreate their networks.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "ZeroTier"
-      ],
-      "affectedIndustries": [
-        "Virtual Networking Solutions"
-      ],
-      "keyTakeaways": [
-        "ZeroTier suffered a breach via a suspected zero-day in their Legacy Central platform.",
-        "Attackers may have accessed controller keys capable of modifying network configurations.",
-        "Users are urged to recreate ZeroTier networks and reset MFA setups."
-      ],
-      "tags": [
-        "Zero-Day",
-        "Breach",
-        "ZeroTier"
-      ],
-      "recordType": "article",
-      "id": "ART-DFC2BCA248",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-          "publishedAt": "2026-12-31T15:17:26Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2026-12-31T15:17:26Z",
-      "lastUpdatedAt": "2026-12-31T21:40:16.992960Z",
-      "path": "data/articles/2026/12/2026-12-31--the-hacker-news--dfc2bca248.json"
     }
   ]
 }

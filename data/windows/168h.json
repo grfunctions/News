@@ -1,13 +1,13 @@
 {
   "windowHours": 168,
   "timeField": "updated",
-  "generatedAt": "2027-01-01T18:40:43.945946Z",
-  "windowStart": "2026-12-25T18:40:43.945946Z",
-  "windowEnd": "2027-01-01T18:40:43.945946Z",
+  "generatedAt": "2027-01-02T00:24:16.200156Z",
+  "windowStart": "2026-12-26T00:24:16.200156Z",
+  "windowEnd": "2027-01-02T00:24:16.200156Z",
   "counts": {
-    "total": 212,
+    "total": 214,
     "cves": 86,
-    "articles": 126
+    "articles": 128
   },
   "cves": [
     {
@@ -5607,6 +5607,84 @@
     }
   ],
   "articles": [
+    {
+      "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+      "category": "general",
+      "summary": "This is a recurring Friday squid blogging post discussing new information on prehistoric squid ancestors. The post also serves as an open thread for readers to discuss recent security news stories not covered elsewhere on the blog.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [],
+      "affectedIndustries": [],
+      "keyTakeaways": [
+        "Features information regarding prehistoric squid ancestors.",
+        "Serves as an open community discussion thread for current security events."
+      ],
+      "tags": [
+        "squid",
+        "open thread"
+      ],
+      "recordType": "article",
+      "id": "ART-92FAEDFDD6",
+      "sources": [
+        {
+          "sourceId": "schneier-on-security",
+          "sourceName": "Schneier on Security",
+          "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+          "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+          "publishedAt": "2027-01-01T22:02:33Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T22:02:33Z",
+      "lastUpdatedAt": "2027-01-02T00:24:16.199996Z",
+      "path": "data/articles/2027/01/2027-01-01--schneier-on-security--92faedfdd6.json"
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "category": "malware",
+      "summary": "A newly discovered iOS exploit kit named \"d0wnp0ur\" is being used by financially motivated threat actors to target iPhones via compromised websites. The kit leverages a recently patched WebKit vulnerability to extract session cookies and other sensitive data from vulnerable devices.",
+      "threatActors": [],
+      "malwareFamilies": [
+        "d0wnp0ur",
+        "DarkSword"
+      ],
+      "affectedOrganizations": [
+        "Apple"
+      ],
+      "affectedIndustries": [
+        "Technology"
+      ],
+      "keyTakeaways": [
+        "The d0wnp0ur exploit kit targets unpatched iPhones running iOS 27.0 through 27.2.1.",
+        "Attackers rapidly integrated public exploit code into the kit, likely aided by AI tools.",
+        "The primary objective is stealing Safari session cookies to hijack authenticated online accounts."
+      ],
+      "tags": [
+        "iOS",
+        "Exploit Kit",
+        "Session Cookies",
+        "WebKit"
+      ],
+      "recordType": "article",
+      "id": "ART-96C37ED15D",
+      "sources": [
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+          "publishedAt": "2027-01-01T13:31:39Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-01T13:31:39Z",
+      "lastUpdatedAt": "2027-01-02T00:24:16.199672Z",
+      "path": "data/articles/2027/01/2027-01-01--bleepingcomputer--96c37ed15d.json"
+    },
     {
       "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
       "category": "breach",
