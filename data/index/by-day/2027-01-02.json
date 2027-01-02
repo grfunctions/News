@@ -1,7 +1,43 @@
 {
   "date": "2027-01-02",
-  "generatedAt": "2027-01-02T07:24:37.076310Z",
+  "generatedAt": "2027-01-02T14:58:26.025036Z",
   "entries": [
+    {
+      "id": "ART-E79470C854",
+      "recordType": "article",
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "severity": null,
+      "cvssScore": null,
+      "category": "malware",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2027-01-02T12:25:16Z",
+      "lastUpdatedAt": "2027-01-02T14:58:26.024771Z",
+      "path": "data/articles/2027/01/2027-01-02--the-hacker-news--e79470c854.json"
+    },
+    {
+      "id": "ART-97A2372DDA",
+      "recordType": "article",
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "severity": null,
+      "cvssScore": null,
+      "category": "breach",
+      "activelyExploited": null,
+      "cisaKev": null,
+      "sourceNames": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "revision": 1,
+      "publishedAt": "2027-01-02T12:30:52Z",
+      "lastUpdatedAt": "2027-01-02T14:58:26.024481Z",
+      "path": "data/articles/2027/01/2027-01-02--the-hacker-news--97a2372dda.json"
+    },
     {
       "id": "ART-139ACD1180",
       "recordType": "article",

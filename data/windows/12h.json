@@ -1,9 +1,9 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2027-01-02T07:24:37.076310Z",
-  "windowStart": "2027-01-01T19:24:37.076310Z",
-  "windowEnd": "2027-01-02T07:24:37.076310Z",
+  "generatedAt": "2027-01-02T14:58:26.025036Z",
+  "windowStart": "2027-01-02T02:58:26.025036Z",
+  "windowEnd": "2027-01-02T14:58:26.025036Z",
   "counts": {
     "total": 8,
     "cves": 5,
@@ -346,6 +346,95 @@
   ],
   "articles": [
     {
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "category": "malware",
+      "summary": "Cybersecurity firm CloudSEK reported an ongoing campaign where attackers harvested tens of thousands of WhatsApp Business tokens and API keys from messaging providers. The stolen credentials allow threat actors to send fraudulent messages appearing to come directly from verified accounts of real banks, stores, and agencies. Attackers reportedly leveraged AI agents running via the Cursor tool and Model Context Protocol servers to automate the collection.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "CloudSEK",
+        "Meta"
+      ],
+      "affectedIndustries": [
+        "Banking",
+        "Government",
+        "Retail",
+        "Telecommunications"
+      ],
+      "keyTakeaways": [
+        "Over 23,900 Meta access tokens and 68,000 WhatsApp Business Account IDs were harvested.",
+        "Attackers can send messages from legitimate verified business accounts and chats.",
+        "AI agents were utilized to speed up discovery and collection efforts."
+      ],
+      "tags": [
+        "WhatsApp",
+        "API Tokens",
+        "CloudSEK",
+        "AI Agents",
+        "Credential Harvesting"
+      ],
+      "recordType": "article",
+      "id": "ART-E79470C854",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+          "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+          "publishedAt": "2027-01-02T12:25:16Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T12:25:16Z",
+      "lastUpdatedAt": "2027-01-02T14:58:26.024771Z",
+      "path": "data/articles/2027/01/2027-01-02--the-hacker-news--e79470c854.json"
+    },
+    {
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "category": "breach",
+      "summary": "Attackers breached the systems of Alby and drained funds from customers using its Alby Cloud hosting service. The company took its services offline to investigate while advising users of self-hosted Alby Hubs with linked accounts to temporarily shut down their wallets. Blockchain analysis indicates over 3.2 BTC was stolen and swept into a single address.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Alby",
+        "Galaxy"
+      ],
+      "affectedIndustries": [
+        "Cryptocurrency",
+        "Financial Services"
+      ],
+      "keyTakeaways": [
+        "Alby Cloud hosting service experienced a data and fund breach.",
+        "Self-hosters with linked Alby accounts were advised to temporarily shut down their hubs.",
+        "On-chain analysis tracked roughly 3.23 BTC stolen across hundreds of payments."
+      ],
+      "tags": [
+        "Bitcoin",
+        "Cryptocurrency",
+        "Wallet",
+        "Cloud Hosting"
+      ],
+      "recordType": "article",
+      "id": "ART-97A2372DDA",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+          "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+          "publishedAt": "2027-01-02T12:30:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T12:30:52Z",
+      "lastUpdatedAt": "2027-01-02T14:58:26.024481Z",
+      "path": "data/articles/2027/01/2027-01-02--the-hacker-news--97a2372dda.json"
+    },
+    {
       "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
       "category": "malware",
       "summary": "Security researchers have uncovered d0wnp0ur, an active exploit kit targeting iOS 27 users via compromised websites by chaining WebKit vulnerabilities without user interaction. A second exploit kit named QuietFrame has also been identified targeting iOS 27 systems using multiple late-2026 flaws.",
@@ -394,84 +483,6 @@
       "publishedAt": "2027-01-02T01:52:58Z",
       "lastUpdatedAt": "2027-01-02T07:24:37.076114Z",
       "path": "data/articles/2027/01/2027-01-02--the-hacker-news--139acd1180.json"
-    },
-    {
-      "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
-      "category": "general",
-      "summary": "This is a recurring Friday squid blogging post discussing new information on prehistoric squid ancestors. The post also serves as an open thread for readers to discuss recent security news stories not covered elsewhere on the blog.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "Features information regarding prehistoric squid ancestors.",
-        "Serves as an open community discussion thread for current security events."
-      ],
-      "tags": [
-        "squid",
-        "open thread"
-      ],
-      "recordType": "article",
-      "id": "ART-92FAEDFDD6",
-      "sources": [
-        {
-          "sourceId": "schneier-on-security",
-          "sourceName": "Schneier on Security",
-          "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
-          "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
-          "publishedAt": "2027-01-01T22:02:33Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2027-01-01T22:02:33Z",
-      "lastUpdatedAt": "2027-01-02T00:24:16.199996Z",
-      "path": "data/articles/2027/01/2027-01-01--schneier-on-security--92faedfdd6.json"
-    },
-    {
-      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-      "category": "malware",
-      "summary": "A newly discovered iOS exploit kit named \"d0wnp0ur\" is being used by financially motivated threat actors to target iPhones via compromised websites. The kit leverages a recently patched WebKit vulnerability to extract session cookies and other sensitive data from vulnerable devices.",
-      "threatActors": [],
-      "malwareFamilies": [
-        "d0wnp0ur",
-        "DarkSword"
-      ],
-      "affectedOrganizations": [
-        "Apple"
-      ],
-      "affectedIndustries": [
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "The d0wnp0ur exploit kit targets unpatched iPhones running iOS 27.0 through 27.2.1.",
-        "Attackers rapidly integrated public exploit code into the kit, likely aided by AI tools.",
-        "The primary objective is stealing Safari session cookies to hijack authenticated online accounts."
-      ],
-      "tags": [
-        "iOS",
-        "Exploit Kit",
-        "Session Cookies",
-        "WebKit"
-      ],
-      "recordType": "article",
-      "id": "ART-96C37ED15D",
-      "sources": [
-        {
-          "sourceId": "bleepingcomputer",
-          "sourceName": "BleepingComputer",
-          "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
-          "publishedAt": "2027-01-01T13:31:39Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2027-01-01T13:31:39Z",
-      "lastUpdatedAt": "2027-01-02T00:24:16.199672Z",
-      "path": "data/articles/2027/01/2027-01-01--bleepingcomputer--96c37ed15d.json"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2027-01-02T07:24:37.076310Z",
-  "windowStart": "2027-01-01T07:24:37.076310Z",
-  "windowEnd": "2027-01-02T07:24:37.076310Z",
+  "generatedAt": "2027-01-02T14:58:26.025036Z",
+  "windowStart": "2027-01-01T14:58:26.025036Z",
+  "windowEnd": "2027-01-02T14:58:26.025036Z",
   "counts": {
     "total": 14,
-    "cves": 6,
-    "articles": 8
+    "cves": 5,
+    "articles": 9
   },
   "cves": [
     {
@@ -342,143 +342,98 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-132519.json"
-    },
-    {
-      "cveId": "CVE-2026-160777",
-      "title": "HaloPSA Halo2Shell Unauthenticated Remote Code Execution and Authentication Bypass Vulnerability",
-      "summary": "An unauthenticated remote code execution vulnerability chain, dubbed Halo2Shell, exists in HaloPSA, involving an authentication bypass using an alternate path or channel in the /api/Tickets endpoint. It allows attackers to send web requests to HaloPSA servers, achieve shell access with System privileges, create administrator API keys, reset linked Administrator passwords, execute attacker-controlled SQL operations, and abuse anonymous ticket creation and email storage features. The vulnerability is actively exploited in the wild and included in CISA KEV.",
-      "severity": "CRITICAL",
-      "cvssScore": 9.3,
-      "affectedVendors": [
-        "Halo",
-        "HaloPSA",
-        "Halo Service Solutions"
-      ],
-      "affectedProducts": [
-        "HaloPSA"
-      ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "2.250.115",
-        "2.264.9"
-      ],
-      "activelyExploited": true,
-      "pocAvailable": true,
-      "cisaKev": true,
-      "attackVector": "Remote Code Execution",
-      "remediation": "Upgrade to version 2.250.115 (Stable) or 2.264.9 (Beta), apply available self-hosted patches, take self-hosted instances offline during patching, disable unauthenticated functionality as a precaution, enforce SSO or MFA, check for signs of compromise, and follow CISA KEV guidance.",
-      "tags": [
-        "Halo2Shell",
-        "RCE",
-        "Zero-Day",
-        "KEV",
-        "Authentication Bypass",
-        "SQL Injection"
-      ],
-      "recordType": "cve",
-      "sources": [
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-          "publishedAt": "2026-12-29T10:25:43Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "CISO Conversations: James Blake, CISO of CISOs",
-          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-          "publishedAt": "2026-12-29T13:02:30Z"
-        },
-        {
-          "sourceId": "securityweek",
-          "sourceName": "SecurityWeek",
-          "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-          "publishedAt": "2026-12-29T17:58:28Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-          "publishedAt": "2026-12-31T01:14:13Z"
-        },
-        {
-          "sourceId": "cisa-advisories",
-          "sourceName": "CISA Advisories",
-          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
-          "publishedAt": "2026-12-31T12:00:00Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-          "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-          "publishedAt": "2027-01-01T05:47:13Z"
-        }
-      ],
-      "sourceCount": 6,
-      "wasDeduplicated": true,
-      "revision": 6,
-      "publishedAt": "2026-12-29T10:25:43Z",
-      "lastUpdatedAt": "2027-01-01T10:30:39.917313Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-29T10:44:16.701408Z",
-          "action": "created",
-          "summary": "Created from SecurityWeek.",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T16:41:12.901857Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        },
-        {
-          "timestamp": "2026-12-29T18:41:07.933125Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "SecurityWeek"
-          ]
-        },
-        {
-          "timestamp": "2026-12-31T07:36:10.749296Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2026-12-31T21:40:16.992175Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "CISA Advisories"
-          ]
-        },
-        {
-          "timestamp": "2027-01-01T10:30:39.917313Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-160777.json"
     }
   ],
   "articles": [
+    {
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "category": "malware",
+      "summary": "Cybersecurity firm CloudSEK reported an ongoing campaign where attackers harvested tens of thousands of WhatsApp Business tokens and API keys from messaging providers. The stolen credentials allow threat actors to send fraudulent messages appearing to come directly from verified accounts of real banks, stores, and agencies. Attackers reportedly leveraged AI agents running via the Cursor tool and Model Context Protocol servers to automate the collection.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "CloudSEK",
+        "Meta"
+      ],
+      "affectedIndustries": [
+        "Banking",
+        "Government",
+        "Retail",
+        "Telecommunications"
+      ],
+      "keyTakeaways": [
+        "Over 23,900 Meta access tokens and 68,000 WhatsApp Business Account IDs were harvested.",
+        "Attackers can send messages from legitimate verified business accounts and chats.",
+        "AI agents were utilized to speed up discovery and collection efforts."
+      ],
+      "tags": [
+        "WhatsApp",
+        "API Tokens",
+        "CloudSEK",
+        "AI Agents",
+        "Credential Harvesting"
+      ],
+      "recordType": "article",
+      "id": "ART-E79470C854",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+          "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+          "publishedAt": "2027-01-02T12:25:16Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T12:25:16Z",
+      "lastUpdatedAt": "2027-01-02T14:58:26.024771Z",
+      "path": "data/articles/2027/01/2027-01-02--the-hacker-news--e79470c854.json"
+    },
+    {
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "category": "breach",
+      "summary": "Attackers breached the systems of Alby and drained funds from customers using its Alby Cloud hosting service. The company took its services offline to investigate while advising users of self-hosted Alby Hubs with linked accounts to temporarily shut down their wallets. Blockchain analysis indicates over 3.2 BTC was stolen and swept into a single address.",
+      "threatActors": [],
+      "malwareFamilies": [],
+      "affectedOrganizations": [
+        "Alby",
+        "Galaxy"
+      ],
+      "affectedIndustries": [
+        "Cryptocurrency",
+        "Financial Services"
+      ],
+      "keyTakeaways": [
+        "Alby Cloud hosting service experienced a data and fund breach.",
+        "Self-hosters with linked Alby accounts were advised to temporarily shut down their hubs.",
+        "On-chain analysis tracked roughly 3.23 BTC stolen across hundreds of payments."
+      ],
+      "tags": [
+        "Bitcoin",
+        "Cryptocurrency",
+        "Wallet",
+        "Cloud Hosting"
+      ],
+      "recordType": "article",
+      "id": "ART-97A2372DDA",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+          "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+          "publishedAt": "2027-01-02T12:30:52Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T12:30:52Z",
+      "lastUpdatedAt": "2027-01-02T14:58:26.024481Z",
+      "path": "data/articles/2027/01/2027-01-02--the-hacker-news--97a2372dda.json"
+    },
     {
       "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
       "category": "malware",
@@ -778,45 +733,6 @@
       "publishedAt": "2027-01-01T11:30:00Z",
       "lastUpdatedAt": "2027-01-01T18:40:43.945569Z",
       "path": "data/articles/2027/01/2027-01-01--the-hacker-news--f70d61ed01.json"
-    },
-    {
-      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "category": "breach",
-      "summary": "Foxit disclosed a coordinated cyber attack targeting its systems, including the Foxit Admin Console, where attackers exploited a cross-tenant authorization vulnerability. Unauthorized actors accessed customer integration settings and credentials, carrying out mass malicious sign-ins to Microsoft Entra ID applications via client secrets. Foxit released an emergency hotfix and urged users to check audit logs, revoke app registration client secrets, and review API permissions.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Foxit"
-      ],
-      "affectedIndustries": [],
-      "keyTakeaways": [
-        "Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console.",
-        "Unauthorized sign-ins to Microsoft Entra ID applications used stolen or leaked client secrets.",
-        "Affected customers should revoke client secrets, pause directory sync, and review Microsoft Graph API permissions."
-      ],
-      "tags": [
-        "Foxit",
-        "Microsoft Entra",
-        "Admin Console",
-        "Breach"
-      ],
-      "recordType": "article",
-      "id": "ART-98D3E29258",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-          "publishedAt": "2027-01-01T07:02:29Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2027-01-01T07:02:29Z",
-      "lastUpdatedAt": "2027-01-01T10:30:39.917964Z",
-      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--98d3e29258.json"
     }
   ]
 }

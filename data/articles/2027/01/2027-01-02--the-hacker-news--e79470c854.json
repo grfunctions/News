@@ -1,0 +1,46 @@
+{
+  "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+  "category": "malware",
+  "summary": "Cybersecurity firm CloudSEK reported an ongoing campaign where attackers harvested tens of thousands of WhatsApp Business tokens and API keys from messaging providers. The stolen credentials allow threat actors to send fraudulent messages appearing to come directly from verified accounts of real banks, stores, and agencies. Attackers reportedly leveraged AI agents running via the Cursor tool and Model Context Protocol servers to automate the collection.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "CloudSEK",
+    "Meta"
+  ],
+  "affectedIndustries": [
+    "Banking",
+    "Government",
+    "Retail",
+    "Telecommunications"
+  ],
+  "keyTakeaways": [
+    "Over 23,900 Meta access tokens and 68,000 WhatsApp Business Account IDs were harvested.",
+    "Attackers can send messages from legitimate verified business accounts and chats.",
+    "AI agents were utilized to speed up discovery and collection efforts."
+  ],
+  "tags": [
+    "WhatsApp",
+    "API Tokens",
+    "CloudSEK",
+    "AI Agents",
+    "Credential Harvesting"
+  ],
+  "recordType": "article",
+  "id": "ART-E79470C854",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "publishedAt": "2027-01-02T12:25:16Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2027-01-02T12:25:16Z",
+  "lastUpdatedAt": "2027-01-02T14:58:26.024771Z",
+  "path": "data/articles/2027/01/2027-01-02--the-hacker-news--e79470c854.json"
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+  "category": "breach",
+  "summary": "Attackers breached the systems of Alby and drained funds from customers using its Alby Cloud hosting service. The company took its services offline to investigate while advising users of self-hosted Alby Hubs with linked accounts to temporarily shut down their wallets. Blockchain analysis indicates over 3.2 BTC was stolen and swept into a single address.",
+  "threatActors": [],
+  "malwareFamilies": [],
+  "affectedOrganizations": [
+    "Alby",
+    "Galaxy"
+  ],
+  "affectedIndustries": [
+    "Cryptocurrency",
+    "Financial Services"
+  ],
+  "keyTakeaways": [
+    "Alby Cloud hosting service experienced a data and fund breach.",
+    "Self-hosters with linked Alby accounts were advised to temporarily shut down their hubs.",
+    "On-chain analysis tracked roughly 3.23 BTC stolen across hundreds of payments."
+  ],
+  "tags": [
+    "Bitcoin",
+    "Cryptocurrency",
+    "Wallet",
+    "Cloud Hosting"
+  ],
+  "recordType": "article",
+  "id": "ART-97A2372DDA",
+  "sources": [
+    {
+      "sourceId": "the-hacker-news",
+      "sourceName": "The Hacker News",
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "publishedAt": "2027-01-02T12:30:52Z"
+    }
+  ],
+  "sourceCount": 1,
+  "wasDeduplicated": false,
+  "revision": 1,
+  "publishedAt": "2027-01-02T12:30:52Z",
+  "lastUpdatedAt": "2027-01-02T14:58:26.024481Z",
+  "path": "data/articles/2027/01/2027-01-02--the-hacker-news--97a2372dda.json"
+}
