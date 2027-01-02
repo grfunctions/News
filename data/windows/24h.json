@@ -1,19 +1,272 @@
 {
   "windowHours": 24,
   "timeField": "updated",
-  "generatedAt": "2027-01-02T00:24:16.200156Z",
-  "windowStart": "2027-01-01T00:24:16.200156Z",
-  "windowEnd": "2027-01-02T00:24:16.200156Z",
+  "generatedAt": "2027-01-02T07:24:37.076310Z",
+  "windowStart": "2027-01-01T07:24:37.076310Z",
+  "windowEnd": "2027-01-02T07:24:37.076310Z",
   "counts": {
-    "total": 11,
-    "cves": 3,
+    "total": 14,
+    "cves": 6,
     "articles": 8
   },
   "cves": [
     {
+      "cveId": "CVE-2026-160591",
+      "title": "Vim Key Codes Set from Modeline Command Execution",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the user due to key codes being improperly set from a modeline, bypassing modelinestrict settings.",
+      "severity": "HIGH",
+      "cvssScore": 8.5,
+      "affectedVendors": [
+        "Vim"
+      ],
+      "affectedProducts": [
+        "Vim",
+        "Vim for terminal"
+      ],
+      "affectedVersions": [
+        "before 9.2.1608"
+      ],
+      "patchedVersions": [
+        "9.2.1608",
+        "9.2.1611"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Update to Vim patch 9.2.1608 or later (9.2.1611 recommended to receive all batch patches), or install a distribution-provided version containing the security fix.",
+      "tags": [
+        "Vim",
+        "Modeline",
+        "RCE",
+        "Remote Code Execution",
+        "CWE-78",
+        "Command Execution"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "publishedAt": "2026-12-28T03:04:29Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+          "publishedAt": "2026-12-31T08:15:23Z"
+        },
+        {
+          "sourceId": "schneier-on-security",
+          "sourceName": "Schneier on Security",
+          "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+          "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+          "publishedAt": "2027-01-01T22:02:33Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2027-01-02T07:24:37.075596Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T03:45:20.440682Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:58.571926Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2027-01-02T07:24:37.075596Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "Schneier on Security"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160591.json"
+    },
+    {
+      "cveId": "CVE-2026-111497",
+      "title": "Google Brotli Decoder Buffer Overflow Vulnerability",
+      "summary": "A Google Brotli decoder buffer overflow vulnerability affects versions 1.0.3 through 1.2.0.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Google"
+      ],
+      "affectedProducts": [
+        "Brotli decoder"
+      ],
+      "affectedVersions": [
+        "1.0.3 through 1.2.0"
+      ],
+      "patchedVersions": [],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Buffer Overflow",
+      "remediation": "Update the Brotli decoder to a version outside the affected range.",
+      "tags": [
+        "QuietFrame",
+        "Buffer Overflow"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "publishedAt": "2027-01-02T01:52:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T01:52:58Z",
+      "lastUpdatedAt": "2027-01-02T07:24:36.092923Z",
+      "changelog": [
+        {
+          "timestamp": "2027-01-02T07:24:36.092923Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-111497.json"
+    },
+    {
+      "cveId": "CVE-2026-112615",
+      "title": "Apple WebKit Use-After-Free Vulnerability",
+      "summary": "A WebKit use-after-free vulnerability affects Safari and iOS versions.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Apple"
+      ],
+      "affectedProducts": [
+        "Safari",
+        "iOS",
+        "WebKit"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "Safari 27.2",
+        "iOS 26.7.2",
+        "iOS 27.2"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Use-After-Free",
+      "remediation": "Update to the latest patched version.",
+      "tags": [
+        "QuietFrame",
+        "WebKit"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "publishedAt": "2027-01-02T01:52:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T01:52:58Z",
+      "lastUpdatedAt": "2027-01-02T07:24:36.092817Z",
+      "changelog": [
+        {
+          "timestamp": "2027-01-02T07:24:36.092817Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-112615.json"
+    },
+    {
+      "cveId": "CVE-2026-113897",
+      "title": "Apple WebKit Process Model Sandbox Escape Vulnerability",
+      "summary": "A vulnerability in the WebKit Process Model could enable a remote attacker to escape the Web Content sandbox.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Apple"
+      ],
+      "affectedProducts": [
+        "iOS",
+        "iPadOS",
+        "WebKit"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "iOS 27.2",
+        "iPadOS 27.2"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Sandbox Escape",
+      "remediation": "Update to iOS 27.2 and iPadOS 27.2 or later.",
+      "tags": [
+        "Sandbox Escape",
+        "WebKit"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "publishedAt": "2027-01-02T01:52:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T01:52:58Z",
+      "lastUpdatedAt": "2027-01-02T07:24:36.092669Z",
+      "changelog": [
+        {
+          "timestamp": "2027-01-02T07:24:36.092669Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-113897.json"
+    },
+    {
       "cveId": "CVE-2026-132519",
-      "title": "Apple WebKit Vulnerability Exploited by d0wnp0ur Exploit Kit",
-      "summary": "A WebKit vulnerability in Apple iOS allows attackers to target vulnerable iPhones via compromised websites to steal session cookies and hijack online accounts.",
+      "title": "Apple WebKit Out-of-Bounds Write Vulnerability",
+      "summary": "An out-of-bounds write flaw exists in WebKit on Apple iOS and iPadOS that could result in memory corruption when processing maliciously crafted web content, allowing attackers using the d0wnp0ur exploit kit via compromised websites to target vulnerable iPhones, steal session cookies, and hijack online accounts.",
       "severity": "HIGH",
       "cvssScore": 0.0,
       "affectedVendors": [
@@ -25,7 +278,11 @@
         "WebKit"
       ],
       "affectedVersions": [
-        "iOS 27.0 through 27.2.1"
+        "iOS 27.0 through 27.2.1",
+        "iOS 27.0",
+        "iOS 27.0.1",
+        "iOS 27.2",
+        "iOS 27.2.1"
       ],
       "patchedVersions": [
         "iOS 27.3",
@@ -36,12 +293,13 @@
       "activelyExploited": true,
       "pocAvailable": true,
       "cisaKev": false,
-      "attackVector": "Remote Code Execution",
+      "attackVector": "Remote Code Execution / Out-of-Bounds Write",
       "remediation": "Update devices to iOS or iPadOS 27.3.1 or later.",
       "tags": [
         "d0wnp0ur",
         "WebKit",
-        "Session Hijacking"
+        "Session Hijacking",
+        "sl0pra1n"
       ],
       "recordType": "cve",
       "sources": [
@@ -51,13 +309,20 @@
           "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
           "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
           "publishedAt": "2027-01-01T13:31:39Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "publishedAt": "2027-01-02T01:52:58Z"
         }
       ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
       "publishedAt": "2027-01-01T13:31:39Z",
-      "lastUpdatedAt": "2027-01-01T18:40:43.945246Z",
+      "lastUpdatedAt": "2027-01-02T07:24:36.092080Z",
       "changelog": [
         {
           "timestamp": "2027-01-01T18:40:43.945246Z",
@@ -65,6 +330,14 @@
           "summary": "Created from BleepingComputer.",
           "sourcesAdded": [
             "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2027-01-02T07:24:36.092080Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
           ]
         }
       ],
@@ -203,88 +476,59 @@
         }
       ],
       "path": "data/cves/2026/CVE-2026-160777.json"
-    },
+    }
+  ],
+  "articles": [
     {
-      "cveId": "CVE-2026-114015",
-      "title": "iOS AirDrop Certificate Validation Bypass",
-      "summary": "A certificate validation flaw in Apple's build of BoringSSL in iOS and related operating systems allowed a nearby or on-path attacker to bypass identity checks, force iPhones to open AirDrop PDFs without a tap, and potentially read HTTPS traffic.",
-      "severity": "HIGH",
-      "cvssScore": 8.1,
-      "affectedVendors": [
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "category": "malware",
+      "summary": "Security researchers have uncovered d0wnp0ur, an active exploit kit targeting iOS 27 users via compromised websites by chaining WebKit vulnerabilities without user interaction. A second exploit kit named QuietFrame has also been identified targeting iOS 27 systems using multiple late-2026 flaws.",
+      "threatActors": [
+        "Turkish-speaking attackers"
+      ],
+      "malwareFamilies": [
+        "d0wnp0ur",
+        "QuietFrame",
+        "sl0pra1n",
+        "DarkSword",
+        "Coruna"
+      ],
+      "affectedOrganizations": [
         "Apple"
       ],
-      "affectedProducts": [
-        "iOS",
-        "iPadOS",
-        "macOS",
-        "Safari",
-        "tvOS",
-        "watchOS",
-        "visionOS",
-        "BoringSSL"
+      "affectedIndustries": [
+        "Technology",
+        "Media and Entertainment"
       ],
-      "affectedVersions": [],
-      "patchedVersions": [
-        "27.3.1",
-        "18.7.13",
-        "26.7.5",
-        "17.7.12"
+      "keyTakeaways": [
+        "d0wnp0ur and QuietFrame are active exploit kits targeting iOS 27 without user interaction.",
+        "The attack chains leverage chained WebKit and decoder vulnerabilities such as CVE-2026-132519 and CVE-2026-113897.",
+        "Attackers are actively testing and refining their exploit payloads on live compromised websites."
       ],
-      "activelyExploited": false,
-      "pocAvailable": true,
-      "cisaKev": false,
-      "attackVector": "Adjacent Network / Network",
-      "remediation": "Update iOS and affected Apple operating systems to the latest security patch versions shipped in December.",
       "tags": [
-        "AirDrop",
-        "Certificate Validation",
-        "BoringSSL",
-        "HTTPS"
+        "iOS 27",
+        "Exploit Kit",
+        "WebKit",
+        "Mobile Security"
       ],
-      "recordType": "cve",
+      "recordType": "article",
+      "id": "ART-139ACD1180",
       "sources": [
         {
           "sourceId": "the-hacker-news",
           "sourceName": "The Hacker News",
-          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-          "publishedAt": "2026-12-25T06:53:34Z"
-        },
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-          "publishedAt": "2027-01-01T02:03:26Z"
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "publishedAt": "2027-01-02T01:52:58Z"
         }
       ],
-      "sourceCount": 2,
-      "wasDeduplicated": true,
-      "revision": 2,
-      "publishedAt": "2026-12-25T06:53:34Z",
-      "lastUpdatedAt": "2027-01-01T02:21:08.486515Z",
-      "changelog": [
-        {
-          "timestamp": "2026-12-27T18:08:01.362709Z",
-          "action": "created",
-          "summary": "Created from The Hacker News.",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        },
-        {
-          "timestamp": "2027-01-01T02:21:08.486515Z",
-          "action": "updated",
-          "summary": "Updated with 1 new source report(s).",
-          "sourcesAdded": [
-            "The Hacker News"
-          ]
-        }
-      ],
-      "path": "data/cves/2026/CVE-2026-114015.json"
-    }
-  ],
-  "articles": [
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T01:52:58Z",
+      "lastUpdatedAt": "2027-01-02T07:24:37.076114Z",
+      "path": "data/articles/2027/01/2027-01-02--the-hacker-news--139acd1180.json"
+    },
     {
       "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
       "category": "general",
@@ -573,44 +817,6 @@
       "publishedAt": "2027-01-01T07:02:29Z",
       "lastUpdatedAt": "2027-01-01T10:30:39.917964Z",
       "path": "data/articles/2027/01/2027-01-01--the-hacker-news--98d3e29258.json"
-    },
-    {
-      "title": "Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
-      "category": "malware",
-      "summary": "A multi-stage Windows-focused threat campaign impersonates Microsoft software using forged metadata to deploy a malicious browser extension and remote access module to harvest financial data over WebSockets.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [],
-      "affectedIndustries": [
-        "Finance"
-      ],
-      "keyTakeaways": [
-        "Campaign uses Microsoft software impersonation to evade detection.",
-        "Deploys malicious browser extensions and remote access modules.",
-        "Communicates and exfiltrates data over WebSocket connections."
-      ],
-      "tags": [
-        "Browser Extension",
-        "Financial Fraud",
-        "WebSocket"
-      ],
-      "recordType": "article",
-      "id": "ART-4664115407",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-          "publishedAt": "2027-01-01T02:03:26Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2027-01-01T02:03:26Z",
-      "lastUpdatedAt": "2027-01-01T02:21:08.487920Z",
-      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--4664115407.json"
     }
   ]
 }

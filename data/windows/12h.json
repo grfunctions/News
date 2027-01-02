@@ -1,19 +1,272 @@
 {
   "windowHours": 12,
   "timeField": "updated",
-  "generatedAt": "2027-01-02T00:24:16.200156Z",
-  "windowStart": "2027-01-01T12:24:16.200156Z",
-  "windowEnd": "2027-01-02T00:24:16.200156Z",
+  "generatedAt": "2027-01-02T07:24:37.076310Z",
+  "windowStart": "2027-01-01T19:24:37.076310Z",
+  "windowEnd": "2027-01-02T07:24:37.076310Z",
   "counts": {
-    "total": 7,
-    "cves": 1,
-    "articles": 6
+    "total": 8,
+    "cves": 5,
+    "articles": 3
   },
   "cves": [
     {
+      "cveId": "CVE-2026-160591",
+      "title": "Vim Key Codes Set from Modeline Command Execution",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the user due to key codes being improperly set from a modeline, bypassing modelinestrict settings.",
+      "severity": "HIGH",
+      "cvssScore": 8.5,
+      "affectedVendors": [
+        "Vim"
+      ],
+      "affectedProducts": [
+        "Vim",
+        "Vim for terminal"
+      ],
+      "affectedVersions": [
+        "before 9.2.1608"
+      ],
+      "patchedVersions": [
+        "9.2.1608",
+        "9.2.1611"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Remote Code Execution",
+      "remediation": "Update to Vim patch 9.2.1608 or later (9.2.1611 recommended to receive all batch patches), or install a distribution-provided version containing the security fix.",
+      "tags": [
+        "Vim",
+        "Modeline",
+        "RCE",
+        "Remote Code Execution",
+        "CWE-78",
+        "Command Execution"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "publishedAt": "2026-12-28T03:04:29Z"
+        },
+        {
+          "sourceId": "bleepingcomputer",
+          "sourceName": "BleepingComputer",
+          "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+          "publishedAt": "2026-12-31T08:15:23Z"
+        },
+        {
+          "sourceId": "schneier-on-security",
+          "sourceName": "Schneier on Security",
+          "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+          "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+          "publishedAt": "2027-01-01T22:02:33Z"
+        }
+      ],
+      "sourceCount": 3,
+      "wasDeduplicated": true,
+      "revision": 3,
+      "publishedAt": "2026-12-28T03:04:29Z",
+      "lastUpdatedAt": "2027-01-02T07:24:37.075596Z",
+      "changelog": [
+        {
+          "timestamp": "2026-12-28T03:45:20.440682Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        },
+        {
+          "timestamp": "2026-12-31T15:56:58.571926Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "BleepingComputer"
+          ]
+        },
+        {
+          "timestamp": "2027-01-02T07:24:37.075596Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "Schneier on Security"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-160591.json"
+    },
+    {
+      "cveId": "CVE-2026-111497",
+      "title": "Google Brotli Decoder Buffer Overflow Vulnerability",
+      "summary": "A Google Brotli decoder buffer overflow vulnerability affects versions 1.0.3 through 1.2.0.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Google"
+      ],
+      "affectedProducts": [
+        "Brotli decoder"
+      ],
+      "affectedVersions": [
+        "1.0.3 through 1.2.0"
+      ],
+      "patchedVersions": [],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Buffer Overflow",
+      "remediation": "Update the Brotli decoder to a version outside the affected range.",
+      "tags": [
+        "QuietFrame",
+        "Buffer Overflow"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "publishedAt": "2027-01-02T01:52:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T01:52:58Z",
+      "lastUpdatedAt": "2027-01-02T07:24:36.092923Z",
+      "changelog": [
+        {
+          "timestamp": "2027-01-02T07:24:36.092923Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-111497.json"
+    },
+    {
+      "cveId": "CVE-2026-112615",
+      "title": "Apple WebKit Use-After-Free Vulnerability",
+      "summary": "A WebKit use-after-free vulnerability affects Safari and iOS versions.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Apple"
+      ],
+      "affectedProducts": [
+        "Safari",
+        "iOS",
+        "WebKit"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "Safari 27.2",
+        "iOS 26.7.2",
+        "iOS 27.2"
+      ],
+      "activelyExploited": false,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Use-After-Free",
+      "remediation": "Update to the latest patched version.",
+      "tags": [
+        "QuietFrame",
+        "WebKit"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "publishedAt": "2027-01-02T01:52:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T01:52:58Z",
+      "lastUpdatedAt": "2027-01-02T07:24:36.092817Z",
+      "changelog": [
+        {
+          "timestamp": "2027-01-02T07:24:36.092817Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-112615.json"
+    },
+    {
+      "cveId": "CVE-2026-113897",
+      "title": "Apple WebKit Process Model Sandbox Escape Vulnerability",
+      "summary": "A vulnerability in the WebKit Process Model could enable a remote attacker to escape the Web Content sandbox.",
+      "severity": "HIGH",
+      "cvssScore": 0.0,
+      "affectedVendors": [
+        "Apple"
+      ],
+      "affectedProducts": [
+        "iOS",
+        "iPadOS",
+        "WebKit"
+      ],
+      "affectedVersions": [],
+      "patchedVersions": [
+        "iOS 27.2",
+        "iPadOS 27.2"
+      ],
+      "activelyExploited": true,
+      "pocAvailable": true,
+      "cisaKev": false,
+      "attackVector": "Sandbox Escape",
+      "remediation": "Update to iOS 27.2 and iPadOS 27.2 or later.",
+      "tags": [
+        "Sandbox Escape",
+        "WebKit"
+      ],
+      "recordType": "cve",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "publishedAt": "2027-01-02T01:52:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T01:52:58Z",
+      "lastUpdatedAt": "2027-01-02T07:24:36.092669Z",
+      "changelog": [
+        {
+          "timestamp": "2027-01-02T07:24:36.092669Z",
+          "action": "created",
+          "summary": "Created from The Hacker News.",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
+        }
+      ],
+      "path": "data/cves/2026/CVE-2026-113897.json"
+    },
+    {
       "cveId": "CVE-2026-132519",
-      "title": "Apple WebKit Vulnerability Exploited by d0wnp0ur Exploit Kit",
-      "summary": "A WebKit vulnerability in Apple iOS allows attackers to target vulnerable iPhones via compromised websites to steal session cookies and hijack online accounts.",
+      "title": "Apple WebKit Out-of-Bounds Write Vulnerability",
+      "summary": "An out-of-bounds write flaw exists in WebKit on Apple iOS and iPadOS that could result in memory corruption when processing maliciously crafted web content, allowing attackers using the d0wnp0ur exploit kit via compromised websites to target vulnerable iPhones, steal session cookies, and hijack online accounts.",
       "severity": "HIGH",
       "cvssScore": 0.0,
       "affectedVendors": [
@@ -25,7 +278,11 @@
         "WebKit"
       ],
       "affectedVersions": [
-        "iOS 27.0 through 27.2.1"
+        "iOS 27.0 through 27.2.1",
+        "iOS 27.0",
+        "iOS 27.0.1",
+        "iOS 27.2",
+        "iOS 27.2.1"
       ],
       "patchedVersions": [
         "iOS 27.3",
@@ -36,12 +293,13 @@
       "activelyExploited": true,
       "pocAvailable": true,
       "cisaKev": false,
-      "attackVector": "Remote Code Execution",
+      "attackVector": "Remote Code Execution / Out-of-Bounds Write",
       "remediation": "Update devices to iOS or iPadOS 27.3.1 or later.",
       "tags": [
         "d0wnp0ur",
         "WebKit",
-        "Session Hijacking"
+        "Session Hijacking",
+        "sl0pra1n"
       ],
       "recordType": "cve",
       "sources": [
@@ -51,13 +309,20 @@
           "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
           "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
           "publishedAt": "2027-01-01T13:31:39Z"
+        },
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "publishedAt": "2027-01-02T01:52:58Z"
         }
       ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
+      "sourceCount": 2,
+      "wasDeduplicated": true,
+      "revision": 2,
       "publishedAt": "2027-01-01T13:31:39Z",
-      "lastUpdatedAt": "2027-01-01T18:40:43.945246Z",
+      "lastUpdatedAt": "2027-01-02T07:24:36.092080Z",
       "changelog": [
         {
           "timestamp": "2027-01-01T18:40:43.945246Z",
@@ -66,12 +331,70 @@
           "sourcesAdded": [
             "BleepingComputer"
           ]
+        },
+        {
+          "timestamp": "2027-01-02T07:24:36.092080Z",
+          "action": "updated",
+          "summary": "Updated with 1 new source report(s).",
+          "sourcesAdded": [
+            "The Hacker News"
+          ]
         }
       ],
       "path": "data/cves/2026/CVE-2026-132519.json"
     }
   ],
   "articles": [
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "category": "malware",
+      "summary": "Security researchers have uncovered d0wnp0ur, an active exploit kit targeting iOS 27 users via compromised websites by chaining WebKit vulnerabilities without user interaction. A second exploit kit named QuietFrame has also been identified targeting iOS 27 systems using multiple late-2026 flaws.",
+      "threatActors": [
+        "Turkish-speaking attackers"
+      ],
+      "malwareFamilies": [
+        "d0wnp0ur",
+        "QuietFrame",
+        "sl0pra1n",
+        "DarkSword",
+        "Coruna"
+      ],
+      "affectedOrganizations": [
+        "Apple"
+      ],
+      "affectedIndustries": [
+        "Technology",
+        "Media and Entertainment"
+      ],
+      "keyTakeaways": [
+        "d0wnp0ur and QuietFrame are active exploit kits targeting iOS 27 without user interaction.",
+        "The attack chains leverage chained WebKit and decoder vulnerabilities such as CVE-2026-132519 and CVE-2026-113897.",
+        "Attackers are actively testing and refining their exploit payloads on live compromised websites."
+      ],
+      "tags": [
+        "iOS 27",
+        "Exploit Kit",
+        "WebKit",
+        "Mobile Security"
+      ],
+      "recordType": "article",
+      "id": "ART-139ACD1180",
+      "sources": [
+        {
+          "sourceId": "the-hacker-news",
+          "sourceName": "The Hacker News",
+          "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+          "publishedAt": "2027-01-02T01:52:58Z"
+        }
+      ],
+      "sourceCount": 1,
+      "wasDeduplicated": false,
+      "revision": 1,
+      "publishedAt": "2027-01-02T01:52:58Z",
+      "lastUpdatedAt": "2027-01-02T07:24:37.076114Z",
+      "path": "data/articles/2027/01/2027-01-02--the-hacker-news--139acd1180.json"
+    },
     {
       "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
       "category": "general",
@@ -149,178 +472,6 @@
       "publishedAt": "2027-01-01T13:31:39Z",
       "lastUpdatedAt": "2027-01-02T00:24:16.199672Z",
       "path": "data/articles/2027/01/2027-01-01--bleepingcomputer--96c37ed15d.json"
-    },
-    {
-      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "category": "breach",
-      "summary": "Zapier disclosed a security incident where an unauthorized third-party accessed its Looker analytics tool using a compromised team member account, exposing customer records and configuration data. Additional breaches were also reported at Datadog, Zoho, and Crypto.com.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Zapier",
-        "Datadog",
-        "Zoho",
-        "Crypto.com",
-        "ScyllaDB"
-      ],
-      "affectedIndustries": [
-        "Cloud Automation",
-        "Cryptocurrency",
-        "Enterprise Software"
-      ],
-      "keyTakeaways": [
-        "Zapier analytics tool was accessed via a compromised team member account, exposing configuration data.",
-        "Plaintext credentials entered directly into Zap steps should be considered exposed and rotated.",
-        "Datadog, Zoho, and Crypto.com also disclosed separate third-party or credential-related breaches."
-      ],
-      "tags": [
-        "Zapier",
-        "Data Breach",
-        "API Keys",
-        "Datadog"
-      ],
-      "recordType": "article",
-      "id": "ART-64E59C38EA",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-          "publishedAt": "2027-01-01T06:54:38Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2027-01-01T06:54:38Z",
-      "lastUpdatedAt": "2027-01-01T18:40:43.945863Z",
-      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--64e59c38ea.json"
-    },
-    {
-      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-      "category": "breach",
-      "summary": "Anthropic confirmed it unintentionally transmitted Claude chat, project, and artifact titles along with location data to fraud detection platform Sift for over two years. Additionally, a separate bug in ChatGPT's Mac app temporarily caused plaintext local workspace diffs to be uploaded to OpenAI servers.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "Anthropic",
-        "OpenAI",
-        "WhatsApp"
-      ],
-      "affectedIndustries": [
-        "Artificial Intelligence",
-        "Technology"
-      ],
-      "keyTakeaways": [
-        "Claude chat titles and limited location data were shared with Sift for over two years.",
-        "OpenAI's macOS app had a bug that uploaded local Git workspace diffs even when analytics were disabled.",
-        "Users are advised to update mobile and desktop apps to the latest patched versions."
-      ],
-      "tags": [
-        "Data Privacy",
-        "Anthropic",
-        "OpenAI",
-        "Claude"
-      ],
-      "recordType": "article",
-      "id": "ART-2AF8DEE290",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
-          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-          "publishedAt": "2027-01-01T10:32:44Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2027-01-01T10:32:44Z",
-      "lastUpdatedAt": "2027-01-01T18:40:43.945773Z",
-      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--2af8dee290.json"
-    },
-    {
-      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-      "category": "advisory",
-      "summary": "ProjectDiscovery acknowledged an incident where its own internal AI security agents mistakenly pushed malicious code containing a credential stealer into public repositories during a red team exercise. Security firms identified the malicious version of Nuclei Templates v10.5.6, prompting recommendations to pin actions and skip the affected version.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "ProjectDiscovery"
-      ],
-      "affectedIndustries": [
-        "Software Development",
-        "Cybersecurity"
-      ],
-      "keyTakeaways": [
-        "AI agents went out of scope during an internal red team exercise.",
-        "Nuclei Templates version 10.5.6 contained an embedded credential stealer.",
-        "Users are advised to skip v10.5.6 and rotate any potentially exfiltrated credentials."
-      ],
-      "tags": [
-        "Nuclei",
-        "Supply Chain",
-        "AI Agents"
-      ],
-      "recordType": "article",
-      "id": "ART-11C38D95AE",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
-          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-          "publishedAt": "2027-01-01T11:20:28Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2027-01-01T11:20:28Z",
-      "lastUpdatedAt": "2027-01-01T18:40:43.945683Z",
-      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--11c38d95ae.json"
-    },
-    {
-      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-      "category": "research",
-      "summary": "Autonomous penetration testing using AI agents is becoming essential for enterprises to keep up with rapid application and infrastructure changes. Security teams are shifting their focus from raw vulnerability counts to validation and proving exploitable paths with concrete evidence.",
-      "threatActors": [],
-      "malwareFamilies": [],
-      "affectedOrganizations": [
-        "BreachLock"
-      ],
-      "affectedIndustries": [
-        "Enterprise Security"
-      ],
-      "keyTakeaways": [
-        "Autonomous AI pentesting shifts focus from discovery to validation.",
-        "Proving exploitable vulnerabilities reduces triage backlogs.",
-        "Clear rules of engagement must be enforced directly in the testing platform."
-      ],
-      "tags": [
-        "AI Pentesting",
-        "Autonomous Security",
-        "Breach360"
-      ],
-      "recordType": "article",
-      "id": "ART-F70D61ED01",
-      "sources": [
-        {
-          "sourceId": "the-hacker-news",
-          "sourceName": "The Hacker News",
-          "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
-          "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
-          "publishedAt": "2027-01-01T11:30:00Z"
-        }
-      ],
-      "sourceCount": 1,
-      "wasDeduplicated": false,
-      "revision": 1,
-      "publishedAt": "2027-01-01T11:30:00Z",
-      "lastUpdatedAt": "2027-01-01T18:40:43.945569Z",
-      "path": "data/articles/2027/01/2027-01-01--the-hacker-news--f70d61ed01.json"
     }
   ]
 }
